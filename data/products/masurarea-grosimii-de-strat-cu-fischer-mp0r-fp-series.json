@@ -1,0 +1,55 @@
+{
+  "id": "masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series",
+  "order": 1770,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea grosimii de strat cu Fischer MP0R-FP Series",
+    "hu": "Fischer MP0R-FP Series rétegvastagság-mérő",
+    "en": "Fischer MP0R-FP Series coating thickness gauge"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series",
+    "hu": "fischer-mp0r-fp-series-retegvastagsag-mero",
+    "en": "fischer-mp0r-fp-series-coating-thickness-gauge"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series-1.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series-2.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series-3.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series-4.jpg"
+  ],
+  "short": {
+    "ro": "Instrument ultra-compact de buzunar, pentru măsurarea grosimii stratului de acoperire nedistructiv, simplu și rapid pe aproape toate metalele sau numai pe baza de oțel / fier.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrument ultra-compact de buzunar, pentru măsurarea grosimii stratului de acoperire nedistructiv, simplu și rapid pe aproape toate metalele sau numai pe baza de oțel / fier.<br><strong>Tipuri constructive :</strong></p><ul><li><strong>PERMASCOPE® MP0R-FP </strong></li></ul><p>Pentru măsurarea acoperirilor metalice, non-feromagnetice ca de exemplu : crom, cupru, zinc, precum și vopsea, lac, email sau material plastic pe oțel și fier. (Măsurare prin metoda magneto-inductiva în conformitate cu ISO 2178, ASTM D709). Acest instrument este deosebit de potrivit pentru măsurători de acoperiri foarte subțiri, extrem de precise.</p><ul><li><strong>DUALSCOPE® MP0R-FP </strong></li></ul><p>Bazat pe recunoașterea automată a materialului din substrat și combinarea celor două metode de măsurare (magneto-inductiva și curenți turbionari în conformitate cu ISO 2178, ASTM D7091 și ISO 2360), acest instrument universal poate fi folosit pentru a măsura numeroase acoperiri atât pe oțel/fier, metale non-feromagnetice cat și pe suport non-conductor.</p><p><ul><li><strong>DUALSCOPE® MP0RH-FP</strong></li></ul>Instrument special proiectat pentru acoperiri groase. Bazat pe recunoașterea automată a material din substrat și combinarea celor două metode de măsurare (magnetic și curenți turbionari în conformitate cu ISO 2178, ASTM D7091 și ISO 2360), acest instrument universal poate fi folosit pentru a măsura numeroase acoperiri atât pe fier/oțel și pe metale non-feromagnetice și suporti non-conductori non-feromagnetic.Modul magnetic (metoda HALL) permite o gamă extinsă de măsurare.</p><br> <strong>Caracteristici :</strong><ul><li>Instrument cu sondă externa conectata permanent pentru geometrii diferite și specimenele lui (de exemplu, atunci când nu se poate ajunge cu ușurința în zona de măsurare)</li><li>Precizie și repetabilitate excelenta</li><li>Influență redusă a permeabilității, conductivitate electrică și forma materialului de substrat (curbură, grosime, etc.)</li><li>Compensare conductivitate patentată de valoarea măsurată (metoda curenților turbionari)</li><li>Operațiune rapidă cu o singură mână: Pur și simplu pune instrumentul și citiți valoarea măsurată</li><li>Două ecrane LCD cu iluminare din spate pentru citirea convenabilă a valorilor măsurate în toate pozițiile de instrumente, chiar deasupra capului</li><li>Probe tip durabil și carcasă robustă</li><li>Semnal acustic și optic a unei capturi de măsurare</li></ul><p><strong>Domenii tipice de aplicații :</strong></p><p>Lac sau vopsele, ca de exemplu pe caroserii auto;</p><p>Ornamente sau piese din aluminiu anodizat;<br> Acoperiri de protecție;<br> Întreținerea clădirilor</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "masurarea-de-acoperiri-foarte-subtiri-organice-betascope",
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+    "sonde-pentru-instrumentele-fischer",
+    "fischerscope-mms-automation"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series.html"
+}

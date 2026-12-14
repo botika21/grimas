@@ -1,0 +1,57 @@
+{
+  "id": "masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold",
+  "order": 1750,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea conductivității metalelor prețioase cu SIGMASCOPE GOLD",
+    "hu": "SIGMASCOPE GOLD – nemesfémek vezetőképesség-mérése",
+    "en": "SIGMASCOPE GOLD – conductivity of precious metals"
+  },
+  "slug": {
+    "ro": "masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold",
+    "hu": "sigmascope-gold-nemesfemek-vezetokepesseg-merese",
+    "en": "sigmascope-gold-conductivity-of-precious-metals"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold-1.jpg"
+  ],
+  "short": {
+    "ro": "Caracteristici Aparat de măsură portabil cu ecran tactil mare, color, portabil Măsurători nedistructive în câteva secunde Operare intuitivă cu ajutorul sistemului de operare Windows™ CE - ușor chiar și pentru…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Caracteristici</strong></p><ul><li>Aparat de măsură portabil cu ecran tactil mare, color, portabil</li><li>Măsurători nedistructive în câteva secunde</li><li>Operare intuitivă cu ajutorul sistemului de operare Windows™ CE - ușor chiar și pentru personalul neinstruit</li><li>Adâncimi de penetrare variabile pentru a măsura o gamă de grosimi</li><li>Măsurare fără contact, de exemplu, prin capace de plastic cu o grosime de până la 0,5 mm</li><li>Măsurarea conductivității în conformitate cu DIN 50994</li><li>Utilizează metoda de măsurare a curenților turbionari conform ASTM E1004</li><li>Diverse sonde de măsurare și standarde de calibrare disponibile pentru monede și lingouri de aur</li><li>Interval de temperatură ambiantă de 0 - 40 °C</li></ul><p><strong>Aplicații</strong></p><p><strong>SIGMASCOPE GOLD B</strong></p><ul><li>Testarea nedistructivă a lingourilor de aur de la aprox. 1 oz (31,1 g) la 1 kg</li><li>Detectarea incluziunilor neprețioase (de exemplu, tungsten)</li></ul><p><strong>SIGMASCOPE GOLD C</strong></p><ul><li>Testarea nedistructivă a monedelor și lingourilor de aur de până la aprox. 100 g</li><li>Testarea aliajelor de aur pentru verificarea compoziției lor corecte</li><li>Verificarea monedelor din metale prețioase disponibile în comerț, cum ar fi Krugerrands și ducați, pe baza valorilor conductivității lor specifice</li></ul><p><strong>Procedati cu prudență cu o simplă testare a aurului și salvați-vă banii!</strong><br> Sunteți mereu în alertă în ceea ce privește monedele de aur false, lingourile etc.? Dar cum să testați aurul? Cu dispozitivele portabile <strong>SIGMASCOPE GOLD B</strong> și <strong>SIGMASCOPE GOLD C</strong>, puteți verifica autenticitatea aurului oricând - rapid și precis. Folosind conductivitatea, aceste testere de aur arată în mod fiabil dacă sunt prezente incluziuni de materiale străine, cum ar fi tungstenul. Testarea autenticității aurului este, prin urmare, nedistructivă și nu provoacă nicio pierdere de material sau de valoare.</p><ul><li><strong>SIGMASCOPE GOLD B</strong> a fost dezvoltat special pentru analiza lingourilor de aur. Deși acest dispozitiv portabil poate măsura lingouri cu o grosime de până la 17 mm (de la aprox. 1 oz la aprox. 1 kg), setările variabile ale adâncimii de penetrare fac posibilă și testarea lingourilor mai subțiri.</li><li><strong>SIGMASCOPE GOLD C</strong> este un dispozitiv portabil pentru verificarea autenticității monedelor de aur și a lingourilor subțiri (până la aprox. 100 g). Fie că este vorba de Krugerrands, ducați, monede de aur sau aur fin - cu acest tester de aur ușor de utilizat, știți imediat dacă ceea ce strălucește este cu adevărat aur.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Măsurarea conductivității metalelor pretioase cu SIGMASCOPE GOLD 1",
+      "url": "https://www.grimascontrol.ro/fisiere/BROC_SIGMASCOPE_GOLD_912-026_en-1705410922.pdf"
+    }
+  ],
+  "related": [
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series",
+    "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350",
+    "accesorii-si-etaloane-de-calibrare-fischer",
+    "masurarea-de-acoperiri-foarte-subtiri-organice-betascope"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold.html"
+}

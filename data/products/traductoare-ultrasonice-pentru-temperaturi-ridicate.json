@@ -1,0 +1,53 @@
+{
+  "id": "traductoare-ultrasonice-pentru-temperaturi-ridicate",
+  "order": 2530,
+  "featured": false,
+  "name": {
+    "ro": "Traductoare Ultrasonice pentru Temperaturi Ridicate",
+    "hu": "Magas hőmérsékletű ultrahangos vizsgálófejek",
+    "en": "High-temperature ultrasonic transducers"
+  },
+  "slug": {
+    "ro": "traductoare-ultrasonice-pentru-temperaturi-ridicate",
+    "hu": "magas-homersekletu-ultrahangos-vizsgalofejek",
+    "en": "high-temperature-ultrasonic-transducers"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/traductoare-ultrasonice-pentru-temperaturi-ridicate-1.jpg"
+  ],
+  "short": {
+    "ro": "Traductoare Ultrasonice pentru Temperaturi Ridicate Traductoare normale pentru temperaturi ridicate Traductoare unghiulare pentru temperaturi înalte Traductoare dublu cristal pentru temperaturi ridicate Pene…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Traductoare Ultrasonice pentru Temperaturi Ridicate</h3><ul><li><p>Traductoare normale pentru temperaturi ridicate</p></li><li><p>Traductoare unghiulare pentru temperaturi înalte</p></li><li><p>Traductoare dublu cristal pentru temperaturi ridicate</p></li><li><p>Pene TOFD pentru temperaturi ridicate</p></li><li><p>Cabluri speciale pentru temperaturi înalte</p></li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Traductoare Ultrasonice pentru Temperaturi Ridicate 1",
+      "url": "https://www.grimascontrol.ro/fisiere/traductoare-ultrasonice-pentru-temperaturi-ridicate.pdf"
+    }
+  ],
+  "related": [
+    "traductoare-sirius-thm4-10z",
+    "cablu-ultrasonic-monofilar-pc-ll",
+    "cuplant-sonagel-w",
+    "cablu-ultrasonic-monofilar-pc-bl"
+  ],
+  "source": "https://www.grimascontrol.ro/traductoare-ultrasonice-pentru-temperaturi-ridicate.html"
+}

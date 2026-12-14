@@ -1,0 +1,45 @@
+{
+  "id": "microscop-stereo-serie-mzps-0850",
+  "order": 1990,
+  "featured": false,
+  "name": {
+    "ro": "Microscop stereo Serie MZPS 0850",
+    "hu": "MZPS 0850 sorozatú sztereomikroszkóp",
+    "en": "MZPS 0850 series stereo microscope"
+  },
+  "slug": {
+    "ro": "microscop-stereo-serie-mzps-0850",
+    "hu": "mzps-0850-sorozatu-sztereomikroszkop",
+    "en": "mzps-0850-series-stereo-microscope"
+  },
+  "category": "microscopes-industrial",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/microscop-stereo-serie-mzps-0850-1.jpg"
+  ],
+  "short": {
+    "ro": "Microscop stereo Serie MZPS 0850 - microscop stereo cu sistem optic paralel și obiectiv acromatic, specializat pentru laboratoare de nivel înalt și industrie - accesoriile numeroase permit un mare număr de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Microscop stereo Serie MZPS 0850</p><p>- microscop stereo cu sistem optic paralel și obiectiv acromatic, specializat pentru laboratoare de nivel înalt și industrie</p><p>- accesoriile numeroase permit un mare număr de configurații și fac ca acest aparat să fie foarte flexibil;<br> - la modelul de baza pot fi selectate două tipuri de ocular : binocular și trinocular</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Microscop stereo Serie MZPS 0850 1",
+      "url": "https://www.grimascontrol.ro/fisiere/microscop-stereo-serie-mzps-0850.pdf"
+    }
+  ],
+  "related": [
+    "microscop-stereo-serie-mts-0124",
+    "microscoape-stereo"
+  ],
+  "source": "https://www.grimascontrol.ro/microscop-stereo-serie-mzps-0850.html"
+}

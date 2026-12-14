@@ -1,0 +1,53 @@
+{
+  "id": "cabina-cu-raze-x-cougar",
+  "order": 360,
+  "featured": false,
+  "name": {
+    "ro": "Cabină cu raze X Cougar",
+    "hu": "Cougar röntgenkabin",
+    "en": "Cougar X-ray cabinet"
+  },
+  "slug": {
+    "ro": "cabina-cu-raze-x-cougar",
+    "hu": "cougar-rontgenkabin",
+    "en": "cougar-x-ray-cabinet"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/cabina-cu-raze-x-cougar-1.jpg"
+  ],
+  "short": {
+    "ro": "Y.COUGAR Experiența dobândită de la peste 2.500 de sisteme instalate la nivel mondial a fost luata în considerare în dezvoltarea acestui sistem compact și versatil FeinFocus / Microfocus X-ray.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><h3>Y.COUGAR</h3></p><p>Experiența dobândită de la peste 2.500 de sisteme instalate la nivel mondial a fost luata în considerare în dezvoltarea acestui sistem compact și versatil FeinFocus / Microfocus X-ray.</p><p>Y.Cougar a fost conceput pentru a satisface cea mai mare varietate de cerințe de inspecție în electronica și industria auto, pentru proiecte militare, în construcția de aeronave, de telecomunicații și tehnologie medicală. Astăzi reprezintă cel mai versatil sistem cu soluție Microfocus cu raze X pentru inspecții 2D și 3D.</p><p>Funcții, cum ar fi sistemul Click &amp; Center, Frame &amp; Zoom, Click &amp; Fly sau Grid pot fi executate cu un singur click, care face operarea cu Y.Cougar foarte ușoară. Prima imagine cu raze X este disponibil în câteva secunde. Chiar operatorii neexperimentați sunt rapid în măsură să obtina imagini optime.</p><p>Fie pentru un singur produs sau pentru inspecția în volume mari , sistemele Y.Cougar sunt soluția ideală pentru inspecția în Microfocus cu raze X în timp real. Ultrarapida Y.QuickScan pentru radiografie computerizată este de asemenea disponibilă pentru acest sistem cu raze X.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cabina cu raze X Cougar 1",
+      "url": "https://www.grimascontrol.ro/fisiere/cabina-cu-raze-x-yxlon-cougar-.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-xe-s",
+    "cabina-cu-raze-x-ff20-ct",
+    "cabina-cu-raze-x-cheetah",
+    "ndt-scanner"
+  ],
+  "source": "https://www.grimascontrol.ro/cabina-cu-raze-x-cougar-.html"
+}

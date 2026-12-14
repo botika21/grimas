@@ -1,0 +1,51 @@
+{
+  "id": "spectrometru-pentru-masurare-si-analiza-fischerscope-x-ray-xulm-pcb",
+  "order": 2350,
+  "featured": false,
+  "name": {
+    "ro": "Spectrometru pentru măsurare și analiză FISCHERSCOPE X-RAY XULM-PCB",
+    "hu": "FISCHERSCOPE X-RAY XULM-PCB XRF mérő- és elemző spektrométer",
+    "en": "FISCHERSCOPE X-RAY XULM-PCB XRF measuring & analysis spectrometer"
+  },
+  "slug": {
+    "ro": "spectrometru-pentru-masurare-si-analiza-fischerscope-x-ray-xulm-pcb",
+    "hu": "fischerscope-x-ray-xulm-pcb-xrf-mero-es-elemzo-spektrometer",
+    "en": "fischerscope-x-ray-xulm-pcb-xrf-measuring-and-analysis-spectrometer"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/spectrometru-pentru-masurare-si-analiza-fischerscope-x-ray-xulm-pcb-1.jpg"
+  ],
+  "short": {
+    "ro": "Spectrometru cu raze X pentru măsurarea grosimii de strat și analiza a materialelor : FISCHERSCOPE X-RAY XULM-PCB Instrument \"entry-level\" robust, cu diafragma și filtru fixe, tub de raze X micro-focus, tub…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Spectrometru cu raze X pentru măsurarea grosimii de strat și analiza a materialelor : <strong>FISCHERSCOPE X-RAY XULM-PCB</strong></p><p>Instrument \"entry-level\" robust, cu diafragma și filtru fixe, tub de raze X micro-focus, tub proporțional ca detector de raze X și suprafața de expunere proba fixa.</p><p><strong>Opțiuni: </strong></p><p>Extensie suprafeței pentru probe pentru a mări suprafața utilizabilă de plasare a eșantionului pina la 1200 x 630 mm (47 x 24 în)<br> Direcție de măsurare: de jos în sus, aceasta permite poziționarea rapidă și ușoară a mostrei.</p><p><strong>Domenii tipice de aplicare:</strong></p><p>Măsurători de acoperiri diferite în electronică și industria de semiconductoare;<br> Determinarea compoziției din băi de galvanizare;</p><p>Etc.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "instrument-pentru-masura-si-analiza-fischerscope-xdal",
+    "spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200"
+  ],
+  "source": "https://www.grimascontrol.ro/spectrometru-pentru-masurare-si-analiza-fischerscope-x-ray-xulm-pcb.html"
+}

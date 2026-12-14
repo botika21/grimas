@@ -1,0 +1,46 @@
+{
+  "id": "ceas-comparator-analogic-0-10-mm",
+  "order": 520,
+  "featured": false,
+  "name": {
+    "ro": "Ceas comparator analogic 0–10 mm",
+    "hu": "Analóg mérőóra, 0–10 mm",
+    "en": "Analogue dial indicator, 0–10 mm"
+  },
+  "slug": {
+    "ro": "ceas-comparator-analogic-0-10-mm",
+    "hu": "analog-meroora-0-10-mm",
+    "en": "analogue-dial-indicator-0-10-mm"
+  },
+  "category": "dial-indicators",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/ceas-comparator-analogic-0-10-mm-1.jpg"
+  ],
+  "short": {
+    "ro": "Ceas comparator analogic 0-10 mm",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Ceas comparator analogic 0-10 mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Ceas comparator analogic 0-10 mm 1",
+      "url": "https://www.grimascontrol.ro/fisiere/ceas-comparator-analogic-0-10-mm.pdf"
+    }
+  ],
+  "related": [
+    "ceas-comparator-digital-pentru-grosimi",
+    "ceas-comparator-pupitast",
+    "ceas-comparator-digital-13-mm"
+  ],
+  "source": "https://www.grimascontrol.ro/ceas-comparator-analogic-0-10-mm.html"
+}

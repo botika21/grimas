@@ -1,0 +1,47 @@
+{
+  "id": "masina-de-debitat-automat-servocut-602",
+  "order": 1400,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de debitat automat Servocut 602",
+    "hu": "Servocut 602 automata darabológép",
+    "en": "Servocut 602 automatic cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-automat-servocut-602",
+    "hu": "servocut-602-automata-darabologep",
+    "en": "servocut-602-automatic-cut-off-machine"
+  },
+  "category": "sample-prep-high-capacity",
+  "brand": "metkon",
+  "industries": [],
+  "images": [
+    "products/masina-de-debitat-automat-servocut-602-1.jpg"
+  ],
+  "short": {
+    "ro": "Epruvetele pot fi poziționate cu precizie de-a lungul tuturor celor trei axe, iar aceste date sunt afișate pe panoul de afișaj digital și stocate în memorie.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Epruvetele pot fi poziționate cu precizie de-a lungul tuturor celor trei axe, iar aceste date sunt afișate pe panoul de afișaj digital și stocate în memorie.</p><p>La debitare, proba este fixată, iar motorul este tras pe piesa fixată de către discul de tăiere al dispozitivului de prindere. În cazul unei tăieri, masa de tăiere se deplasează împreună cu proba prinsă spre discul de tăiere. Riscul de ardere a probei este eliminat prin alimentarea automată.</p><p>Mașinile de tăiere automată pot stoca și rechema un total de 30 de programe de tăiere diferite din memoria mașinii. Datorită automatizării, mașina de tăiat poate fi programată și pentru a tăia felii paralele (cu o grosime și un număr de felii specificate). De asemenea, poate fi utilizată cu o viteză de tăiere variabilă opțională, care poate fi setată într-un interval de la 0,1 la 5 mm/s. Împreună cu 3 opțiuni suplimentare (opționale) de tăiere, face o treabă perfectă.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Mașină de debitat automat Servocut 602 1",
+      "url": "https://www.grimascontrol.ro/fisiere/SERVOCUT-602%20(5)-1719562524.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-slefuit-lustruit-semiautomat-forcipol-352",
+    "masina-de-slefuit-lustruit-complet-automat-velox-102",
+    "masina-de-slefuit-lustruit-automat-forciplan-352",
+    "sistem-complet-automat-de-slefuire-lustruire-velox-102-jr"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-automat-servocut-602-.html"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "metre-rulete-radiografice-cu-cifre-din-plumb",
+  "order": 1870,
+  "featured": false,
+  "name": {
+    "ro": "Rulete radiografice cu cifre din plumb",
+    "hu": "Radiográfiai mérőszalagok ólomszámokkal",
+    "en": "Radiographic measuring tapes with lead numbers"
+  },
+  "slug": {
+    "ro": "rulete-radiografice-cu-cifre-din-plumb",
+    "hu": "radiografiai-meroszalagok-olomszamokkal",
+    "en": "radiographic-measuring-tapes-with-lead-numbers"
+  },
+  "category": "rt-accessories",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/metre-rulete-radiografice-cu-cifre-din-plumb-1.jpg"
+  ],
+  "short": {
+    "ro": "Metre/rulete radiografice cu cifre incorporate din plumb : - Cu divizare 1 cm - Cu divizare 2 cm Lungimea maximă livrabilă pentru aceste rulete este de 1,5 m Prețul se calculează în funcție de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Metre/rulete radiografice cu cifre incorporate din plumb :</p><p>- Cu divizare 1 cm<br> - Cu divizare 2 cm<br>Lungimea maximă livrabilă pentru aceste rulete este de 1,5 m<br> Prețul se calculează în funcție de lungime (multiplu de 10 cm)<br>- Cu divizare 5 cm<br> - Cu divizare 10 cm<br> - Cu divizare 20 cm<br> - Cu divizare 25 cm<br>Livrabil orice lungime. Prețul se calculează în funcție de lungime (multiplu de 10 cm).</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "matrite-caractere-din-plumb",
+    "trusa-operator-gamma-cu-cifre-si-litere-de-pb",
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1",
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-astm"
+  ],
+  "source": "https://www.grimascontrol.ro/metre-rulete-radiografice-cu-cifre-din-plumb-.html"
+}

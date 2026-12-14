@@ -1,0 +1,45 @@
+{
+  "id": "dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel",
+  "order": 800,
+  "featured": false,
+  "name": {
+    "ro": "Dispozitiv PB 20 pentru îndoit platbandă și bare de oțel",
+    "hu": "PB 20 laposacél- és acélrúdhajlító",
+    "en": "PB 20 bender for flat bars and steel bars"
+  },
+  "slug": {
+    "ro": "dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel",
+    "hu": "pb-20-laposacel-es-acelrudhajlito",
+    "en": "pb-20-bender-for-flat-bars-and-steel-bars"
+  },
+  "category": "pipe-bending-semi",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel-1.jpg",
+    "products/dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel-2.jpg",
+    "products/dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel-3.jpg",
+    "products/dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel-4.jpg"
+  ],
+  "short": {
+    "ro": "Dispozitiv Jutec PB 20 pentru îndoit platbanda și bare de oțel Se poate atasa pe mașinile de îndoit țevi Jutec tipurile : 3000, 6000 și 4800 / 5000 Poate fi utilizat pe următoarele materiale (în funcție de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Dispozitiv <strong>Jutec</strong> <strong>PB 20</strong> pentru îndoit platbanda și bare de oțel</p><p>Se poate atasa pe mașinile de îndoit țevi Jutec tipurile : 3000, 6000 și 4800 / 5000</p><p>Poate fi utilizat pe următoarele materiale (în funcție de puterea mașinii) :</p><p><table><tbody><tr><td><strong>Capacitate</strong></td></tr><tr><td><strong>Tip mașina :</strong></td> <td><strong>Material</strong></td></tr><tr><td><strong>3000</strong></td> <td>Plat 80 mm</td> <td>ST37</td></tr><tr><td> </td> <td>Rotund 20 mm</td> <td>ST37</td></tr><tr><td> </td> <td>Patrat 20 mm</td> <td>ST37</td></tr><tr><td><strong>4800 / 5000</strong></td> <td>Plat 100 X10 mm</td> <td>ST37</td></tr><tr><td><strong>6000</strong></td> <td>Plat 100 X10 mm</td> <td>ST37</td></tr><tr><td><strong>6000 D</strong></td> <td>Plat 100 X10 mm</td> <td>ST37</td></tr></tbody></table></p><p><table><tbody><tr><td><strong>Instrumente și accesorii suplimentare</strong></td></tr><tr><td>Descriere</td> <td>Raza</td> <td>Unghiul maxim</td> <td>Cod produs</td></tr><tr><td>Accesoriu de îndoire 90°</td> <td>2 mm</td> <td>90°</td> <td>PB1</td></tr><tr><td>Accesoriu de îndoire 90°</td> <td>5 mm</td> <td>90°</td> <td>PB2*</td></tr><tr><td>Accesoriu de îndoire 180° (profil rotund)</td> <td>10 mm</td> <td>180° </td> <td>PB3</td></tr><tr><td>Accesoriu de îndoire 180° (profil rotund)</td> <td>15 mm</td> <td>180°</td> <td>PB4</td></tr><tr><td>Accesoriu de îndoire 180° (profil rotund)</td> <td>20 mm</td> <td>180°</td> <td>PB5</td></tr><tr><td>Accesoriu de îndoire 180° (profil rotund)</td> <td>25 mm</td> <td>180°</td> <td>PB6</td></tr><tr><td>Accesoriu de îndoire mic</td> <td>2 mm</td> <td>90°</td> <td>PB8</td></tr><tr><td>Accesoriu de îndoire 90°</td> <td> </td> <td> </td> <td>PB*</td></tr><tr><td>Accesoriu de fixare pentru îndoiri grele</td> <td> </td> <td> </td> <td>PB7*</td></tr><tr><td>Opritor lungime</td> <td>L=300 mm</td> <td> </td> <td>PB21*</td></tr><tr><td>* Dispozitiv de baza</td> <td> </td> <td> </td> <td> </td></tr></tbody></table></p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "masina-de-indoit-tevi-jutec-10000",
+    "masina-de-indoit-tevi-jutec-seria-6000",
+    "masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60",
+    "masina-de-indoit-tevi-jutec-model-3000"
+  ],
+  "source": "https://www.grimascontrol.ro/dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel.html"
+}

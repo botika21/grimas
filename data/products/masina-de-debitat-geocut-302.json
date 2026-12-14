@@ -1,0 +1,58 @@
+{
+  "id": "masina-de-debitat-geocut-302",
+  "order": 1410,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de debitat Geocut 302",
+    "hu": "Geocut 302 darabológép",
+    "en": "Geocut 302 cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-geocut-302",
+    "hu": "geocut-302-darabologep",
+    "en": "geocut-302-cut-off-machine"
+  },
+  "category": "sample-prep-petrography",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-debitat-geocut-302-1.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de tăiat probe geologice, pentru sectionarea de roci, ceramica, minerale, stcla, ciment, etc, cu axa Z pentru poziționarea discului de tăiere și sistem de tăiere alimentat de masa, poziționarea manuală…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina de tăiat probe geologice, pentru sectionarea de roci, ceramica, minerale, stcla, ciment, etc, cu axa Z pentru poziționarea discului de tăiere și sistem de tăiere alimentat de masa, poziționarea manuală a specimenului în axa X și Y, masa find prevazuta cu dispunerea axelor în cruce pentru tăierea sectiunilor plan paralele, grosimea tăierii este afisata pe un display analogic/mecanic, capacitatea de tăiere de până la 90/110 mm din material, pentru discuri de diamant până la ø250/300mm, motor compact pentru tăiere de 6.4 CP, sistem electric de frânare, comutator de siguranța pentru carcasa, baza este turnata dintr-un aliaj dur, pregatit de operațiuni. Fără dispozitive de prindere.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de debitat Geocut 302 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-debitat-geocut-302.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-geoform-102"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-geocut-302.html"
+}

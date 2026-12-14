@@ -1,0 +1,60 @@
+{
+  "id": "tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp",
+  "order": 2460,
+  "featured": false,
+  "name": {
+    "ro": "Tactile Suite – software pentru instrumentele Fischer DMP®",
+    "hu": "Tactile Suite – szoftver a Fischer DMP® műszerekhez",
+    "en": "Tactile Suite – software for Fischer DMP® instruments"
+  },
+  "slug": {
+    "ro": "tactile-suite-software-pentru-instrumentele-fischer-dmp",
+    "hu": "tactile-suite-szoftver-a-fischer-dmp-muszerekhez",
+    "en": "tactile-suite-software-for-fischer-dmp-instruments"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp-1.jpg",
+    "products/tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp-2.jpg",
+    "products/tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp-3.jpg",
+    "products/tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp-4.jpg"
+  ],
+  "short": {
+    "ro": "Software-ul pentru PC Tactile Suite (abreviat TS în cele ce urmează) este un supliment la următoarele instrumente de măsură de la Fischer: DELTASCOPE® DMP10 DELTASCOPE® DMP30 ISOSCOPE® DMP10 ISOSCOPE® DMP30…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Software-ul pentru PC Tactile Suite (abreviat TS în cele ce urmează) este un supliment la următoarele instrumente de măsură de la Fischer:</p><p>DELTASCOPE® DMP10 DELTASCOPE® DMP30<br> ISOSCOPE® DMP10 ISOSCOPE® DMP30<br> DUALSCOPE® DMP20 DUALSCOPE® DMP40<br> FERITSCOPE® DMP30 SR-SCOPE® DMP30</p><p>MMS® Inspection DFT - (cu limitări funcționale)</p><p>Cu Tactile Suite puteți gestiona, evalua, arhiva și exporta valorile de măsurare foarte ușor și confortabil.</p><p><strong>Instalarea programului Tactile Suite :</strong><br> Înainte de a începe :</p><p>Aveți nevoie de drepturi de administrator pe PC-ul dumneavoastră pentru a instala software-ul.</p><p><strong>Procedura</strong><br> 1. Descărcați software-ul Tactile Suite de pe următorul site web:</p><p><strong>FISCHER TACTILE SUITE</strong> - Descarcarea va incepe instantaneu !</p><p>2. Descărcați fișierul zip pe computerul dumneavoastră.<br> 3. Extrageți fișierul de instalare în folderul implicit sau specificați un alt fisier.<br> 4. Faceți dublu clic pe TactileSuiteSetup.exe pentru a-l rula.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Tactile Suite - Noul soft pentru seria de noi instrumente Fischer DMP® 1",
+      "url": "https://www.grimascontrol.ro/fisiere/OPM_Tactile-Suite_1008269_de-en_2024-04-1716280886.pdf"
+    }
+  ],
+  "related": [
+    "aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2",
+    "sonde-pentru-instrumentele-fischer",
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+    "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350"
+  ],
+  "source": "https://www.grimascontrol.ro/tactile-suite---noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp%C2%AE.html"
+}

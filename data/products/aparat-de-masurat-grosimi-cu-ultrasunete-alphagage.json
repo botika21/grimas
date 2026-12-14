@@ -1,0 +1,47 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-alphagage",
+  "order": 90,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete Alphagage",
+    "hu": "Alphagage ultrahangos falvastagságmérő",
+    "en": "Alphagage ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-alphagage",
+    "hu": "alphagage-ultrahangos-falvastagsagmero",
+    "en": "alphagage-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-sonatest",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-alphagage-1.jpg"
+  ],
+  "short": {
+    "ro": "Ca soluție de vârf pentru evaluarea coroziunii și măsurători precise ale grosimii, instrumentul Sonatest AlphaGage+ utilizează tehnologii avansate adaptate diferitelor nevoi din industrie.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Ca soluție de vârf pentru evaluarea coroziunii și măsurători precise ale grosimii, instrumentul Sonatest AlphaGage+ utilizează tehnologii avansate adaptate diferitelor nevoi din industrie.</p><p><strong>AlphaGage+ Coroziune (C )</strong><br> Utilizează traductoare cu element dublu pentru a măsura grosimea peretelui din oțel supuse coroziunii.</p><p>Compatibil cu o gamă largă de traductoare cu element dublu și cu un număr limitat de traductoare cu element simplu<br> Gamă largă de grosimi (de la 0,020„ la 23”, în funcție de tipul de gabarit, material și traductor)<br> Citiri eco-to-eco pentru a ignora acoperiri<br> Sonde pentru temperaturi ridicate disponibile până la 950F/509C (utilizare intermitentă)<br> Corecție de temperatură<br> Afișaj grilă<br> Blocare prin parolă<br> 2.700 de setări stocate<br> Schimbă culoarea și vibrează la alarmă</p><p><strong>AlphaGage+ Precizie (P)</strong><br> Permite utilizarea traductoarelor cu un singur element, cu până la 2.700 de aplicații stocate, cu o rezoluție de 1 micron.</p><p>Interval de 0,006-23” în oțel<br> Rezoluție de 1 micron (0,0001” sau 0,001 mm) <br> Traductoare cu element unic, de contact, cu linie de întârziere și de imersie (1-30 MHz) <br> Lățime de bandă de 30 Mhz <br> Zoom Auto Tracking<br> Moduri multiple pentru aplicații dificile <br> Pulser cu undă pătrată<br> Detectare automată a inversării de fază cu alarmă</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete Alphagage 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Alphagage_plus-1733213195.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-microgage",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-alphagage.html"
+}

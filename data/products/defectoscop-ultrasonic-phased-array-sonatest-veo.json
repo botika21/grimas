@@ -1,0 +1,90 @@
+{
+  "id": "defectoscop-ultrasonic-phased-array-sonatest-veo",
+  "order": 700,
+  "featured": true,
+  "name": {
+    "ro": "Defectoscop ultrasonic phased array Sonatest VEO",
+    "hu": "Sonatest VEO phased array ultrahangos hibakereső",
+    "en": "Sonatest VEO phased array ultrasonic flaw detector"
+  },
+  "slug": {
+    "ro": "defectoscop-ultrasonic-phased-array-sonatest-veo",
+    "hu": "sonatest-veo-phased-array-ultrahangos-hibakereso",
+    "en": "sonatest-veo-phased-array-ultrasonic-flaw-detector"
+  },
+  "category": "ut-flaw-detectors",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/defectoscop-ultrasonic-phased-array-sonatest-veo-1.jpg",
+    "products/defectoscop-ultrasonic-phased-array-sonatest-veo-2.jpg",
+    "products/defectoscop-ultrasonic-phased-array-sonatest-veo-3.jpg"
+  ],
+  "short": {
+    "ro": "Defectoscop phased array Sonatest VEO 16:128 – lucrează cu sonde de până la 128 de elemente sau cu două sonde de 64 de elemente simultan, pentru inspecția sudurilor dintr-o singură trecere.",
+    "hu": "Sonatest VEO 16:128 phased array hibakereső – akár 128 elemes vizsgálófejjel vagy egyszerre két 64 elemes fejjel dolgozik, így a varrat egyetlen menetben vizsgálható.",
+    "en": "Sonatest VEO 16:128 phased array flaw detector – works with probes of up to 128 elements or two 64-element probes simultaneously for single-pass weld inspection."
+  },
+  "description": {
+    "ro": "<p><strong>Defectoscop PHASED ARRAY - Sonatest VEO </strong><br> Noul Veo 16:128 permite tehnicianului/utilizatorului să utilizeze sonde cu 128 de elemente și face posibilă conectarea cu sonde mai mari sau mai multe sonde simultan,</p><p>Această creștere a puterii și capacității este importantă pentru inspecția sudurilor, și executa o scanare liniară pe ambele părți ale sudurii. Noul Veo 16:128 poate utiliza o pereche de sonde de 64 de elemente, permițând ca inspecția să fie efectuată printr-o singură trecere, îmbunătățind atât viteza de inspecție și acuratețea pozițională, deoarece cele două sonde sunt legate între ele.</p><p>Aveți la dispozitie o scanare eficientă și eficace prin conectare cu sonda \"<strong>Wheel Probe Sonatest\"</strong>, care este capabilă să scaneze o porțiune de până la 100mm printr-o singură trecere.</p><p>Sistemul este ideal pentru inspecții pe zone mari.</p><p>Aplicațiile de control al materialelor compozite din industria aerospațială sunt îmbunătățite folosind mai multe tehnici de inspecție pentru materiale avansate, cum este reflecția, care necesită sonde (transducer) de înaltă rezoluție cu 96 sau 128 de elemente.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Suport pentru sonde cu 128 de elemente",
+      "Două sonde de 64 de elemente pentru scanare liniară pe ambele părți ale sudurii",
+      "Compatibil cu sonda Sonatest Wheel Probe – până la 100 mm pe trecere",
+      "Tehnici avansate pentru materiale compozite (sonde de 96/128 elemente)"
+    ],
+    "hu": [
+      "128 elemes vizsgálófejek támogatása",
+      "Két 64 elemes fej a varrat mindkét oldalának lineáris szkenneléséhez",
+      "Sonatest Wheel Probe kompatibilitás – menetenként akár 100 mm",
+      "Fejlett technikák kompozit anyagokhoz (96/128 elemes fejek)"
+    ],
+    "en": [
+      "Supports 128-element probes",
+      "Two 64-element probes for linear scanning on both sides of the weld",
+      "Compatible with the Sonatest Wheel Probe – up to 100 mm per pass",
+      "Advanced techniques for composite materials (96/128-element probes)"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Inspecția sudurilor",
+      "Inspecția suprafețelor mari",
+      "Materiale compozite în industria aerospațială"
+    ],
+    "hu": [
+      "Hegesztési varratok vizsgálata",
+      "Nagy felületek vizsgálata",
+      "Kompozit anyagok a repülőgépiparban"
+    ],
+    "en": [
+      "Weld inspection",
+      "Large-area inspection",
+      "Aerospace composite materials"
+    ]
+  },
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Defectoscop ultrasonic PHASED ARRAY - Sonatest VEO 1",
+      "url": "https://www.grimascontrol.ro/fisiere/defectoscop-phased-array---sonatest-veo-.pdf"
+    }
+  ],
+  "related": [
+    "defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m",
+    "defectoscop-ultrasonic-rapidscan",
+    "defectoscop-ultrasonic-wave",
+    "defectoscop-ultrasonic-portabil-sonatest-d-70"
+  ],
+  "source": "https://www.grimascontrol.ro/defectoscop-ultrasonic-phased-array---sonatest-veo-.html"
+}

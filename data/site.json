@@ -1,0 +1,247 @@
+{
+ "_note": "Company master data. Values taken from grimascontrol.ro unless marked TODO. Edit here or via Decap CMS (/admin).",
+ "company": {
+  "name": "GrimasControl",
+  "legalName": "S.C. GRIMAS Control S.R.L.",
+  "founded": 2008,
+  "tradeRegister": "J14/256/2008",
+  "vatId": "RO23832446",
+  "office": {
+   "street": "Str. Constructorilor nr. 5",
+   "postalCode": "520092",
+   "city": "Sfântu Gheorghe",
+   "county": "Covasna",
+   "country": "RO",
+   "countryName": {
+    "ro": "România",
+    "hu": "Románia",
+    "en": "Romania"
+   },
+   "cityName": {
+    "ro": "Sfântu Gheorghe",
+    "hu": "Sepsiszentgyörgy",
+    "en": "Sfântu Gheorghe"
+   }
+  },
+  "registeredOffice": {
+   "street": "Str. Ciucului nr. 55",
+   "postalCode": "TODO",
+   "city": "Sfântu Gheorghe",
+   "county": "Covasna",
+   "note": "Address from the original 'Despre noi' page – differs from the contact page office address. TODO: confirm."
+  },
+  "phone": "+40 367 802 852",
+  "phoneHref": "+40367802852",
+  "fax": "+40 367 802 852",
+  "mobile": "+40 754 670 675",
+  "mobileHref": "+40754670675",
+  "whatsapp": "40754670675",
+  "whatsappConfirmed": false,
+  "email": "info@grimascontrol.ro",
+  "serviceEmail": "barna.bereczki@grimascontrol.ro",
+  "openingHours": "TODO",
+  "openingHoursSchema": [],
+  "geo": null,
+  "website": "https://www.grimascontrol.ro",
+  "social": {
+   "facebook": "https://www.facebook.com/profile.php?id=100063649676873",
+   "linkedin": "https://www.linkedin.com/company/grimas-control-srl/"
+  }
+ },
+ "logo": "brand/logo-grimas.png",
+ "certifications": [
+  {
+   "id": "iso9001",
+   "name": "ISO 9001",
+   "text": {
+    "ro": "Sistem de management al calității",
+    "hu": "Minőségirányítási rendszer",
+    "en": "Quality management system"
+   },
+   "image": "brand/iso-9001-14001.jpg",
+   "certificateNo": "TODO",
+   "validUntil": "TODO"
+  },
+  {
+   "id": "iso14001",
+   "name": "ISO 14001",
+   "text": {
+    "ro": "Sistem de management de mediu",
+    "hu": "Környezetközpontú irányítási rendszer",
+    "en": "Environmental management system"
+   },
+   "image": "brand/iso-9001-14001.jpg",
+   "certificateNo": "TODO",
+   "validUntil": "TODO"
+  },
+  {
+   "id": "aroend",
+   "name": "ARoENd",
+   "text": {
+    "ro": "Membru al Asociației Române de Examinări Nedistructive",
+    "hu": "A Román Roncsolásmentes Vizsgálati Egyesület (ARoENd) tagja",
+    "en": "Member of the Romanian Association for Non-Destructive Testing"
+   },
+   "url": "https://aroend.ro/en/home/",
+   "image": null
+  }
+ ],
+ "partners": [
+  {
+   "id": "grimas-hu",
+   "name": "Grimas Ipari Kereskedelmi Kft.",
+   "short": "Grimas HU",
+   "country": {
+    "ro": "Ungaria",
+    "hu": "Magyarország",
+    "en": "Hungary"
+   },
+   "address": "1214 Budapest, Puli sétány 2–4",
+   "phone": "+36 1 420-5883",
+   "email": "info@grimas.hu",
+   "url": "https://grimas.hu/"
+  },
+  {
+   "id": "grimas-at",
+   "name": "Grimas GmbH",
+   "short": "Grimas AT",
+   "country": {
+    "ro": "Austria",
+    "hu": "Ausztria",
+    "en": "Austria"
+   },
+   "address": "Hauptstraße 17, A-3012 Wolfsgraben",
+   "phone": "+43 2233 7861-0",
+   "email": "office@grimas.at",
+   "url": "https://www.grimas.at/"
+  }
+ ],
+ "stats": [
+  {
+   "key": "years",
+   "value": "TODO"
+  },
+  {
+   "key": "customers",
+   "value": "TODO"
+  },
+  {
+   "key": "devices",
+   "value": "TODO"
+  },
+  {
+   "key": "service",
+   "value": "TODO"
+  }
+ ],
+ "history": [
+  {
+   "year": "2008",
+   "text": {
+    "ro": "Înființarea GRIMAS Control S.R.L. în Sfântu Gheorghe, ca parte a grupului de firme Grimas din Austria și Ungaria.",
+    "hu": "Megalakul a GRIMAS Control S.R.L. Sepsiszentgyörgyön, az osztrák és magyar Grimas-cégcsoport tagjaként.",
+    "en": "GRIMAS Control S.R.L. is founded in Sfântu Gheorghe as part of the Grimas group of companies from Austria and Hungary."
+   }
+  },
+  {
+   "year": "2015",
+   "text": {
+    "ro": "Gama de produse se extinde cu instalații, surse și accesorii pentru examinări nedistructive cu radiații gamma (autorizație de distribuție obținută).",
+    "hu": "A kínálat gamma-radiográfiai berendezésekkel, sugárforrásokkal és tartozékokkal bővül (forgalmazási engedély).",
+    "en": "The range expands to gamma radiography installations, sources and accessories (distribution authorisation obtained)."
+   }
+  },
+  {
+   "year": "TODO",
+   "text": {
+    "ro": "TODO: alte repere (certificare ISO, aderare ARoENd, noi reprezentanțe, extinderea service-ului).",
+    "hu": "TODO: további mérföldkövek (ISO tanúsítás, ARoENd-tagság, új képviseletek, szervizbővítés).",
+    "en": "TODO: further milestones (ISO certification, ARoENd membership, new agencies, service expansion)."
+   }
+  }
+ ],
+ "mission": {
+  "ro": [
+   "Misiunea noastră este furnizarea de produse de calitate către producătorii din principalele ramuri ale industriei din România. Ne-am dezvoltat o rețea de furnizori de cea mai bună calitate, astfel încât cerințele și așteptările fiecărui client să fie satisfăcute pe deplin.",
+   "Obiectivele noastre: continuarea implementării și îmbunătățirii sistemului de management integrat; munca în echipă, instruirea profesională și motivarea personalului; dezvoltarea gamei de produse și sortimente."
+  ],
+  "hu": [
+   "Küldetésünk, hogy minőségi termékekkel lássuk el a romániai ipar meghatározó ágazatainak gyártóit. Kiváló beszállítói hálózatot építettünk ki, hogy minden ügyfelünk igényeit maradéktalanul teljesíthessük.",
+   "Céljaink: az integrált irányítási rendszer folyamatos fejlesztése; csapatmunka, szakmai képzés és a munkatársak motiválása; a termékkínálat bővítése."
+  ],
+  "en": [
+   "Our mission is to supply quality products to manufacturers in Romania's key industrial sectors. We have built a network of top-quality suppliers so that every customer's requirements and expectations are fully met.",
+   "Our objectives: continuing to implement and improve our integrated management system; teamwork, professional training and staff motivation; expanding our product range."
+  ]
+ },
+ "intro": {
+  "ro": "GRIMAS Control S.R.L. este o firmă cu capital privat, înființată în România în 2008, parte a grupului de firme Grimas din Austria și Ungaria. Principalul obiect de activitate este comercializarea produselor pentru control distructiv și nedistructiv în industrii precum aerospațială, petrochimie, automotive, construcții civile și militare sau șantiere navale – în general, oriunde se execută controale de calitate de mare finețe.",
+  "hu": "A GRIMAS Control S.R.L. 2008-ban Romániában alapított magántulajdonú vállalat, az osztrák és magyar Grimas-cégcsoport tagja. Fő tevékenysége roncsolásos és roncsolásmentes anyagvizsgálati termékek forgalmazása többek között a repülőgépipar, a petrolkémia, az autóipar, a mély- és katonai építőipar, valamint a hajógyártás számára – mindenhol, ahol nagy pontosságú minőségellenőrzésre van szükség.",
+  "en": "GRIMAS Control S.R.L. is a privately owned company founded in Romania in 2008 and part of the Grimas group of companies from Austria and Hungary. Its core business is the sale of destructive and non-destructive testing products to industries such as aerospace, petrochemicals, automotive, civil and military construction and shipbuilding – wherever high-precision quality control is performed."
+ },
+ "team": [
+  {
+   "name": "TODO",
+   "role": {
+    "ro": "Director general",
+    "hu": "Ügyvezető",
+    "en": "Managing director"
+   },
+   "photo": null,
+   "email": null
+  },
+  {
+   "name": "TODO",
+   "role": {
+    "ro": "Vânzări NDT",
+    "hu": "NDT értékesítés",
+    "en": "NDT sales"
+   },
+   "photo": null,
+   "email": null
+  },
+  {
+   "name": "TODO",
+   "role": {
+    "ro": "Vânzări control distructiv",
+    "hu": "Roncsolásos vizsgálat – értékesítés",
+    "en": "Destructive testing sales"
+   },
+   "photo": null,
+   "email": null
+  },
+  {
+   "name": "TODO",
+   "role": {
+    "ro": "Service și calibrare",
+    "hu": "Szerviz és kalibrálás",
+    "en": "Service & calibration"
+   },
+   "photo": null,
+   "email": null
+  }
+ ],
+ "aboutBrandsOnly": [
+  "Tiede",
+  "Burkard",
+  "Hitec",
+  "NTP",
+  "Tetenal",
+  "Test Maschinen Technik",
+  "Radiation Solution"
+ ],
+ "map": {
+  "query": "Str. Constructorilor 5, 520092 Sfântu Gheorghe, Covasna, România"
+ },
+ "forms": {
+  "_note": "Set PUBLIC_FORM_ENDPOINT (e.g. https://formspree.io/f/xxxx) at build time. Empty = demo mode (no network request).",
+  "provider": "formspree"
+ },
+ "hero": [
+  "analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer",
+  "defectoscop-ultrasonic-phased-array-sonatest-veo",
+  "analiza-metalelor-pretioase-cu-goldscope",
+  "terascope",
+  "cabina-cu-raze-x-ux20"
+ ]
+}

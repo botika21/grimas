@@ -1,0 +1,56 @@
+{
+  "id": "negatoscop-kowolux-4",
+  "order": 2060,
+  "featured": false,
+  "name": {
+    "ro": "Negatoscop Kowolux 4",
+    "hu": "Kowolux 4 negatoszkóp",
+    "en": "Kowolux 4 film viewer"
+  },
+  "slug": {
+    "ro": "negatoscop-kowolux-4",
+    "hu": "kowolux-4-negatoszkop",
+    "en": "kowolux-4-film-viewer"
+  },
+  "category": "rt-viewers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-kowolux-4-1.jpg"
+  ],
+  "short": {
+    "ro": "Date tehnice: - Intensitatea luminoasă totală poate fi reglată în mod continuu, schimbabilă cu ajutorul unui întrerupător de picior - Prezintă ventilator de răcire puternic, suprafețe de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Date tehnice:<br>- Intensitatea luminoasă totală poate fi reglată în mod continuu, schimbabilă cu ajutorul unui întrerupător de picior<br> - Prezintă ventilator de răcire puternic, suprafețe de geam/sticlă răcite<br> - Vopsire cu material plastic sintetic care asigură protecție bună împotriva coroziunii<br> - Iluminare: cu bec halogen 1000 W<br> - Putere: pânã la S = max. 3.8<br> - Intensitatea luminoasă: max. 50 000 cd/m2<br> - Suprafață de analizare/investigare: 205 x 85 mm<br> - Greutate: 5,25 kg<br> - Dimensiuni: 270 x 300 x 150 mm.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Negatoscop Kowolux 4 1",
+      "url": "https://www.grimascontrol.ro/fisiere/p16qga6tjrsja1c0s16qj1tik54g3.pdf"
+    }
+  ],
+  "related": [
+    "negatoscop-kowolux-x3",
+    "negatoscop-kowolux-x4-eco-power-led",
+    "negatoscop-kowolux-x3-eco-power-led",
+    "negatoscop-kowolux-4-s"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-kowolux-4.html"
+}

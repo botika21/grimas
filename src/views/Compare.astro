@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import { industries, tx } from '../lib/data';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const cmp = ui.compare;
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: cmp.title, href: page(lang, 'compare') }];
+const indNames = JSON.stringify(Object.fromEntries(industries.map((i) => [i.id, tx(i.name, lang)])));
+const desc = { ro: 'Comparați 2–3 produse unul lângă altul: brand, categorie, date tehnice și domenii de utilizare.', hu: 'Hasonlítson össze 2–3 terméket egymás mellett: márka, kategória, műszaki adatok és alkalmazási területek.', en: 'Compare 2–3 products side by side: brand, category, technical data and application areas.' }[lang];
+---
+<Base lang={lang} title={cmp.title} description={desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={cmp.title} intro={desc} breadcrumbs={crumbs} />
+  <div class="container-page py-10" data-compare-page data-industries={indNames}>
+    <div data-compare-table hidden></div>
+    <div class="rounded-xl border border-dashed border-zinc-300 p-10 text-center" data-compare-empty>
+      <Icon name="compare" class="mx-auto size-10 text-zinc-400" />
+      <p class="mt-3 text-zinc-700">{cmp.empty}</p>
+      <a href={page(lang, 'products')} class="btn-dark mt-4">{ui.quote.browse}</a>
+    </div>
+  </div>
+</Base>

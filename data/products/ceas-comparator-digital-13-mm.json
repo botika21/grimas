@@ -1,0 +1,41 @@
+{
+  "id": "ceas-comparator-digital-13-mm",
+  "order": 530,
+  "featured": false,
+  "name": {
+    "ro": "Ceas comparator digital 13 mm",
+    "hu": "Digitális mérőóra, 13 mm",
+    "en": "Digital dial indicator, 13 mm"
+  },
+  "slug": {
+    "ro": "ceas-comparator-digital-13-mm",
+    "hu": "digitalis-meroora-13-mm",
+    "en": "digital-dial-indicator-13-mm"
+  },
+  "category": "dial-indicators",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/ceas-comparator-digital-13-mm-1.jpg"
+  ],
+  "short": {
+    "ro": "Ceas comparator Digital 13 mm",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Ceas comparator Digital 13 mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "ceas-comparator-pupitast",
+    "ceas-comparator-analogic-0-10-mm",
+    "ceas-comparator-digital-pentru-grosimi"
+  ],
+  "source": "https://www.grimascontrol.ro/ceas-comparator-digital-13-mm.html"
+}

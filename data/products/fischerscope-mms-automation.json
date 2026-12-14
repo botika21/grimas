@@ -1,0 +1,57 @@
+{
+  "id": "fischerscope-mms-automation",
+  "order": 1110,
+  "featured": false,
+  "name": {
+    "ro": "FISCHERSCOPE® MMS AUTOMATION",
+    "hu": "FISCHERSCOPE® MMS AUTOMATION",
+    "en": "FISCHERSCOPE® MMS AUTOMATION"
+  },
+  "slug": {
+    "ro": "fischerscope-mms-automation",
+    "hu": "fischerscope-mms-automation",
+    "en": "fischerscope-mms-automation"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/fischerscope-mms-automation-1.jpg"
+  ],
+  "short": {
+    "ro": "Caracteristici Sistem modular de măsurare a grosimii și conductivității stratului de acoperire Control de la distanță prin intermediul PLC Montați modulele de măsurare și sondele direct pe sistemul robot sau…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Caracteristici</strong></p><ul><li>Sistem modular de măsurare a grosimii și conductivității stratului de acoperire</li><li>Control de la distanță prin intermediul PLC</li><li>Montați modulele de măsurare și sondele direct pe sistemul robot sau pe stația de măsurare în linie</li><li>Modulul se conectează cu unitatea de bază prin intermediul unui cablu adecvat pentru lanțuri de tracțiune de până la 30 m lungime</li><li>Comunicare cu controlul la nivel superior prin Profinet sau prin interfața clasică RS-232</li><li>Pentru utilizare în orice mediu industrial</li></ul><p><strong> <br> Aplicații</strong></p><ul><li>Straturi izolatoare din punct de vedere electric pe diferite metale, de exemplu, vopsea pe oțel sau aluminiu</li><li>Straturi nemagnetizabile pe metale feroase, de ex. zinc, cupru sau crom pe oțel</li><li>Straturi de nichel galvanizat pe metale neferoase și materiale de bază izolatoare</li><li>Grosimea straturilor individuale de cupru pe plăcile de circuite multistrat</li><li>Testarea acoperirilor galvanice</li><li>Identificarea metalelor neferoase după conductivitatea lor electrică</li></ul><p><strong>Soluția optimă pentru măsurarea automată a grosimii acoperirii și testarea materialelor</strong></p><p>Sistemul de măsurare modular <strong>FISCHERSCOPE® MMS® Automation </strong>este soluția ideală pentru măsurarea în linie a grosimii stratului de acoperire și testarea materialelor. Interfețele sale standardizate permit integrarea rapidă în sistemele de management al calității și în procesele de fabricație automatizate. Fie că testați cu o singură sondă pe bratul unui robot industrial, fie că lucrați cu până la patru sonde în paralel într-o stație de măsurare direct în linia de producție: <strong>MMS Automation</strong> vă pune la îndemână toate metodele de măsurare electromagnetică Fischer.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "FISCHERSCOPE® MMS AUTOMATION 1",
+      "url": "https://www.grimascontrol.ro/fisiere/3.Catalog_BROC_AutomatedMeasuringSolutions_992-083_EN_WEB-1705475411.pdf"
+    }
+  ],
+  "related": [
+    "masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150",
+    "aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2",
+    "tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp",
+    "masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold"
+  ],
+  "source": "https://www.grimascontrol.ro/fischerscope%C2%AE-mms-automation.html"
+}

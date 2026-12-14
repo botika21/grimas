@@ -1,0 +1,53 @@
+{
+  "id": "cuplant-sonagel-ltht",
+  "order": 620,
+  "featured": false,
+  "name": {
+    "ro": "Cuplant Sonagel LTHT",
+    "hu": "Sonagel LTHT csatolóközeg",
+    "en": "Sonagel LTHT couplant"
+  },
+  "slug": {
+    "ro": "cuplant-sonagel-ltht",
+    "hu": "sonagel-ltht-csatolokozeg",
+    "en": "sonagel-ltht-couplant"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cuplant-sonagel-ltht-1.jpg"
+  ],
+  "short": {
+    "ro": "Sonagel LTHT Acest produs este utilizat pe toate tipurile cu suprafața metalica și permite o mișcare lină în timpul testării, la temperaturi ridicate.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Sonagel LTHT</p><p>Acest produs este utilizat pe toate tipurile cu suprafața metalica și permite o mișcare lină în timpul testării, la temperaturi ridicate.</p><p>Sonagel LTHT include produse chimice care nu permit uscarea la temperaturi ridicate, în același timp fiind fără alte materiale periculoase de. Cuplantul este ușor de îndepărtat cu solvenți, cum ar fi alcool, acetona sau hidrocarburi distilate.</p><p>Descompunere periculoase nu se produce la temperaturi ridicate, produsul va începe să se lichefieze la temperaturi de la 300 ° C. Sonagel LTHT este disponibil în recipiente de plastic de 1 litru și containere vrac de 5 litri (cu mâner).</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cuplant Sonagel LTHT 1",
+      "url": "https://www.grimascontrol.ro/fisiere/cuplant-sonagel-ltht-.pdf"
+    }
+  ],
+  "related": [
+    "cuplant-sonagel-w",
+    "traductoare-sirius-thm4-10z",
+    "cablu-ultrasonic-monofilar-pc-lz",
+    "traductoare-sirius-sma4-45"
+  ],
+  "source": "https://www.grimascontrol.ro/cuplant-sonagel-ltht-.html"
+}

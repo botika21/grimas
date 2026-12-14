@@ -1,0 +1,57 @@
+{
+  "id": "durimetru-fix-de-banc-ernst-at130-d",
+  "order": 880,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru de banc ERNST AT130 D",
+    "hu": "ERNST AT130 D asztali keménységmérő",
+    "en": "ERNST AT130 D benchtop hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-de-banc-ernst-at130-d",
+    "hu": "ernst-at130-d-asztali-kemenysegmero",
+    "en": "ernst-at130-d-benchtop-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-fix-de-banc-ernst-at130-d-1.jpg",
+    "products/durimetru-fix-de-banc-ernst-at130-d-2.jpg"
+  ],
+  "short": {
+    "ro": "Durimetrul AT130 D funcționează în conformitate cu metoda Rockwell și respectă toate standardele internaționale.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Durimetrul <strong>AT130 D</strong> funcționează în conformitate cu metoda Rockwell și respectă toate standardele internaționale.</p><p>Acesta este disponibil în 4 standuri diferite și cu microprocesor electronic de citire automată, ceea ce face din AT130 D un durimetru versatil, economic și precis.</p><p>Presarcina și sarcina sunt aplicate în mod automat prin simplă apăsare a levierului.</p><p>Abilitatea de a fixa piesele cu forme dificile confera un plus de avantaj în timpul testarilor.</p><p>Procesul de testare este simplu, rapid și precis, fără probleme la schimbarea materialelor testate și cu respectarea deplină a standardelor de testare a durității în scala Rockwell.</p><p><strong>HEAD TEST DR</strong> (sarcini standard, Rockwell)</p><p>- Sarcina de test : Rockwell 588, 980, 1471N (60, 100, 150Kp)</p><p>Brinell 612, 1226, 1839N (62,5, 125, 187.5Kp)</p><p>- Presarcina : 98N (10 Kp)</p><p>- Scale de duritate incorporate : HRA, HRB, HRC, DRU, HRF, HRG, ASR, HRE, HRK, Brinell HB30;</p><p>- Alte scale la cerere !</p><p><strong>HEAD TEST DSR </strong>(sarcini standard superficiale, Rockwell)</p><p>Sarcinile de Test : Rockwell 147, 294, 441N (15, 30, 45Kp)</p><p>Brinell 98, 153, 306N (10, 15,6, 31.2Kp)</p><p>Presarcina : 29.4N (3 Kp)</p><p>- Scale de duritate incorporate : HR15N, HR30N, HR45N, HR15T, HR30T,</p><p>HR45T, HR15W, HR30W, HR45W;</p><p>- Alte scale la cerere !</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru fix de banc Ernst - AT130 D 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-fix-de-banc-ernst---at130-d.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-fix-de-banc-ernst-at250",
+    "durimetru-automat-ernst-twin",
+    "durimetru-fix-de-banc-ernst-esatest-mtr",
+    "durimetru-universal-kb-3000"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-fix-de-banc-ernst---at130-d.html"
+}

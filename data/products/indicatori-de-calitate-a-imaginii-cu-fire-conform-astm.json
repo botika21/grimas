@@ -1,0 +1,53 @@
+{
+  "id": "indicatori-de-calitate-a-imaginii-cu-fire-conform-astm",
+  "order": 1170,
+  "featured": false,
+  "name": {
+    "ro": "Indicatori de calitate a imaginii cu fire conform ASTM",
+    "hu": "Huzalos képminőség-jelzők (ASTM)",
+    "en": "Wire image quality indicators (ASTM)"
+  },
+  "slug": {
+    "ro": "indicatori-de-calitate-a-imaginii-cu-fire-conform-astm",
+    "hu": "huzalos-kepminoseg-jelzok-astm",
+    "en": "wire-image-quality-indicators-astm"
+  },
+  "category": "rt-accessories",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/indicatori-de-calitate-a-imaginii-cu-fire-conform-astm-1.jpg",
+    "products/indicatori-de-calitate-a-imaginii-cu-fire-conform-astm-2.jpg"
+  ],
+  "short": {
+    "ro": "Indicatori de calitate a imaginii în radiografii - IQI 1 A 50 mm - IQI 1 B 50 mm - IQI 1 C 50 mm - IQI 1 D 50 mm",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Indicatori de calitate a imaginii în radiografii</p><p>- IQI 1 A 50 mm<br> - IQI 1 B 50 mm<br> - IQI 1 C 50 mm<br> - IQI 1 D 50 mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "metre-rulete-radiografice-cu-cifre-din-plumb",
+    "rame-de-developare-kowotest",
+    "trusa-operator-gamma-cu-cifre-si-litere-de-pb",
+    "matrite-caractere-din-plumb"
+  ],
+  "source": "https://www.grimascontrol.ro/indicatori-de-calitate-a-imaginii-cu-fire-conform-astm-.html"
+}

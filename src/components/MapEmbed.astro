@@ -1,0 +1,20 @@
+---
+/** Cookie-friendly map: nothing is loaded from Google until the visitor clicks (or has accepted "external media"). */
+import Icon from './Icon.astro';
+import { t } from '../lib/i18n';
+import type { Lang } from '../lib/routes';
+interface Props { lang: Lang; query: string; title: string }
+const { lang, query, title } = Astro.props;
+const ui = t(lang);
+const src = `https://www.google.com/maps?q=${encodeURIComponent(query)}&hl=${lang}&z=15&output=embed`;
+const open = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+---
+<div class="relative aspect-[4/3] overflow-hidden rounded-xl border border-zinc-200 bg-zinc-100 sm:aspect-[16/9]" data-map data-map-src={src} data-map-title={title}>
+  <div class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[repeating-linear-gradient(45deg,#f4f4f5_0_12px,#ececee_12px_24px)] p-6 text-center" data-map-placeholder>
+    <Icon name="pin" class="size-9 text-ink-900" />
+    <p class="max-w-sm text-sm text-zinc-700">{ui.map.notice}</p>
+    <button type="button" class="btn-dark" data-map-load>{ui.map.load}</button>
+    <label class="flex items-center gap-2 text-xs text-zinc-700"><input type="checkbox" class="checkbox !mt-0" data-map-remember />{ui.map.remember}</label>
+    <a href={open} target="_blank" rel="noopener" class="link text-sm">{ui.map.open}<Icon name="external" class="ml-1 inline size-3.5" /></a>
+  </div>
+</div>

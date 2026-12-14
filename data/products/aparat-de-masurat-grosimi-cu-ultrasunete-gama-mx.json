@@ -1,0 +1,61 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx",
+  "order": 120,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete gama MX",
+    "hu": "MX család – ultrahangos falvastagságmérő",
+    "en": "MX range ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx",
+    "hu": "mx-csalad-ultrahangos-falvastagsagmero",
+    "en": "mx-range-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-dakota",
+  "brand": "dakota",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx-1.jpg",
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx-2.jpg"
+  ],
+  "short": {
+    "ro": "Instrumentul de măsurare a grosimii coroziunii Dakota MX este disponibil în două modele: MX1-DL și MX2-DL.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrumentul de măsurare a grosimii coroziunii Dakota MX este disponibil în două modele: MX1-DL și MX2-DL. Ambele modele oferă o reprezentare grafică a grosimii unui material, ideală pentru analiza precisă și identificarea gropilor și a zonelor corodate.</p><p>MX1-DL: 250 de citiri pe secundă în modul scanare, stochează până la 4 GB de date împreună cu formele de undă ale acestora.</p><p>MX2-DL: Pe lângă toate caracteristicile MX1-DL, dispune și de un afișaj A-Scan, care permite utilizatorilor să interpreteze și să controleze complet citirile măsurătorilor. Utilizatorul poate selecta să vizualizeze fie forma de undă completă (RF), fie forma de undă rectificată (RECT), afișând ciclul pozitiv sau negativ al formei de undă complete.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete gama MX 1",
+      "url": "https://www.grimascontrol.ro/fisiere/MX1-DL-1740662913.pdf"
+    },
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete gama MX 2",
+      "url": "https://www.grimascontrol.ro/fisiere/MX2-DL-1740662993.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-9",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pvx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx.html"
+}

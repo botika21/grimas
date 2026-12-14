@@ -1,0 +1,63 @@
+{
+  "id": "masina-de-debitat-micracut-202",
+  "order": 1450,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de debitat Micracut 202",
+    "hu": "Micracut 202 darabológép",
+    "en": "Micracut 202 cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-micracut-202",
+    "hu": "micracut-202-darabologep",
+    "en": "micracut-202-cut-off-machine"
+  },
+  "category": "sample-prep-cutting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-debitat-micracut-202-1.jpg",
+    "products/masina-de-debitat-micracut-202-2.jpg",
+    "products/masina-de-debitat-micracut-202-3.jpg"
+  ],
+  "short": {
+    "ro": "Mașina automată de mare viteza pentru tăiere precisă, programabilă cu un ecran tactil de 5,7” HMI, cu unitate de comanda PLC produsă de Siemens, afișarea color a parametrilor pe display-ul LCD.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina automată de mare viteza pentru tăiere precisă, programabilă cu un ecran tactil de 5,7” HMI, cu unitate de comanda PLC produsă de Siemens, afișarea color a parametrilor pe display-ul LCD. Sistem de alimentare mobil, motorul de tăiere este compact cu viteza discului variabilă între 500 și 5000 rpm, alimentare automată la viteze ajustabile, sistem motorizat de poziționare cu afișare pe ecranul LCD, are o librarie de programe de tăiere pentru diferite materiale. Are capacitatea de a i se monta o roata de șlefuire cu diamant pentru aplicații ce necesită sectiuni inguste, cu unitate de răcire inclusa, complet și gata de operații. Fără sistem de prindere și fără menghina</p><p>Include un set standard de consumabile compus din:</p><p>*1 disc de tăiere cu diamant ce are diametrul de 200mm</p><p>*10 discuri subțiri abrazive cu diametrul de 200mm</p><p>*1 l lichid de răcire Metcool II</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de debitat Micracut 202 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-debitat-micracut-201.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-servocut-402",
+    "masina-de-debitat-metacut-302",
+    "masina-de-debitat-servocut-302",
+    "masina-de-debitat-servocut-602"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-micracut-202.html"
+}

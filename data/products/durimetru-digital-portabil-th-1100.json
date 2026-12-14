@@ -1,0 +1,60 @@
+{
+  "id": "durimetru-digital-portabil-th-1100",
+  "order": 860,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru digital portabil TH-1100",
+    "hu": "TH-1100 hordozható digitális keménységmérő",
+    "en": "TH-1100 portable digital hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-digital-portabil-th-1100",
+    "hu": "th-1100-hordozhato-digitalis-kemenysegmero",
+    "en": "th-1100-portable-digital-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-digital-portabil-th-1100-1.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru digital TH-1100 Orice produs metalic cu o masă solida de minimim de 2 kg poate fi testat conform principiului Leeb.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Durimetru digital TH-1100</h3><p>Orice produs metalic cu o masă solida de minimim de 2 kg poate fi testat conform principiului Leeb.</p><p>Pe ecran se afișează valorile de duritate în toate scalele comune cum ar fi: HLD, HB, HRC, HRA, HRB, HV și HS.</p><p>Instrumentul este echipat cu baterii reîncărcabile care oferă 16 ore de funcționare continuă.</p><ul><li><p>Afișare directă a valorilor de duritate în Rockwell HRB, HRC, Vickers HV, Brinell HB, Shore HS, Leebs HLD;</p></li><li><p>Rezultatele testelor apar direct pe ecranul mare;</p></li><li><p>Dispozitiv de Impact D integrat, nu există cabluri;</p></li><li><p>Memorie de până la 99 de fișiere de grup date;</p></li><li><p>Testele în orice unghi, chiar și cu susul în jos;</p></li><li><p>Ecran LCD de înaltă calitate;</p></li><li><p>Afișaj capacitate baterie;</p></li><li><p>Manipulare simplă și cheltuieli de testare reduse;</p></li></ul><p><strong>Specificații tehnice: </strong></p><p>Dispozitiv standard de impact integrat: D</p><p>Duritate Scale: HLD, HB, HRC, HRA, HRB, HV, HS</p><p>Toleranță de: 0,5% la 800HLD</p><p>Memorie: 99 fișiere</p><p>Ieșire: NU</p><p>Min. rugozitate suprafața piesei de măsurat: 1.6μ (Ra)</p><p>Max. piesei duritate: 960HLD</p><p>Min. rază de prelucrat: (convex / concav) Rmin = 50mm (cu inel de suport Rmin = 10mm)</p><p>Min. Greutatea piesei: 2 ~ 5 kg pe suport stabil 0,05 ~ 2 kg cu cuplaj compact</p><p>Min. 5mm grosimea piesei cuplat</p><p>Min. grosimea straturilor întărite: 0.8mm</p><p>Timp de încărcare: 3 oră</p><p>Timpul de lucru continuu :16 ore</p><p>Putere baterie reîncărcabilă: Li</p><p>Temperatura de operare: 0 ~ 40 ℃</p><p>Dimensiuni: 145 × 35 × 30mm</p><p>Greutate: 110 g</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru digital portabil TH-1100 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-digital-portabil-th-1100.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-portabil-ernst-ste-poldi",
+    "durimetru-portabil-computest-e",
+    "durimetru-portabil-dinamic-tip-th-110",
+    "durimetru-digital-portabil-th170"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-digital-portabil-th-1100.html"
+}

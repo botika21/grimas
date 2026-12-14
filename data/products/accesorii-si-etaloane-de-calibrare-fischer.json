@@ -1,0 +1,55 @@
+{
+  "id": "accesorii-si-etaloane-de-calibrare-fischer",
+  "order": 40,
+  "featured": false,
+  "name": {
+    "ro": "Accesorii și etaloane de calibrare Fischer",
+    "hu": "Fischer tartozékok és kalibráló etalonok",
+    "en": "Fischer accessories and calibration standards"
+  },
+  "slug": {
+    "ro": "accesorii-si-etaloane-de-calibrare-fischer",
+    "hu": "fischer-tartozekok-es-kalibralo-etalonok",
+    "en": "fischer-accessories-and-calibration-standards"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/accesorii-si-etaloane-de-calibrare-fischer-1.jpg",
+    "products/accesorii-si-etaloane-de-calibrare-fischer-2.jpg",
+    "products/accesorii-si-etaloane-de-calibrare-fischer-3.jpg",
+    "products/accesorii-si-etaloane-de-calibrare-fischer-4.jpg"
+  ],
+  "short": {
+    "ro": "Accesorii : Standarde de calibrare (etaloane), standuri de sprijin, suporti pentru eșantioane etc.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Accesorii :</strong></p><p>Standarde de calibrare (etaloane), standuri de sprijin, suporti pentru eșantioane etc.</p><p><strong>Etaloane de calibrare:</strong></p><ul><li>Etaloane pentru grosime de acoperire, de exemplu folii;</li><li>Etaloane pentru ferită;</li><li>Etaloane pentru conductivitate;</li><li>Multe dintre ele cu certificat de calibrare din fabrică, (la cerere)</li><li>accesorii suplimentare</li><li>Accesorii extensive completeze liniile noastre de produse.</li><li>Standuri Manually- și cu motor de sprijin pentru măsurători foarte precise</li><li>Deținătorii de propoziții în diferite modele</li><li>Manșoane de protecție pentru instrumente</li><li>Adaptoare</li><li>și mult mai mult pentru a facilita utilizarea de zi cu zi</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold",
+    "masurarea-de-acoperiri-foarte-subtiri-organice-betascope",
+    "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350",
+    "sonde-pentru-instrumentele-fischer"
+  ],
+  "source": "https://www.grimascontrol.ro/accesorii-si-etaloane-de-calibrare-fischer.html"
+}

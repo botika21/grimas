@@ -1,0 +1,46 @@
+{
+  "id": "ceas-comparator-pupitast",
+  "order": 550,
+  "featured": false,
+  "name": {
+    "ro": "Ceas comparator cu pârghie (pupitast)",
+    "hu": "Karos mérőóra (pupitast)",
+    "en": "Lever dial test indicator"
+  },
+  "slug": {
+    "ro": "ceas-comparator-cu-parghie-pupitast",
+    "hu": "karos-meroora-pupitast",
+    "en": "lever-dial-test-indicator"
+  },
+  "category": "dial-indicators",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/ceas-comparator-pupitast-1.jpg"
+  ],
+  "short": {
+    "ro": "Ceas comparator , pupitast",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Ceas comparator , pupitast</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Ceas comparator (pupitast) 1",
+      "url": "https://www.grimascontrol.ro/fisiere/ceas-comparator-pupitast.pdf"
+    }
+  ],
+  "related": [
+    "ceas-comparator-digital-13-mm",
+    "ceas-comparator-digital-pentru-grosimi",
+    "ceas-comparator-analogic-0-10-mm"
+  ],
+  "source": "https://www.grimascontrol.ro/ceas-comparator-pupitast.html"
+}

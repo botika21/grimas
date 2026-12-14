@@ -1,0 +1,149 @@
+{
+  "id": "masina-de-debitat-servocut-302",
+  "order": 1460,
+  "featured": true,
+  "name": {
+    "ro": "Mașină de debitat Servocut 302",
+    "hu": "Servocut 302 darabológép",
+    "en": "Servocut 302 cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-servocut-302",
+    "hu": "servocut-302-darabologep",
+    "en": "servocut-302-cut-off-machine"
+  },
+  "category": "sample-prep-cutting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-debitat-servocut-302-1.jpg",
+    "products/masina-de-debitat-servocut-302-2.jpg",
+    "products/masina-de-debitat-servocut-302-3.jpg",
+    "products/masina-de-debitat-servocut-302-4.jpg"
+  ],
+  "short": {
+    "ro": "Mașină programabilă de debitare abrazivă automată cu ecran tactil HMI de 5,7\" și control PLC Siemens, pentru tăieturi de până la 90/110 mm.",
+    "hu": "Programozható automata abrazív darabológép 5,7\"-os érintőképernyős HMI-vel és Siemens PLC vezérléssel, 90/110 mm-es vágási kapacitással.",
+    "en": "Programmable automatic abrasive cut-off machine with 5.7\" HMI touchscreen and Siemens PLC control, cutting capacity up to 90/110 mm."
+  },
+  "description": {
+    "ro": "<p>Mașina programabilă pentru tăiere abrazivă automată cu un touch screen HMI de 5,7” (170 cm), cu sistem de control PLC produs de Siemens. Dispune de o roata de acționare a tăierii manuală și de un sistem de alimentare automat al mesei pt tăiere, cu diverse metode de tăiere, programabilă cu display LCD color pentru afișarea parametrilor, poziționarea obiectului în axa X și Y este motorizată și precisă ( axa X pentru tăierea plan paralel este opțională), poziționare manuală a discului de tăiere pe axa Z. Controlul caii de alimentare este integrată, rata de alimentare ajustabila este dependenta de putere, forta de tăiere variabilă, mod tăiere pulsator, afișare grafic­­ de tăiere, motor de tăiere compact, viteza de tăiere 2800 rpm cu sistem electric de frânare, capacitatea de tăiere de până la 90/110 mm din material, cu discuri de tăiere de până la ø250/300mm. Masa cu sloturi în forma de T facuta din oțel inoxidabil, baza este turnata dintr-un aliaj rezistent, sistem de răcire cu o capacitate de 80l, gata de operații. Fără sistem de prindere.</p><p>Include un set standard de consumabile compus din:</p><p>*o gama variata de 20 de discuri pentru tăiere cu diametrul de 300mm</p><p>*5l de lichid de răcire Metcool.</p><p>Disponibil în variantele Servocut 302, 402, 502, 602</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Poziționare motorizată pe axele X și Y",
+      "Avans automat al mesei, mod de tăiere pulsatoriu",
+      "Motor de 2800 rpm cu frână electrică",
+      "Masă din oțel inoxidabil cu canale T, răcire 80 l"
+    ],
+    "hu": [
+      "Motoros X- és Y-tengelyes pozicionálás",
+      "Automatikus asztalelőtolás, impulzusos vágási mód",
+      "2800 1/perc motor elektromos fékkel",
+      "T-hornyos rozsdamentes asztal, 80 l-es hűtés"
+    ],
+    "en": [
+      "Motorised X and Y positioning",
+      "Automatic table feed, pulse cutting mode",
+      "2800 rpm motor with electric brake",
+      "Stainless T-slot table, 80 l cooling unit"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Laboratoare metalografice",
+      "Pregătirea probelor"
+    ],
+    "hu": [
+      "Metallográfiai laborok",
+      "Mintaelőkészítés"
+    ],
+    "en": [
+      "Metallography labs",
+      "Sample preparation"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Capacitate de tăiere",
+        "hu": "Vágási kapacitás",
+        "en": "Cutting capacity"
+      },
+      "value": {
+        "ro": "90 / 110 mm"
+      }
+    },
+    {
+      "label": {
+        "ro": "Disc de tăiere",
+        "hu": "Vágókorong",
+        "en": "Cut-off wheel"
+      },
+      "value": {
+        "ro": "Ø 250 / 300 mm"
+      }
+    },
+    {
+      "label": {
+        "ro": "Turație",
+        "hu": "Fordulatszám",
+        "en": "Speed"
+      },
+      "value": {
+        "ro": "2800 rpm"
+      }
+    },
+    {
+      "label": {
+        "ro": "Rezervor răcire",
+        "hu": "Hűtőtartály",
+        "en": "Coolant tank"
+      },
+      "value": {
+        "ro": "80 l"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Masina de debitat Servocut 302 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-debitat-servocut-302.pdf"
+    },
+    {
+      "title": "Masina de debitat Servocut 302 2",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-debitat-servocut-3021.pdf"
+    },
+    {
+      "title": "Masina de debitat Servocut 302 3",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-debitat-servocut-3021.pdf"
+    },
+    {
+      "title": "Masina de debitat Servocut 302 4",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-debitat-servocut-3021.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-metacut-302",
+    "masina-de-debitat-servocut-602",
+    "masina-de-debitat-servocut-502",
+    "masina-de-debitat-micracut-202"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-servocut-302.html"
+}

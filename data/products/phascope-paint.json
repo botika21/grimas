@@ -1,0 +1,59 @@
+{
+  "id": "phascope-paint",
+  "order": 2150,
+  "featured": false,
+  "name": {
+    "ro": "PHASCOPE® PAINT",
+    "hu": "PHASCOPE® PAINT",
+    "en": "PHASCOPE® PAINT"
+  },
+  "slug": {
+    "ro": "phascope-paint",
+    "hu": "phascope-paint",
+    "en": "phascope-paint"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/phascope-paint-1.jpg",
+    "products/phascope-paint-2.jpg",
+    "products/phascope-paint-3.jpg"
+  ],
+  "short": {
+    "ro": "PHASCOPE® PAINT \"Stiloul\" care măsoară grosimea stratului de acoperire ! Instrumentul PHASCOPE® PAINT este ideal pentru măsurarea tuturor straturilor de vopsea mai groase - aplicabile în industrie variind de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>PHASCOPE® PAINT</strong><br> \"Stiloul\" care măsoară grosimea stratului de acoperire !</p><p>Instrumentul PHASCOPE® PAINT este ideal pentru măsurarea tuturor straturilor de vopsea mai groase - aplicabile în industrie variind de la automotive pina la protecția împotriva coroziunii. Doriti să testați rapid pe piese diferite, aleatoriu, dintr-o linie de producție ? Doriti sa documentati defectiunile la un singur control ? Sau să controlati piesele vopsite primite ? Pentru toate aceste sarcini și multe altele, PHASCOPE® PAINT este un instrument util în buzunarul dumneavoastra !<br> La utilizarea instrumentului pe piese din diverse aliaje de aluminiu, conductibilitățile lor diferite, pot influența măsurarea grosimii de strat acoperitor. De aceea, PHASCOPE® PAINT este echipat cu o caracteristică de compensare a conductivitatii care asigură rezultate precise la măsurare.<br> În plus față de măsurătorile în puncte diferite, PHASCOPE® PAINT are un mod continuu de măsurare pentru testarea suprafețelor mari - cu până la 70 de măsurători pe minut.<br> <strong>Avantaje :</strong><br> - LED-urile de semnal avertizează imediat utilizatorul asupra defectelor de acoperire;<br> - Aplicația intuitivă face ca crearea și trimiterea rapoartelor de măsurare să fie foarte ușoară:<br> - Calculează rapid capacitatea de proces cu doar câteva măsurători;<br> - Bateria durează până la 8 ore de utilizare;<br> <strong>Caracteristici :</strong><br> - Măsurarea grosimii stratului pe metale feroase și neferoase;<br> - Măsuratori care utilizează metoda curenților turbionari sensibili de fază;<br> - Domeniu de măsurare de <strong>0 - 2500 μm</strong><br> - Carcasa robustă conform normei IP65 protejează electronica sensibilă la condiții dure;<br> - Conform cu standardele:<br> DIN EN ISO 2360, ASTM D7091,<br> DIN EN ISO 2178 și DIN EN ISO 21968</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "PHASCOPE® PAINT 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-pentru-masurarea-grosimii-de-strat-fischer-phascope.pdf"
+    }
+  ],
+  "related": [
+    "software-fischer-data-center",
+    "fischerscope-mms-automation",
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+    "masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30"
+  ],
+  "source": "https://www.grimascontrol.ro/phascope%C2%AE-paint.html"
+}

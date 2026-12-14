@@ -1,0 +1,39 @@
+{
+  "id": "sursa-de-radiatii-gammamat-tsi-31-si-51",
+  "order": 2440,
+  "featured": false,
+  "name": {
+    "ro": "Surse de radiații GammaMat TSI 3/1 și 5/1",
+    "hu": "GammaMat TSI 3/1 és 5/1 gamma-sugárforrás",
+    "en": "GammaMat TSI 3/1 and 5/1 gamma radiation source"
+  },
+  "slug": {
+    "ro": "surse-de-radiatii-gammamat-tsi-3-1-si-5-1",
+    "hu": "gammamat-tsi-3-1-es-5-1-gamma-sugarforras",
+    "en": "gammamat-tsi-3-1-and-5-1-gamma-radiation-source"
+  },
+  "category": "rt-gamma",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/sursa-de-radiatii-gammamat-tsi-31-si-51-1.jpg"
+  ],
+  "short": {
+    "ro": "“GammaMat TSI 3/1 și 5/1 ”, Instalații pentru radiografie industriala cu raze Gamma Specificații : Normele produsului :DIN 45115 partea 4 și ISO 3999: 2000, Clasa P, Categoria 2 Izotop: Ir-192 în formă…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>“GammaMat TSI 3/1 și 5/1 ”, </strong></p><h3>Instalații pentru radiografie industriala cu raze Gamma</h3><p><strong>Specificații :</strong><br> Normele produsului :DIN 45115 partea 4 și ISO 3999: 2000, Clasa P, Categoria 2</p><p><strong>Izotop:</strong><br> Ir-192 în formă specială<br> Perioada de injumatatire: 73.8 zile</p><p><strong>Doza la suprafață:</strong><br> Max. 2 mSv / h<br> <strong>Domeniul de temperatură:</strong><br> -40 ° C până la + 50 ° C<br> Conform ISO 3999 : 2000,5.1.4<br> <strong>Dimensiuni generale:</strong><br> Lungime: 350 mm (13 \"3/4)<br> Lățime: 132 mm (5 \"3/4)<br> Înălțime: 222 mm (8 \"3/4)<br> <strong>Materiale utilizate:</strong><br> - Carcasa exterioară: oțel CrNi, aluminiu turnat<br> - Protecția : Uraniu sărăcit max. 0,4% U-235<br> Activitate specifică &lt;18.50 MBq / kg</p><p><table><tbody><tr><td> </td> <td>GammaMat</td> <td>TSI 3/1</td> <td>TSI 5/1</td></tr><tr><td>Activitate</td> <td> </td> <td>3.00 TBq</td> <td>5.00 TBq</td></tr><tr><td> </td> <td> </td> <td>(80 Ci)</td> <td>(135 Ci)</td></tr><tr><td>Greutate uraniu saracit</td> <td> </td> <td>10.9 kg</td> <td>13.0 kg</td></tr><tr><td> </td> <td> </td> <td>(24 lb)</td> <td>(28,4 lb)</td></tr><tr><td>Greutate dispozitiv</td> <td> </td> <td>19 Kg</td> <td>22 Kg</td></tr></tbody></table></p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "surse-de-radiatii-gammamat-se"
+  ],
+  "source": "https://www.grimascontrol.ro/sursa-de-radiatii-gammamat-tsi-31-si-51.html"
+}

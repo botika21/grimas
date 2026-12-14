@@ -1,0 +1,63 @@
+{
+  "id": "masina-de-debitat-micracut-152",
+  "order": 1440,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de debitat Micracut 152",
+    "hu": "Micracut 152 darabológép",
+    "en": "Micracut 152 cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-micracut-152",
+    "hu": "micracut-152-darabologep",
+    "en": "micracut-152-cut-off-machine"
+  },
+  "category": "sample-prep-cutting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-debitat-micracut-152-1.jpg",
+    "products/masina-de-debitat-micracut-152-2.jpg",
+    "products/masina-de-debitat-micracut-152-3.jpg"
+  ],
+  "short": {
+    "ro": "Tăiere de precizie, cu display digital, motor puternic de 100W, viteza variabilă între 0 și 1000 rpm, cu micromoetru digital pentru poziționarea specimenului, sistem de greutati pentru contrabalansarea…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Tăiere de precizie, cu display digital, motor puternic de 100W, viteza variabilă între 0 și 1000 rpm, cu micromoetru digital pentru poziționarea specimenului, sistem de greutati pentru contrabalansarea alunecarii, unitatea de răcire poate fi scoasa, comutator automat pentru tăiere, pentru discuri de până la 150mm diametru.</p><p>Include un set standard de consumabile compus din:</p><p>*1 disc de tăiere cu diamant ce are 150mm diametru</p><p>*1l lichid de răcire Metcool II</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de debitat Micracut 152 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-debitat-micracut-152.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-micracut-202",
+    "masina-de-debitat-metacut-302",
+    "masina-de-debitat-servocut-602",
+    "masina-de-debitat-servocut-302"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-micracut-152.html"
+}

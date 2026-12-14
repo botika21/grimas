@@ -1,0 +1,53 @@
+{
+  "id": "trusa-operator-gamma-cu-cifre-si-litere-de-pb",
+  "order": 2540,
+  "featured": false,
+  "name": {
+    "ro": "Trusă operator gamma cu cifre și litere de Pb",
+    "hu": "Gamma operátor készlet ólom betűkkel és számokkal",
+    "en": "Gamma operator kit with lead letters and numbers"
+  },
+  "slug": {
+    "ro": "trusa-operator-gamma-cu-cifre-si-litere-de-pb",
+    "hu": "gamma-operator-keszlet-olom-betukkel-es-szamokkal",
+    "en": "gamma-operator-kit-with-lead-letters-and-numbers"
+  },
+  "category": "rt-accessories",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/trusa-operator-gamma-cu-cifre-si-litere-de-pb-1.jpg",
+    "products/trusa-operator-gamma-cu-cifre-si-litere-de-pb-2.jpg"
+  ],
+  "short": {
+    "ro": "Trusa se compune din: - 1 x Cutie pentru cifre și litere din plumb - 100 x cifre din plumb pe suport din plastic, 10 seturi 0 – 9 - 78 x litere din plumb pe suport din plastic, 3 seturi A – Z …",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Trusa se compune din:<br> - 1 x Cutie pentru cifre și litere din plumb<br> - 100 x cifre din plumb pe suport din plastic, 10 seturi 0 – 9<br> - 78 x litere din plumb pe suport din plastic, 3 seturi A – Z<br> - 25 x semne din plumb, 5 seturi cratimă, multiplica, săgeată sus<br> - 5 x săgeți fante<br> - 2 x magneți pentru ICI uri și caractere<br> - 2 x benzi de 0,5 m pentru alinierea și aplicarea caracterelor<br> - 5 x benzi magnetice pentru alinierea și aplicarea caracterelor<br> - 3 x cleme din metal pentru prinderea benzilor<br>Dimensiunile trusei : 340 x 245 x 70 mm<br> Greutate : 2,6 kg</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "casete-din-pvc-inchidere-cu-arici-pentru-filme-radiografice-nif",
+    "matrite-caractere-din-plumb",
+    "metre-rulete-radiografice-cu-cifre-din-plumb",
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1"
+  ],
+  "source": "https://www.grimascontrol.ro/trusa-operator-gamma-cu-cifre-si-litere-de-pb.html"
+}

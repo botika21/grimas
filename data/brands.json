@@ -1,0 +1,255 @@
+[
+ {
+  "id": "fischer",
+  "name": "Helmut Fischer",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 45
+ },
+ {
+  "id": "sonatest",
+  "name": "Sonatest",
+  "country": {
+   "ro": "Marea Britanie",
+   "hu": "Egyesült Királyság",
+   "en": "United Kingdom"
+  },
+  "logo": null,
+  "productCount": 22
+ },
+ {
+  "id": "dakota",
+  "name": "Dakota Ultrasonics",
+  "country": {
+   "ro": "SUA",
+   "hu": "USA",
+   "en": "USA"
+  },
+  "logo": null,
+  "productCount": 6
+ },
+ {
+  "id": "kowotest",
+  "name": "KOWOTEST",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 16
+ },
+ {
+  "id": "ernst",
+  "name": "ERNST",
+  "country": {
+   "ro": "Elveția",
+   "hu": "Svájc",
+   "en": "Switzerland"
+  },
+  "logo": null,
+  "productCount": 11
+ },
+ {
+  "id": "metkon",
+  "name": "METKON",
+  "country": null,
+  "logo": null,
+  "productCount": 23
+ },
+ {
+  "id": "fujifilm",
+  "name": "FUJIFILM",
+  "country": {
+   "ro": "Japonia",
+   "hu": "Japán",
+   "en": "Japan"
+  },
+  "logo": null,
+  "productCount": 6
+ },
+ {
+  "id": "pfinder",
+  "name": "PFINDER",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 4
+ },
+ {
+  "id": "kb",
+  "name": "KB Prüftechnik",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 4
+ },
+ {
+  "id": "colenta",
+  "name": "COLENTA",
+  "country": {
+   "ro": "Austria",
+   "hu": "Ausztria",
+   "en": "Austria"
+  },
+  "logo": null,
+  "productCount": 3
+ },
+ {
+  "id": "inspectis",
+  "name": "INSPECTIS",
+  "country": null,
+  "logo": null,
+  "productCount": 3
+ },
+ {
+  "id": "magnaflux",
+  "name": "Magnaflux",
+  "country": null,
+  "logo": null,
+  "productCount": 2
+ },
+ {
+  "id": "wohler",
+  "name": "Wöhler",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 3
+ },
+ {
+  "id": "testo",
+  "name": "testo",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 2
+ },
+ {
+  "id": "calbe",
+  "name": "CALBE CHEMIE",
+  "country": null,
+  "logo": null,
+  "productCount": 2
+ },
+ {
+  "id": "pce",
+  "name": "PCE Instruments",
+  "country": null,
+  "logo": null,
+  "productCount": 1
+ },
+ {
+  "id": "jutec",
+  "name": "JUTEC",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 7
+ },
+ {
+  "id": "akasel",
+  "name": "Akasel",
+  "country": null,
+  "logo": null,
+  "productCount": 1
+ },
+ {
+  "id": "sonaspection",
+  "name": "Sonaspection",
+  "country": null,
+  "logo": null,
+  "productCount": 1
+ },
+ {
+  "id": "spectruma",
+  "name": "Spectruma Analytik",
+  "country": null,
+  "logo": null,
+  "productCount": 6
+ },
+ {
+  "id": "hegewald-peschke",
+  "name": "Hegewald & Peschke",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 9
+ },
+ {
+  "id": "foerster",
+  "name": "FOERSTER",
+  "country": null,
+  "logo": null,
+  "productCount": 3
+ },
+ {
+  "id": "yxlon",
+  "name": "YXLON",
+  "country": {
+   "ro": "Germania",
+   "hu": "Németország",
+   "en": "Germany"
+  },
+  "logo": null,
+  "productCount": 0
+ },
+ {
+  "id": "hirox",
+  "name": "Hirox",
+  "country": {
+   "ro": "Japonia",
+   "hu": "Japán",
+   "en": "Japan"
+  },
+  "logo": null,
+  "productCount": 1
+ },
+ {
+  "id": "ash",
+  "name": "ASH",
+  "country": {
+   "ro": "Irlanda",
+   "hu": "Írország",
+   "en": "Ireland"
+  },
+  "logo": null,
+  "productCount": 4
+ },
+ {
+  "id": "extech",
+  "name": "Extech",
+  "country": null,
+  "logo": null,
+  "productCount": 2
+ },
+ {
+  "id": "heine",
+  "name": "HEINE",
+  "country": null,
+  "logo": null,
+  "productCount": 2
+ }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "lupa-de-precizie-cu-grila-de-masurare-2",
+  "order": 1350,
+  "featured": false,
+  "name": {
+    "ro": "Lupă de precizie cu grilă de măsurare (model 2)",
+    "hu": "Precíziós nagyító mérőskálával (2. modell)",
+    "en": "Precision magnifier with measuring reticle (model 2)"
+  },
+  "slug": {
+    "ro": "lupa-de-precizie-cu-grila-de-masurare-model-2",
+    "hu": "precizios-nagyito-meroskalaval-2-modell",
+    "en": "precision-magnifier-with-measuring-reticle-model-2"
+  },
+  "category": "magnifiers-classic",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/lupa-de-precizie-cu-grila-de-masurare-2-1.jpg"
+  ],
+  "short": {
+    "ro": "Lupa de precizie cu grila de măsurare - pentru măsurarea și documentarea defectelor sau imperfecțiunilor",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Lupa de precizie cu grila de măsurare</p><p>- pentru măsurarea și documentarea defectelor sau imperfecțiunilor</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Lupa de precizie cu grila de masurare 2 1",
+      "url": "https://www.grimascontrol.ro/fisiere/lupa-de-precizie-cu-grila-de-masurare-2.pdf"
+    }
+  ],
+  "related": [
+    "lupa-simpla-pentru-inspectie-sau-citit",
+    "lupa-cu-iluminare-1",
+    "lupa-cu-iluminare-2",
+    "lupa-de-precizie-cu-grila-de-masurare-1"
+  ],
+  "source": "https://www.grimascontrol.ro/lupa-de-precizie-cu-grila-de-masurare-2.html"
+}

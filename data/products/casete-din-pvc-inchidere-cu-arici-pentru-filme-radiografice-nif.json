@@ -1,0 +1,52 @@
+{
+  "id": "casete-din-pvc-inchidere-cu-arici-pentru-filme-radiografice-nif",
+  "order": 510,
+  "featured": false,
+  "name": {
+    "ro": "Casete din PVC cu închidere tip arici pentru filme radiografice NIF",
+    "hu": "NIF PVC filmkazetták tépőzáras zárással",
+    "en": "NIF PVC film cassettes with hook-and-loop closure"
+  },
+  "slug": {
+    "ro": "casete-din-pvc-cu-inchidere-tip-arici-pentru-filme-radiografice-nif",
+    "hu": "nif-pvc-filmkazettak-tepozaras-zarassal",
+    "en": "nif-pvc-film-cassettes-with-hook-and-loop-closure"
+  },
+  "category": "rt-accessories",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/casete-din-pvc-inchidere-cu-arici-pentru-filme-radiografice-nif-1.jpg"
+  ],
+  "short": {
+    "ro": "Casete din PVC, închidere cu \"arici/scai\" pentru filme radiografice NIF (vrac) Dimensiuni: 10 cm X 24 cm 10 cm X 48 cm",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Casete din PVC, închidere cu \"arici/scai\" pentru filme radiografice NIF (vrac)</p><p>Dimensiuni:<br>10 cm X 24 cm<br> 10 cm X 48 cm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "rame-de-developare-kowotest",
+    "trusa-operator-gamma-cu-cifre-si-litere-de-pb",
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-astm",
+    "matrite-caractere-din-plumb"
+  ],
+  "source": "https://www.grimascontrol.ro/casete-din-pvc-inchidere-cu-arici-pentru-filme-radiografice-nif-.html"
+}

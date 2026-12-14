@@ -1,0 +1,60 @@
+{
+  "id": "durimetru-portabil-dinamic-tip-th-110",
+  "order": 970,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru portabil dinamic tip TH-110",
+    "hu": "TH-110 hordozható dinamikus keménységmérő",
+    "en": "TH-110 portable dynamic hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-portabil-dinamic-tip-th-110",
+    "hu": "th-110-hordozhato-dinamikus-kemenysegmero",
+    "en": "th-110-portable-dynamic-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-portabil-dinamic-tip-th-110-1.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru portabil TH-110 Se poate utiliza la orice metal, care are greutatea peste 2 kg.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><h3>Durimetru portabil TH-110</h3>Se poate utiliza la orice metal, care are greutatea peste 2 kg.<br>Valorile măsurate apar imediat pe afișajul LCD, care este incorporat în aparat, cu ajutorul imprimantei termo pot fi imprimate pe hârtie</p><p>Date tehnice / livrare:</p><ul><li>Principiul de funcționare dinamic</li><li>Sondă de măsurare tip D separată de aparat</li><li>Domeniu larg de măsurare</li><li>Durități afișabile: Rockwell HRA, HRB, HRC; Vickers HV; Brinell HB; Shore HS, HL</li><li>Precizie 0,5%</li><li>Afișaj LCD de unde pot fi citite rezultatele imediat</li><li>Imprimantă termo incorporată în aparat: se pot imprima rezultate, setări și diagrame</li><li>Statistică: valoare medie, min-max, limite inferioare superioare</li><li>Greutatea piesei: 2-5 kg, utilizând cuplant 0,05-2 kg</li><li>Acumulator reincărcabil.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru portabil dinamic tip TH-110 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-portabil-dinamic-tip-th-110-.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-portabil-ernst-ste-poldi",
+    "durimetru-portabil-brinell-king-3000-kg",
+    "durimetru-digital-portabil-th-1100",
+    "durimetru-digital-portabil-ernst-esatest-handy"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-portabil-dinamic-tip-th-110-.html"
+}

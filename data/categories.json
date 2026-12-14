@@ -1,0 +1,1872 @@
+[
+ {
+  "id": "ndt",
+  "parent": null,
+  "name": {
+   "ro": "Control nedistructiv (NDT)",
+   "hu": "Roncsolásmentes vizsgálat (NDT)",
+   "en": "Non-destructive testing (NDT)"
+  },
+  "slug": {
+   "ro": "control-nedistructiv-ndt",
+   "hu": "roncsolasmentes-vizsgalat-ndt",
+   "en": "non-destructive-testing-ndt"
+  },
+  "intro": {
+   "ro": "Echipamente pentru examinări nedistructive: radiografie, ultrasunete, lichide penetrante, particule magnetice, control vizual, curenți turbionari și măsurarea grosimii stratului acoperitor.",
+   "hu": "Roncsolásmentes vizsgálati eszközök: radiográfia, ultrahang, penetrációs és mágneses repedésvizsgálat, vizuális és örvényáramos vizsgálat, valamint rétegvastagság-mérés.",
+   "en": "Equipment for non-destructive examination: radiography, ultrasonics, penetrant and magnetic particle testing, visual and eddy current inspection, and coating thickness measurement."
+  },
+  "image": "categories/ndt.jpg",
+  "source": "https://www.grimascontrol.ro/control-nedistructiv.html",
+  "productCount": 152
+ },
+ {
+  "id": "rt",
+  "parent": "ndt",
+  "name": {
+   "ro": "Control cu radiații penetrante (RT)",
+   "hu": "Radiográfiai vizsgálat (RT)",
+   "en": "Radiographic testing (RT)"
+  },
+  "slug": {
+   "ro": "control-cu-radiatii-penetrante-rt",
+   "hu": "radiografiai-vizsgalat-rt",
+   "en": "radiographic-testing-rt"
+  },
+  "intro": {
+   "ro": "Cabine cu raze X, surse gamma, radiografie digitală, filme, instalații de developare, negatoscoape și accesorii.",
+   "hu": "Röntgenkabinok, gamma-sugárforrások, digitális radiográfia, filmek, előhívó berendezések, negatoszkópok és tartozékok.",
+   "en": "X-ray cabinets, gamma sources, digital radiography, films, film processors, viewers and accessories."
+  },
+  "image": "products/cabina-cu-raze-x-ux20-1.jpg",
+  "source": "https://www.grimascontrol.ro/control-cu-radiatii-penetrante-rt.html",
+  "productCount": 46
+ },
+ {
+  "id": "rt-accessories",
+  "parent": "rt",
+  "name": {
+   "ro": "Accesorii pentru control cu radiații penetrante",
+   "hu": "Radiográfiai tartozékok",
+   "en": "Radiography accessories"
+  },
+  "slug": {
+   "ro": "accesorii-pentru-control-cu-radiatii-penetrante",
+   "hu": "radiografiai-tartozekok",
+   "en": "radiography-accessories"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/casete-din-pvc-inchidere-cu-arici-pentru-filme-radiografice-nif-1.jpg",
+  "source": null,
+  "productCount": 8
+ },
+ {
+  "id": "rt-generators",
+  "parent": "rt",
+  "name": {
+   "ro": "Generatoare de raze X portabile",
+   "hu": "Hordozható röntgengenerátorok",
+   "en": "Portable X-ray generators"
+  },
+  "slug": {
+   "ro": "generatoare-de-raze-x-portabile",
+   "hu": "hordozhato-rontgengeneratorok",
+   "en": "portable-x-ray-generators"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/generator-portabil-mhf-plus-1.jpg",
+  "source": null,
+  "productCount": 1
+ },
+ {
+  "id": "rt-mobile-lab",
+  "parent": "rt",
+  "name": {
+   "ro": "Auto-laborator (laborator mobil)",
+   "hu": "Mobil labor (sötétkamra-felszerelés)",
+   "en": "Mobile laboratory (darkroom equipment)"
+  },
+  "slug": {
+   "ro": "auto-laborator-laborator-mobil",
+   "hu": "mobil-labor-sotetkamra-felszereles",
+   "en": "mobile-laboratory-darkroom-equipment"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/lampa-inactinica-cu-led-uri-pentru-camera-obscura-1.jpg",
+  "source": "https://www.grimascontrol.ro/auto-laborator.html",
+  "productCount": 5
+ },
+ {
+  "id": "rt-cabinets",
+  "parent": "rt",
+  "name": {
+   "ro": "Cabine cu raze X",
+   "hu": "Röntgenkabinok",
+   "en": "X-ray cabinets"
+  },
+  "slug": {
+   "ro": "cabine-cu-raze-x",
+   "hu": "rontgenkabinok",
+   "en": "x-ray-cabinets"
+  },
+  "intro": {
+   "ro": "Sisteme industriale pentru inspecția cu raze X și CT. ✓Calitate excelentă ✓de la reprezentant oficial Yxlon Internațional și Gilardoni",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/cabina-cu-raze-x-ux20-1.jpg",
+  "source": "https://www.grimascontrol.ro/cabine-cu-raze-x.html",
+  "productCount": 8
+ },
+ {
+  "id": "rt-chemicals",
+  "parent": "rt",
+  "name": {
+   "ro": "Chimicale pentru developarea filmelor radiografice",
+   "hu": "Röntgenfilm-előhívó vegyszerek",
+   "en": "X-ray film processing chemicals"
+  },
+  "slug": {
+   "ro": "chimicale-pentru-developarea-filmelor-radiografice",
+   "hu": "rontgenfilm-elohivo-vegyszerek",
+   "en": "x-ray-film-processing-chemicals"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/chimicalesolutii-pentru-developare-1.jpg",
+  "source": "https://www.grimascontrol.ro/chimicalesolutii-pentru-developarea-filmelor-radiografice-industriale.html",
+  "productCount": 4
+ },
+ {
+  "id": "rt-chemicals-calbe",
+  "parent": "rt-chemicals",
+  "name": {
+   "ro": "Chimicale pentru developare CALBE",
+   "hu": "CALBE előhívó vegyszerek",
+   "en": "CALBE processing chemicals"
+  },
+  "slug": {
+   "ro": "chimicale-pentru-developare-calbe",
+   "hu": "calbe-elohivo-vegyszerek",
+   "en": "calbe-processing-chemicals"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/chimicalesolutii-pentru-developare-1.jpg",
+  "source": "https://www.grimascontrol.ro/chimicalesolutii-calbe.html",
+  "productCount": 2
+ },
+ {
+  "id": "rt-chemicals-fuji",
+  "parent": "rt-chemicals",
+  "name": {
+   "ro": "Chimicale pentru developare FUJI",
+   "hu": "FUJI előhívó vegyszerek",
+   "en": "FUJI processing chemicals"
+  },
+  "slug": {
+   "ro": "chimicale-pentru-developare-fuji",
+   "hu": "fuji-elohivo-vegyszerek",
+   "en": "fuji-processing-chemicals"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/chimicalesolutii-pentru-developare-automata-fuji-1.jpg",
+  "source": "https://www.grimascontrol.ro/chimicalesolutii-fuji.html",
+  "productCount": 2
+ },
+ {
+  "id": "rt-densitometers",
+  "parent": "rt",
+  "name": {
+   "ro": "Densitometre",
+   "hu": "Denzitométerek",
+   "en": "Densitometers"
+  },
+  "slug": {
+   "ro": "densitometre",
+   "hu": "denzitometerek",
+   "en": "densitometers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/densitometru-kowotest-densorapid-a-1.jpg",
+  "source": "https://www.grimascontrol.ro/densitometre.html",
+  "productCount": 1
+ },
+ {
+  "id": "rt-films",
+  "parent": "rt",
+  "name": {
+   "ro": "Filme radiografice",
+   "hu": "Röntgenfilmek",
+   "en": "Radiographic films"
+  },
+  "slug": {
+   "ro": "filme-radiografice",
+   "hu": "rontgenfilmek",
+   "en": "radiographic-films"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/filme-radiografice-industriale-fuji-1.jpg",
+  "source": "https://www.grimascontrol.ro/filme-radiografice.html",
+  "productCount": 1
+ },
+ {
+  "id": "rt-processors",
+  "parent": "rt",
+  "name": {
+   "ro": "Instalații pentru developare automată",
+   "hu": "Automata filmelőhívó berendezések",
+   "en": "Automatic film processors"
+  },
+  "slug": {
+   "ro": "instalatii-pentru-developare-automata",
+   "hu": "automata-filmelohivo-berendezesek",
+   "en": "automatic-film-processors"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b-1.jpg",
+  "source": "https://www.grimascontrol.ro/instalatii-pentru-developare.html",
+  "productCount": 4
+ },
+ {
+  "id": "rt-viewers",
+  "parent": "rt",
+  "name": {
+   "ro": "Negatoscoape",
+   "hu": "Negatoszkópok (filmnézők)",
+   "en": "Film viewers"
+  },
+  "slug": {
+   "ro": "negatoscoape",
+   "hu": "negatoszkopok-filmnezok",
+   "en": "film-viewers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/negatoscop-kowolux-x4-power-led-1.jpg",
+  "source": "https://www.grimascontrol.ro/negatoscoape.html",
+  "productCount": 8
+ },
+ {
+  "id": "rt-digital",
+  "parent": "rt",
+  "name": {
+   "ro": "Radiografie digitală computerizată",
+   "hu": "Digitális (CR) radiográfia",
+   "en": "Computed radiography"
+  },
+  "slug": {
+   "ro": "radiografie-digitala-computerizata",
+   "hu": "digitalis-cr-radiografia",
+   "en": "computed-radiography"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/fujifilm-dynamix-hr2-1.jpg",
+  "source": "https://www.grimascontrol.ro/radiografiere-digitala-computerizata.html",
+  "productCount": 2
+ },
+ {
+  "id": "rt-gamma",
+  "parent": "rt",
+  "name": {
+   "ro": "Surse de radiații gamma",
+   "hu": "Gamma-sugárforrások",
+   "en": "Gamma radiation sources"
+  },
+  "slug": {
+   "ro": "surse-de-radiatii-gamma",
+   "hu": "gamma-sugarforrasok",
+   "en": "gamma-radiation-sources"
+  },
+  "intro": {
+   "ro": "Instalații GammaMat tradiționale și sigure de la GRIMAS Control. începând cu data de 01.01.2015, gama de produse ale firmei noastre se extinde cu instalații, surse și accesorii pentru examinări nedistructive cu radiații GAMMA.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/sursa-de-radiatii-gammamat-tsi-31-si-51-1.jpg",
+  "source": "https://www.grimascontrol.ro/surse-de-radiatii-gamma.html",
+  "productCount": 2
+ },
+ {
+  "id": "rt-dryers",
+  "parent": "rt",
+  "name": {
+   "ro": "Uscătoare de filme radiografice",
+   "hu": "Röntgenfilm-szárítók",
+   "en": "Radiographic film dryers"
+  },
+  "slug": {
+   "ro": "uscatoare-de-filme-radiografice",
+   "hu": "rontgenfilm-szaritok",
+   "en": "radiographic-film-dryers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/uscator-de-filme-radiografice-colenta-indx-37-ndt-dryer-1.jpg",
+  "source": "https://www.grimascontrol.ro/uscator-de-filme-radiografice.html",
+  "productCount": 2
+ },
+ {
+  "id": "ut",
+  "parent": "ndt",
+  "name": {
+   "ro": "Control ultrasonic (UT)",
+   "hu": "Ultrahangos vizsgálat (UT)",
+   "en": "Ultrasonic testing (UT)"
+  },
+  "slug": {
+   "ro": "control-ultrasonic-ut",
+   "hu": "ultrahangos-vizsgalat-ut",
+   "en": "ultrasonic-testing-ut"
+  },
+  "intro": {
+   "ro": "Defectoscoape ultrasonice convenționale și phased array, traductoare, cabluri și cuplanți.",
+   "hu": "Hagyományos és phased array ultrahangos hibakeresők, vizsgálófejek, kábelek és csatolóközegek.",
+   "en": "Conventional and phased array ultrasonic flaw detectors, transducers, cables and couplants."
+  },
+  "image": "products/defectoscop-ultrasonic-phased-array-sonatest-veo-1.jpg",
+  "source": "https://www.grimascontrol.ro/control-ultrasonic-ut.html",
+  "productCount": 20
+ },
+ {
+  "id": "ut-accessories",
+  "parent": "ut",
+  "name": {
+   "ro": "Accesorii pentru aparate ultrasonice",
+   "hu": "Ultrahangos tartozékok",
+   "en": "Ultrasonic accessories"
+  },
+  "slug": {
+   "ro": "accesorii-pentru-aparate-ultrasonice",
+   "hu": "ultrahangos-tartozekok",
+   "en": "ultrasonic-accessories"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/cablu-ultrasonic-bifilar-tpc-lz-1.jpg",
+  "source": "https://www.grimascontrol.ro/accesorii-pentru-aparate-ultrasonice.html",
+  "productCount": 14
+ },
+ {
+  "id": "ut-flaw-detectors",
+  "parent": "ut",
+  "name": {
+   "ro": "Defectoscoape",
+   "hu": "Ultrahangos hibakeresők",
+   "en": "Ultrasonic flaw detectors"
+  },
+  "slug": {
+   "ro": "defectoscoape",
+   "hu": "ultrahangos-hibakeresok",
+   "en": "ultrasonic-flaw-detectors"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/defectoscop-ultrasonic-phased-array-sonatest-veo-1.jpg",
+  "source": "https://www.grimascontrol.ro/defectoscoape.html",
+  "productCount": 6
+ },
+ {
+  "id": "ut-thickness",
+  "parent": "ndt",
+  "name": {
+   "ro": "Aparate ultrasonice de măsurat grosimi",
+   "hu": "Ultrahangos falvastagságmérők",
+   "en": "Ultrasonic thickness gauges"
+  },
+  "slug": {
+   "ro": "aparate-ultrasonice-de-masurat-grosimi",
+   "hu": "ultrahangos-falvastagsagmerok",
+   "en": "ultrasonic-thickness-gauges"
+  },
+  "intro": {
+   "ro": "Aparate portabile Dakota și Sonatest pentru măsurarea grosimii de perete, inclusiv prin vopsea (mod Echo-Echo).",
+   "hu": "Hordozható Dakota és Sonatest falvastagságmérők, akár festékrétegen keresztül is (Echo-Echo mód).",
+   "en": "Portable Dakota and Sonatest wall thickness gauges, including measurement through paint (echo-to-echo mode)."
+  },
+  "image": "products/aparat-de-masurat-grosimi-cu-ultrasunete-px-7-1.jpg",
+  "source": "https://www.grimascontrol.ro/aparate-ultrasonice-de-masurat-grosimi.html",
+  "productCount": 20
+ },
+ {
+  "id": "ut-thickness-dakota",
+  "parent": "ut-thickness",
+  "name": {
+   "ro": "Aparate de măsurat grosimi Dakota",
+   "hu": "Dakota falvastagságmérők",
+   "en": "Dakota thickness gauges"
+  },
+  "slug": {
+   "ro": "aparate-de-masurat-grosimi-dakota",
+   "hu": "dakota-falvastagsagmerok",
+   "en": "dakota-thickness-gauges"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/aparat-de-masurat-grosimi-cu-ultrasunete-px-7-1.jpg",
+  "source": "https://www.grimascontrol.ro/aparate-de-masurat-grosimi-dakota.html",
+  "productCount": 6
+ },
+ {
+  "id": "ut-thickness-sonatest",
+  "parent": "ut-thickness",
+  "name": {
+   "ro": "Aparate de măsurat grosimi Sonatest",
+   "hu": "Sonatest falvastagságmérők",
+   "en": "Sonatest thickness gauges"
+  },
+  "slug": {
+   "ro": "aparate-de-masurat-grosimi-sonatest",
+   "hu": "sonatest-falvastagsagmerok",
+   "en": "sonatest-thickness-gauges"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/aparat-de-masurat-grosimi-cu-ultrasunete-alphagage-1.jpg",
+  "source": "https://www.grimascontrol.ro/aparate-de-masurat-grosimi-sonatest.html",
+  "productCount": 3
+ },
+ {
+  "id": "coating",
+  "parent": "ndt",
+  "name": {
+   "ro": "Spectrometre XRF, controlul grosimii stratului acoperitor",
+   "hu": "XRF spektrométerek, rétegvastagság-mérés",
+   "en": "XRF spectrometers & coating thickness"
+  },
+  "slug": {
+   "ro": "spectrometre-xrf-controlul-grosimii-stratului-acoperitor",
+   "hu": "xrf-spektrometerek-retegvastagsag-meres",
+   "en": "xrf-spectrometers-and-coating-thickness"
+  },
+  "intro": {
+   "ro": "Instrumente Fischer pentru măsurarea grosimii stratului acoperitor și analiza materialelor: XRF, metode tactile, coulometrie, terahertz.",
+   "hu": "Fischer műszerek rétegvastagság-méréshez és anyagelemzéshez: XRF, tapintós módszerek, coulometria, terahertz.",
+   "en": "Fischer instruments for coating thickness measurement and material analysis: XRF, tactile probes, coulometry, terahertz."
+  },
+  "image": "products/analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer-1.jpg",
+  "source": "https://www.grimascontrol.ro/spectrometre-xrf-si-edxrf-controlul-grosimii-stratului-acoperitor.html",
+  "productCount": 38
+ },
+ {
+  "id": "coating-tactile",
+  "parent": "coating",
+  "name": {
+   "ro": "Instrumente de măsură tactile (cu palpator)",
+   "hu": "Tapintós rétegvastagság-mérők",
+   "en": "Tactile coating thickness gauges"
+  },
+  "slug": {
+   "ro": "instrumente-de-masura-tactile-cu-palpator",
+   "hu": "tapintos-retegvastagsag-merok",
+   "en": "tactile-coating-thickness-gauges"
+  },
+  "intro": {
+   "ro": "Vă oferim o gama larga de instrumente rapide simple și nedistructive pentru măsurarea grosimii de strat acoperitor pentru aproape toate metalele. Aceste instrumentele măsoară prin metoda electromagnetica.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150-1.jpg",
+  "source": "https://www.grimascontrol.ro/instrumente-pentru-masurarea-grosimii-de-strat-tactile-cu-palpator.html",
+  "productCount": 15
+ },
+ {
+  "id": "coating-coulometric",
+  "parent": "coating",
+  "name": {
+   "ro": "Măsurare prin coulometrie",
+   "hu": "Coulometriás rétegvastagság-mérés",
+   "en": "Coulometric thickness measurement"
+  },
+  "slug": {
+   "ro": "masurare-prin-coulometrie",
+   "hu": "coulometrias-retegvastagsag-meres",
+   "en": "coulometric-thickness-measurement"
+  },
+  "intro": {
+   "ro": "Instrumente de măsurare a stratului de acoperire conform metodei coulometrice prin dizolvare anodică (DIN EN ISO 2177). Pentru acoperiri electrochimice, cum ar fi staniu, zinc, nichel, crom, cupru, alamă, argint, aur, pe metale sau nemetale.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-1.jpg",
+  "source": "https://www.grimascontrol.ro/masurare-prin-coulometrie-deplacare.html",
+  "productCount": 3
+ },
+ {
+  "id": "coating-mms",
+  "parent": "coating",
+  "name": {
+   "ro": "Setul MMS INSPECTION pentru controlul suprafețelor",
+   "hu": "MMS INSPECTION felületellenőrző készlet",
+   "en": "MMS INSPECTION surface inspection set"
+  },
+  "slug": {
+   "ro": "setul-mms-inspection-pentru-controlul-suprafetelor",
+   "hu": "mms-inspection-feluletellenorzo-keszlet",
+   "en": "mms-inspection-surface-inspection-set"
+  },
+  "intro": {
+   "ro": "~Dezvoltate de experți în anti-coroziune, cele trei dispozitive impresionează prin robustețe, utilizare și performanță. Toate necesitățile de măsurare necesare în cazul protecției anticorozive sunt rezolvate rapid și fiabil. DFT este dispozitivul portabil pentru măsurarea simplă a grosimii de strat pe fier/oțel și metale neferoase.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/kit-bresle-de-testare-salina-a-suprafetelor-1.jpg",
+  "source": "https://www.grimascontrol.ro/setul-mms-inspection-pentru-controlul-suprafetelor.html",
+  "productCount": 4
+ },
+ {
+  "id": "coating-xrf",
+  "parent": "coating",
+  "name": {
+   "ro": "Măsurarea grosimii de strat și analiza spectrală cu raze X (XRF)",
+   "hu": "Röntgenfluoreszcenciás (XRF) rétegvastagság-mérés és anyagelemzés",
+   "en": "XRF coating thickness & material analysis"
+  },
+  "slug": {
+   "ro": "masurarea-grosimii-de-strat-si-analiza-spectrala-cu-raze-x-xrf",
+   "hu": "rontgenfluoreszcencias-xrf-retegvastagsag-meres-es-anyagelemzes",
+   "en": "xrf-coating-thickness-and-material-analysis"
+  },
+  "intro": {
+   "ro": "Energia dispersiva și spectroscopia fluorescenței în raze X (XRF) este o metodă de măsurare a grosimii stratului acoperirilor și pentru analiza materialelor. Aceasta poate fi folosita pentru determinarea calitativă și cantitativă a compoziției primare a unei probe de material, precum și pentru măsurarea acoperirii și a sistemelor de acoperire.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer-1.jpg",
+  "source": "https://www.grimascontrol.ro/spectrometre-masurarea-grosimii-de-strat-cu-raze-x-xrf-.html",
+  "productCount": 14
+ },
+ {
+  "id": "coating-terahertz",
+  "parent": "coating",
+  "name": {
+   "ro": "TERASCOPE® – măsurarea fără contact a straturilor de vopsea",
+   "hu": "TERASCOPE® – festékrétegek érintésmentes mérése",
+   "en": "TERASCOPE® – non-contact paint layer measurement"
+  },
+  "slug": {
+   "ro": "terascope-masurarea-fara-contact-a-straturilor-de-vopsea",
+   "hu": "terascope-festekretegek-erintesmentes-merese",
+   "en": "terascope-non-contact-paint-layer-measurement"
+  },
+  "intro": {
+   "ro": "Soluții de măsurare automatizate pentru măsurarea nedistructivă și fără contact a grosimii acoperirilor organice monostrat și multistrat cu Terahertz Tehnologia terahertz deschide un domeniu larg de aplicații în tehnologia de măsurare industrială. Ce o face atât de versatilă?",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/terascope-1.jpg",
+  "source": "https://www.grimascontrol.ro/terascope%C2%AE---masurarea-simultana-fara-contact-a-sistemelor-multistrat-de-vopsea.html",
+  "productCount": 2
+ },
+ {
+  "id": "ferrite",
+  "parent": "ndt",
+  "name": {
+   "ro": "Feritometru FERITSCOPE® DMP®30",
+   "hu": "FERITSCOPE® DMP®30 ferittartalom-mérő",
+   "en": "FERITSCOPE® DMP®30 ferrite meter"
+  },
+  "slug": {
+   "ro": "feritometru-feritscope-dmp30",
+   "hu": "feritscope-dmp30-ferittartalom-mero",
+   "en": "feritscope-dmp30-ferrite-meter"
+  },
+  "intro": {
+   "ro": "Măsurarea conținutului de ferită delta în oțelurile austenitice și duplex prin metoda inducției magnetice.",
+   "hu": "A delta-ferrit tartalom mérése ausztenites és duplex acélokban mágneses indukciós módszerrel.",
+   "en": "Measurement of delta ferrite content in austenitic and duplex steels using the magnetic induction method."
+  },
+  "image": "products/instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30-1.jpg",
+  "source": "https://www.grimascontrol.ro/feritometru---feritscope%C2%AE-dmp%C2%AE30.html",
+  "productCount": 5
+ },
+ {
+  "id": "ferrite-standards",
+  "parent": "ferrite",
+  "name": {
+   "ro": "Etaloane de calibrare pentru FERITSCOPE",
+   "hu": "FERITSCOPE kalibráló etalonok",
+   "en": "FERITSCOPE calibration standards"
+  },
+  "slug": {
+   "ro": "etaloane-de-calibrare-pentru-feritscope",
+   "hu": "feritscope-kalibralo-etalonok",
+   "en": "feritscope-calibration-standards"
+  },
+  "intro": {
+   "ro": "Seturi de calibrare : - Set de calibrare corectiva : CAL-NS % Fe-WRC 0.3/10 , include include etaloane între : 0.4, 2 și 9 FN (0.4, 2.5 și 10.5 % Fe) cod de comanda : 602-279 - Set de calibrare corectiva : CAL-NS % Fe-WRC 1.5/30 include include etaloane între :: 2, 9 și 33 FN (2.5, 10.5 și 30 % Fe) cod de comanda : 602-239 - Set de calibrare corectiva : CAL-NS % Fe-WRC 10/80 include include etaloane între : 9, 33 și…",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": null,
+  "source": "https://www.grimascontrol.ro/etaloane-de-calibrare-pentru-feritscope-dmp30.html",
+  "productCount": 0
+ },
+ {
+  "id": "ferrite-instrument",
+  "parent": "ferrite",
+  "name": {
+   "ro": "Instrument pentru măsurarea conținutului de ferită",
+   "hu": "Ferittartalom-mérő műszer",
+   "en": "Ferrite content instrument"
+  },
+  "slug": {
+   "ro": "instrument-pentru-masurarea-continutului-de-ferita",
+   "hu": "ferittartalom-mero-muszer",
+   "en": "ferrite-content-instrument"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30-1.jpg",
+  "source": "https://www.grimascontrol.ro/instrument-pentru-masurarea-continutului-de-ferita-feritscope-dmp30.html",
+  "productCount": 1
+ },
+ {
+  "id": "ferrite-probes",
+  "parent": "ferrite",
+  "name": {
+   "ro": "Sonde pentru FERITSCOPE",
+   "hu": "FERITSCOPE mérőszondák",
+   "en": "FERITSCOPE probes"
+  },
+  "slug": {
+   "ro": "sonde-pentru-feritscope",
+   "hu": "feritscope-meroszondak",
+   "en": "feritscope-probes"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/sonda-fgab13-fe-1.jpg",
+  "source": "https://www.grimascontrol.ro/sonde-pentru-feritscope-dmp30.html",
+  "productCount": 4
+ },
+ {
+  "id": "pt",
+  "parent": "ndt",
+  "name": {
+   "ro": "Lichide penetrante (PT)",
+   "hu": "Penetrációs vizsgálat (PT)",
+   "en": "Penetrant testing (PT)"
+  },
+  "slug": {
+   "ro": "lichide-penetrante-pt",
+   "hu": "penetracios-vizsgalat-pt",
+   "en": "penetrant-testing-pt"
+  },
+  "intro": {
+   "ro": "Lichide penetrante, developanți și agenți de curățare pentru detectarea discontinuităților deschise la suprafață.",
+   "hu": "Penetrációs folyadékok, előhívók és tisztítószerek felületre nyíló folytonossági hiányok kimutatására.",
+   "en": "Penetrants, developers and cleaners for detecting surface-breaking discontinuities."
+  },
+  "image": "products/lichide-penetrante-pentru-control-nedistructiv-magnaflux-1.jpg",
+  "source": "https://www.grimascontrol.ro/control-cu-lichide-penetrante-pt.html",
+  "productCount": 2
+ },
+ {
+  "id": "mt",
+  "parent": "ndt",
+  "name": {
+   "ro": "Particule magnetice (MT)",
+   "hu": "Mágneses repedésvizsgálat (MT)",
+   "en": "Magnetic particle testing (MT)"
+  },
+  "slug": {
+   "ro": "particule-magnetice-mt",
+   "hu": "magneses-repedesvizsgalat-mt",
+   "en": "magnetic-particle-testing-mt"
+  },
+  "intro": {
+   "ro": "Pulberi magnetice, juguri electromagnetice, bancuri de magnetizare și lămpi UV.",
+   "hu": "Mágneses porok, elektromágneses jármok, mágnesező padok és UV-lámpák.",
+   "en": "Magnetic powders, electromagnetic yokes, magnetizing benches and UV lamps."
+  },
+  "image": "products/lampa-portabila-cu-ultraviolete-pfinder-73-prolight-1.jpg",
+  "source": "https://www.grimascontrol.ro/control-cu-particule-magnetice-mt.html",
+  "productCount": 5
+ },
+ {
+  "id": "mt-benches",
+  "parent": "mt",
+  "name": {
+   "ro": "Instalații de magnetizare",
+   "hu": "Mágnesező berendezések",
+   "en": "Magnetizing equipment"
+  },
+  "slug": {
+   "ro": "instalatii-de-magnetizare",
+   "hu": "magnesezo-berendezesek",
+   "en": "magnetizing-equipment"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/banc-de-magnetizare-1.jpg",
+  "source": "https://www.grimascontrol.ro/instalatii-de-magnetizare.html",
+  "productCount": 1
+ },
+ {
+  "id": "mt-yokes",
+  "parent": "mt",
+  "name": {
+   "ro": "Juguri magnetice",
+   "hu": "Mágneses jármok",
+   "en": "Magnetic yokes"
+  },
+  "slug": {
+   "ro": "juguri-magnetice",
+   "hu": "magneses-jarmok",
+   "en": "magnetic-yokes"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/jug-electromagnetic-magnaflux-y-2-1.jpg",
+  "source": "https://www.grimascontrol.ro/juguri-magnetice.html",
+  "productCount": 1
+ },
+ {
+  "id": "mt-uv",
+  "parent": "mt",
+  "name": {
+   "ro": "Lămpi UV",
+   "hu": "UV-lámpák",
+   "en": "UV lamps"
+  },
+  "slug": {
+   "ro": "lampi-uv",
+   "hu": "uv-lampak",
+   "en": "uv-lamps"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/lampa-portabila-cu-ultraviolete-pfinder-73-prolight-1.jpg",
+  "source": "https://www.grimascontrol.ro/lampi-cu-ultraviolete.html",
+  "productCount": 2
+ },
+ {
+  "id": "mt-particles",
+  "parent": "mt",
+  "name": {
+   "ro": "Particule magnetice Pfinder",
+   "hu": "Pfinder mágneses porok",
+   "en": "Pfinder magnetic particles"
+  },
+  "slug": {
+   "ro": "particule-magnetice-pfinder",
+   "hu": "pfinder-magneses-porok",
+   "en": "pfinder-magnetic-particles"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/pulberi-magnetice-pfinder-1.jpg",
+  "source": "https://www.grimascontrol.ro/particule-magnetice-pfinder.html",
+  "productCount": 1
+ },
+ {
+  "id": "vt",
+  "parent": "ndt",
+  "name": {
+   "ro": "Control vizual (VT)",
+   "hu": "Vizuális vizsgálat (VT)",
+   "en": "Visual testing (VT)"
+  },
+  "slug": {
+   "ro": "control-vizual-vt",
+   "hu": "vizualis-vizsgalat-vt",
+   "en": "visual-testing-vt"
+  },
+  "intro": {
+   "ro": "Endoscoape, videoscoape, boroscoape și camere de termoviziune pentru inspecția zonelor greu accesibile.",
+   "hu": "Endoszkópok, videoszkópok, boroszkópok és hőkamerák nehezen hozzáférhető helyek vizsgálatához.",
+   "en": "Endoscopes, videoscopes, borescopes and thermal imaging cameras for inspecting hard-to-reach areas."
+  },
+  "image": "products/camera-de-termoviziune-model-testo-875-1.jpg",
+  "source": "https://www.grimascontrol.ro/control-vizual-vt.html",
+  "productCount": 12
+ },
+ {
+  "id": "vt-endoscopes",
+  "parent": "vt",
+  "name": {
+   "ro": "Endoscoape, boroscoape",
+   "hu": "Endoszkópok, boroszkópok",
+   "en": "Endoscopes & borescopes"
+  },
+  "slug": {
+   "ro": "endoscoape-boroscoape",
+   "hu": "endoszkopok-boroszkopok",
+   "en": "endoscopes-and-borescopes"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/boroscop-hirox-mx-stz-1.jpg",
+  "source": "https://www.grimascontrol.ro/endoscoape-boroscoape.html",
+  "productCount": 10
+ },
+ {
+  "id": "vt-thermography",
+  "parent": "vt",
+  "name": {
+   "ro": "Termografie",
+   "hu": "Termográfia",
+   "en": "Thermography"
+  },
+  "slug": {
+   "ro": "termografie",
+   "hu": "termografia",
+   "en": "thermography"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/camera-de-termoviziune-model-testo-875-1.jpg",
+  "source": "https://www.grimascontrol.ro/termografie.html",
+  "productCount": 2
+ },
+ {
+  "id": "vt-thermal-cameras",
+  "parent": "vt-thermography",
+  "name": {
+   "ro": "Camere de termoviziune",
+   "hu": "Hőkamerák",
+   "en": "Thermal imaging cameras"
+  },
+  "slug": {
+   "ro": "camere-de-termoviziune",
+   "hu": "hokamerak",
+   "en": "thermal-imaging-cameras"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/camera-de-termoviziune-model-testo-875-1.jpg",
+  "source": "https://www.grimascontrol.ro/camere-de-termoviziune-.html",
+  "productCount": 2
+ },
+ {
+  "id": "et",
+  "parent": "ndt",
+  "name": {
+   "ro": "Control prin curenți turbionari (ET)",
+   "hu": "Örvényáramos vizsgálat (ET)",
+   "en": "Eddy current testing (ET)"
+  },
+  "slug": {
+   "ro": "control-prin-curenti-turbionari-et",
+   "hu": "orvenyaramos-vizsgalat-et",
+   "en": "eddy-current-testing-et"
+  },
+  "intro": {
+   "ro": "Sisteme FOERSTER pentru testarea fără contact a produselor lungi prin metoda curenților turbionari.",
+   "hu": "FOERSTER rendszerek hosszú termékek érintésmentes örvényáramos vizsgálatához.",
+   "en": "FOERSTER systems for non-contact eddy current testing of long products."
+  },
+  "image": "products/defectomat-ci-1.jpg",
+  "source": "https://www.grimascontrol.ro/control-nedistructiv-prin-curenti-turbionari-eddy-current.html",
+  "productCount": 3
+ },
+ {
+  "id": "et-defectomat",
+  "parent": "et",
+  "name": {
+   "ro": "Familia de produse DEFECTOMAT",
+   "hu": "DEFECTOMAT termékcsalád",
+   "en": "DEFECTOMAT product family"
+  },
+  "slug": {
+   "ro": "familia-de-produse-defectomat",
+   "hu": "defectomat-termekcsalad",
+   "en": "defectomat-product-family"
+  },
+  "intro": {
+   "ro": "Sistemele DEFECTOMAT de la FOERSTER au fost special dezvoltate pentru testarea calității și monitorizarea proceselor produselor lungi. Funcționează fără contact și nedistructiv prin metoda curenților turbionari și sunt utilizate pentru detectarea defectelor scurte, cum ar fi defectele punctiforme sau găurile sau defectele în direcție transversală.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/defectomat-ci-1.jpg",
+  "source": "https://www.grimascontrol.ro/familia-de-produse-defectomat.html",
+  "productCount": 3
+ },
+ {
+  "id": "et-circograph",
+  "parent": "et",
+  "name": {
+   "ro": "Familia de produse CIRCOGRAPH",
+   "hu": "CIRCOGRAPH termékcsalád",
+   "en": "CIRCOGRAPH product family"
+  },
+  "slug": {
+   "ro": "familia-de-produse-circograph",
+   "hu": "circograph-termekcsalad",
+   "en": "circograph-product-family"
+  },
+  "intro": {
+   "ro": "Sistemul de testare CIRCOGRAPH pentru testarea prin curenți turbionari cu senzori rotativi garantează cea mai mare sensibilitate de detectare a defectelor cu suprafață deschisă și orientare longitudinală pe materiale lucioase. Sistemul de testare este utilizat în principal pentru mașini de trefilat, mașini de rebobinat tuburi de cupru sau linii de finisare în sectorul oțelului lucios.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": null,
+  "source": "https://www.grimascontrol.ro/familia-de-produse-circograph.html",
+  "productCount": 0
+ },
+ {
+  "id": "training-kits",
+  "parent": "ndt",
+  "name": {
+   "ro": "Kituri educaționale",
+   "hu": "Oktatási készletek",
+   "en": "Educational kits"
+  },
+  "slug": {
+   "ro": "kituri-educationale",
+   "hu": "oktatasi-keszletek",
+   "en": "educational-kits"
+  },
+  "intro": {
+   "ro": "Kituri Sonaspection pentru instruire în metodele UT, RT, MT, PT și VT.",
+   "hu": "Sonaspection oktatási készletek UT, RT, MT, PT és VT módszerekhez.",
+   "en": "Sonaspection training kits for UT, RT, MT, PT and VT methods."
+  },
+  "image": "products/kit-educational-sonaspection-1.jpg",
+  "source": "https://www.grimascontrol.ro/kituri-educationale.html",
+  "productCount": 1
+ },
+ {
+  "id": "dt",
+  "parent": null,
+  "name": {
+   "ro": "Control distructiv",
+   "hu": "Roncsolásos anyagvizsgálat",
+   "en": "Destructive testing"
+  },
+  "slug": {
+   "ro": "control-distructiv",
+   "hu": "roncsolasos-anyagvizsgalat",
+   "en": "destructive-testing"
+  },
+  "intro": {
+   "ro": "Durimetre, mașini universale de încercări mecanice, spectrometre GDOES, echipamente de metalografie și microscoape.",
+   "hu": "Keménységmérők, univerzális anyagvizsgáló gépek, GDOES spektrométerek, metallográfiai berendezések és mikroszkópok.",
+   "en": "Hardness testers, universal testing machines, GDOES spectrometers, metallography equipment and microscopes."
+  },
+  "image": "categories/dt.jpg",
+  "source": "https://www.grimascontrol.ro/control-distructiv.html",
+  "productCount": 69
+ },
+ {
+  "id": "hardness",
+  "parent": "dt",
+  "name": {
+   "ro": "Durimetre",
+   "hu": "Keménységmérők",
+   "en": "Hardness testers"
+  },
+  "slug": {
+   "ro": "durimetre",
+   "hu": "kemenysegmerok",
+   "en": "hardness-testers"
+  },
+  "intro": {
+   "ro": "Durimetre de laborator, portabile și pentru microdurități – Rockwell, Vickers, Brinell, Leeb.",
+   "hu": "Laboratóriumi, hordozható és mikrokeménységmérők – Rockwell, Vickers, Brinell, Leeb.",
+   "en": "Laboratory, portable and micro-hardness testers – Rockwell, Vickers, Brinell, Leeb."
+  },
+  "image": "products/durimetru-digital-portabil-ernst-computest-scx-1.jpg",
+  "source": "https://www.grimascontrol.ro/durimetre.html",
+  "productCount": 22
+ },
+ {
+  "id": "hardness-lab",
+  "parent": "hardness",
+  "name": {
+   "ro": "Durimetre de laborator",
+   "hu": "Laboratóriumi keménységmérők",
+   "en": "Laboratory hardness testers"
+  },
+  "slug": {
+   "ro": "durimetre-de-laborator",
+   "hu": "laboratoriumi-kemenysegmerok",
+   "en": "laboratory-hardness-testers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/durimetru-universal-kb-150-r-1.jpg",
+  "source": "https://www.grimascontrol.ro/durimetre-de-laborator.html",
+  "productCount": 10
+ },
+ {
+  "id": "hardness-micro",
+  "parent": "hardness",
+  "name": {
+   "ro": "Durimetre pentru microdurități – nanoindentare",
+   "hu": "Mikrokeménységmérők – nanoindentáció",
+   "en": "Micro-hardness – nanoindentation"
+  },
+  "slug": {
+   "ro": "durimetre-pentru-microduritati-nanoindentare",
+   "hu": "mikrokemenysegmerok-nanoindentacio",
+   "en": "micro-hardness-nanoindentation"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200-1.jpg",
+  "source": "https://www.grimascontrol.ro/durimetre-pentru-microduritati-nanoindentare.html",
+  "productCount": 2
+ },
+ {
+  "id": "hardness-portable",
+  "parent": "hardness",
+  "name": {
+   "ro": "Durimetre portabile",
+   "hu": "Hordozható keménységmérők",
+   "en": "Portable hardness testers"
+  },
+  "slug": {
+   "ro": "durimetre-portabile",
+   "hu": "hordozhato-kemenysegmerok",
+   "en": "portable-hardness-testers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/durimetru-digital-portabil-ernst-computest-scx-1.jpg",
+  "source": "https://www.grimascontrol.ro/durimetre-portabile.html",
+  "productCount": 10
+ },
+ {
+  "id": "mechanical",
+  "parent": "dt",
+  "name": {
+   "ro": "Încercări mecanice",
+   "hu": "Mechanikai anyagvizsgálat",
+   "en": "Mechanical testing"
+  },
+  "slug": {
+   "ro": "incercari-mecanice",
+   "hu": "mechanikai-anyagvizsgalat",
+   "en": "mechanical-testing"
+  },
+  "intro": {
+   "ro": "Mașini universale de încercări mecanice Hegewald & Peschke și echipamente pentru testarea mobilierului.",
+   "hu": "Hegewald & Peschke univerzális anyagvizsgáló gépek és bútorvizsgáló berendezések.",
+   "en": "Hegewald & Peschke universal testing machines and furniture testing equipment."
+  },
+  "image": "products/dispozitiv-de-testare-pentru-scaunele-auto-1.jpg",
+  "source": "https://www.grimascontrol.ro/masini-pentru-incercari-mecanice-.html",
+  "productCount": 7
+ },
+ {
+  "id": "mechanical-furniture",
+  "parent": "mechanical",
+  "name": {
+   "ro": "Mașini pentru testarea mobilierului",
+   "hu": "Bútorvizsgáló gépek",
+   "en": "Furniture testing machines"
+  },
+  "slug": {
+   "ro": "masini-pentru-testarea-mobilierului",
+   "hu": "butorvizsgalo-gepek",
+   "en": "furniture-testing-machines"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/dispozitiv-de-testare-pentru-scaunele-auto-1.jpg",
+  "source": "https://www.grimascontrol.ro/masini-pentru-testarea-mobilierului.html",
+  "productCount": 3
+ },
+ {
+  "id": "mechanical-universal",
+  "parent": "mechanical",
+  "name": {
+   "ro": "Mașini universale de încercări mecanice",
+   "hu": "Univerzális anyagvizsgáló gépek",
+   "en": "Universal testing machines"
+  },
+  "slug": {
+   "ro": "masini-universale-de-incercari-mecanice",
+   "hu": "univerzalis-anyagvizsgalo-gepek",
+   "en": "universal-testing-machines"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-1.jpg",
+  "source": "https://www.grimascontrol.ro/masini-universale-de-testari-mecanice-.html",
+  "productCount": 4
+ },
+ {
+  "id": "metallography",
+  "parent": "dt",
+  "name": {
+   "ro": "Metalografie",
+   "hu": "Metallográfia",
+   "en": "Metallography"
+  },
+  "slug": {
+   "ro": "metalografie",
+   "hu": "metallografia",
+   "en": "metallography"
+  },
+  "intro": {
+   "ro": "Echipamente METKON pentru debitare, înglobare, șlefuire și lustruire, plus consumabile pentru laboratoare metalografice.",
+   "hu": "METKON darabolók, beágyazó prések, csiszoló-polírozó gépek és fogyóanyagok metallográfiai laborokhoz.",
+   "en": "METKON cutting, mounting, grinding and polishing equipment plus consumables for metallography labs."
+  },
+  "image": "products/masina-de-debitat-servocut-302-1.jpg",
+  "source": "https://www.grimascontrol.ro/metalografie.html",
+  "productCount": 28
+ },
+ {
+  "id": "metallography-consumables",
+  "parent": "metallography",
+  "name": {
+   "ro": "Consumabile pentru metalografie",
+   "hu": "Metallográfiai fogyóanyagok",
+   "en": "Metallography consumables"
+  },
+  "slug": {
+   "ro": "consumabile-pentru-metalografie",
+   "hu": "metallografiai-fogyoanyagok",
+   "en": "metallography-consumables"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/consumabile-akasel-1.jpg",
+  "source": "https://www.grimascontrol.ro/consumabile-metalografie.html",
+  "productCount": 2
+ },
+ {
+  "id": "metallography-equipment",
+  "parent": "metallography",
+  "name": {
+   "ro": "Echipamente pentru metalografie",
+   "hu": "Metallográfiai berendezések",
+   "en": "Metallography equipment"
+  },
+  "slug": {
+   "ro": "echipamente-pentru-metalografie",
+   "hu": "metallografiai-berendezesek",
+   "en": "metallography-equipment"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/masina-automata-de-frezat-spectral-mmax-1.jpg",
+  "source": "https://www.grimascontrol.ro/echipamente-pentru-metalografie.html",
+  "productCount": 4
+ },
+ {
+  "id": "sample-prep",
+  "parent": "metallography",
+  "name": {
+   "ro": "Pregătirea probelor metalografice",
+   "hu": "Metallográfiai mintaelőkészítés",
+   "en": "Metallographic sample preparation"
+  },
+  "slug": {
+   "ro": "pregatirea-probelor-metalografice",
+   "hu": "metallografiai-mintaelokeszites",
+   "en": "metallographic-sample-preparation"
+  },
+  "intro": {
+   "ro": "De ce să alegeți noua generație de produse METKON? Pentru teste metalografice precise și rapide aveți nevoie de instrumente metalografice profesionale.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/masina-de-debitat-servocut-302-1.jpg",
+  "source": "https://www.grimascontrol.ro/echipamente-pentru-pregatirea-probelor-metalografice.html",
+  "productCount": 22
+ },
+ {
+  "id": "sample-prep-high-capacity",
+  "parent": "sample-prep",
+  "name": {
+   "ro": "Echipamente de mare capacitate",
+   "hu": "Nagy kapacitású mintaelőkészítés",
+   "en": "High-capacity sample preparation"
+  },
+  "slug": {
+   "ro": "echipamente-de-mare-capacitate",
+   "hu": "nagy-kapacitasu-mintaelokeszites",
+   "en": "high-capacity-sample-preparation"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/masina-de-debitat-automat-servocut-602-1.jpg",
+  "source": "https://www.grimascontrol.ro/echipamente-pentru-pregatirea-probelor-cu-capacitate-mare.html",
+  "productCount": 5
+ },
+ {
+  "id": "sample-prep-cutting",
+  "parent": "sample-prep",
+  "name": {
+   "ro": "Mașini de debitat",
+   "hu": "Darabológépek",
+   "en": "Cut-off machines"
+  },
+  "slug": {
+   "ro": "masini-de-debitat",
+   "hu": "darabologepek",
+   "en": "cut-off-machines"
+  },
+  "intro": {
+   "ro": "Pregătirea probei pentru analiza microstructurală implică o serie de etape, simplitatea și succesul acestora depinzând toate de etapa anterioară. Prima tăietură determină toate etapele ulterioare, iar efectul poate fi dăunător în cazul în care procesul de tăiere provoacă daune prea mari.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/masina-de-debitat-servocut-302-1.jpg",
+  "source": "https://www.grimascontrol.ro/masini-de-debitat.html",
+  "productCount": 7
+ },
+ {
+  "id": "sample-prep-mounting",
+  "parent": "sample-prep",
+  "name": {
+   "ro": "Mașini de înglobat",
+   "hu": "Beágyazó prések",
+   "en": "Mounting presses"
+  },
+  "slug": {
+   "ro": "masini-de-inglobat",
+   "hu": "beagyazo-presek",
+   "en": "mounting-presses"
+  },
+  "intro": {
+   "ro": "Două aspecte importante ale înglobarea sunt ușurința de utilizare și păstrarea marginilor. Reținerea marginilor este capacitatea de a separa marginile modelului de materialul de încorporare. Ușurința de utilizare este o caracteristică atât a șlefuirii manuale, cât și a șlefuirii automate.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/masina-de-inglobat-ecopress-102-103-1.jpg",
+  "source": "https://www.grimascontrol.ro/masini-de-inglobat-.html",
+  "productCount": 3
+ },
+ {
+  "id": "sample-prep-grinding",
+  "parent": "sample-prep",
+  "name": {
+   "ro": "Mașini de șlefuit și lustruit",
+   "hu": "Csiszoló-polírozó gépek",
+   "en": "Grinding & polishing machines"
+  },
+  "slug": {
+   "ro": "masini-de-slefuit-si-lustruit",
+   "hu": "csiszolo-polirozo-gepek",
+   "en": "grinding-and-polishing-machines"
+  },
+  "intro": {
+   "ro": "Toate laboratoarele de testare a materialelor din industrie, cercetare și educație au nevoie de echipamente de șlefuire-polizare pentru pregătirea probelor. Fie că aveți nevoie de un design personalizat sau de o pregătire generală a probelor, posibilitățile de combinare ale gamei FORCIPOL garantează o soluție pentru fiecare nevoie.",
+   "hu": "TODO",
+   "en": "TODO"
+  },
+  "image": "products/masina-de-polizare-spectral-250-1.jpg",
+  "source": "https://www.grimascontrol.ro/masini-de-slefuit-.html",
+  "productCount": 5
+ },
+ {
+  "id": "sample-prep-petrography",
+  "parent": "sample-prep",
+  "name": {
+   "ro": "Petrografie",
+   "hu": "Petrográfia",
+   "en": "Petrography"
+  },
+  "slug": {
+   "ro": "petrografie",
+   "hu": "petrografia",
+   "en": "petrography"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/masina-de-debitat-geocut-302-1.jpg",
+  "source": "https://www.grimascontrol.ro/petrografie.html",
+  "productCount": 2
+ },
+ {
+  "id": "microscopes",
+  "parent": "dt",
+  "name": {
+   "ro": "Microscoape",
+   "hu": "Mikroszkópok",
+   "en": "Microscopes"
+  },
+  "slug": {
+   "ro": "microscoape",
+   "hu": "mikroszkopok",
+   "en": "microscopes"
+  },
+  "intro": {
+   "ro": "Microscoape digitale INSPECTIS și ASH pentru inspecție industrială, sudură și electronică.",
+   "hu": "INSPECTIS és ASH digitális mikroszkópok ipari, hegesztési és elektronikai vizsgálatokhoz.",
+   "en": "INSPECTIS and ASH digital microscopes for industrial, weld and electronics inspection."
+  },
+  "image": "products/microscop-digital-u50s-4k-60fps-1.jpg",
+  "source": "https://www.grimascontrol.ro/microscoape.html",
+  "productCount": 6
+ },
+ {
+  "id": "microscopes-inspectis",
+  "parent": "microscopes",
+  "name": {
+   "ro": "Microscoape INSPECTIS",
+   "hu": "INSPECTIS mikroszkópok",
+   "en": "INSPECTIS microscopes"
+  },
+  "slug": {
+   "ro": "microscoape-inspectis",
+   "hu": "inspectis-mikroszkopok",
+   "en": "inspectis-microscopes"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/microscop-digital-u50s-4k-60fps-1.jpg",
+  "source": "https://www.grimascontrol.ro/microscoape-inspectis.html",
+  "productCount": 3
+ },
+ {
+  "id": "microscopes-ash",
+  "parent": "microscopes",
+  "name": {
+   "ro": "Microscoape și lupe digitale ASH",
+   "hu": "ASH digitális mikroszkópok",
+   "en": "ASH digital microscopes"
+  },
+  "slug": {
+   "ro": "microscoape-si-lupe-digitale-ash",
+   "hu": "ash-digitalis-mikroszkopok",
+   "en": "ash-digital-microscopes"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/microscop-inspex-hd-table-1.jpg",
+  "source": "https://www.grimascontrol.ro/microscoape-si-lupe-digitale-ash.html",
+  "productCount": 3
+ },
+ {
+  "id": "gdoes",
+  "parent": "dt",
+  "name": {
+   "ro": "Spectrometre GDOES",
+   "hu": "GDOES spektrométerek",
+   "en": "GDOES spectrometers"
+  },
+  "slug": {
+   "ro": "spectrometre-gdoes",
+   "hu": "gdoes-spektrometerek",
+   "en": "gdoes-spectrometers"
+  },
+  "intro": {
+   "ro": "Spectrometre Spectruma cu descărcare luminiscentă pentru analiza elementală și profilul de adâncime al straturilor.",
+   "hu": "Spectruma glimmkisüléses spektrométerek elemanalízishez és rétegek mélységi profiljához.",
+   "en": "Spectruma glow discharge spectrometers for elemental analysis and depth profiling of layers."
+  },
+  "image": "products/spectruma-gda-750-hr-1.jpg",
+  "source": "https://www.grimascontrol.ro/spectrometre-gdoes.html",
+  "productCount": 6
+ },
+ {
+  "id": "metrology",
+  "parent": null,
+  "name": {
+   "ro": "Tehnică de măsură",
+   "hu": "Méréstechnika",
+   "en": "Measurement technology"
+  },
+  "slug": {
+   "ro": "tehnica-de-masura",
+   "hu": "merestechnika",
+   "en": "measurement-technology"
+  },
+  "intro": {
+   "ro": "Șublere, micrometre, ceasuri comparatoare, etaloane, lupe, seturi de măsură și echipamente de măsurare a lungimilor.",
+   "hu": "Tolómérők, mikrométerek, mérőórák, etalonok, nagyítók, mérőkészletek és hosszmérő berendezések.",
+   "en": "Calipers, micrometers, dial indicators, gauges, magnifiers, measuring sets and length measuring equipment."
+  },
+  "image": "categories/metrology.jpg",
+  "source": "https://www.grimascontrol.ro/tehnica-de-masura.html",
+  "productCount": 32
+ },
+ {
+  "id": "dial-indicators",
+  "parent": "metrology",
+  "name": {
+   "ro": "Ceasuri comparatoare",
+   "hu": "Mérőórák",
+   "en": "Dial indicators"
+  },
+  "slug": {
+   "ro": "ceasuri-comparatoare",
+   "hu": "meroorak",
+   "en": "dial-indicators"
+  },
+  "intro": {
+   "ro": "Ceasuri comparatoare analogice și digitale.",
+   "hu": "Analóg és digitális mérőórák.",
+   "en": "Analogue and digital dial indicators."
+  },
+  "image": "products/ceas-comparator-analogic-0-10-mm-1.jpg",
+  "source": "https://www.grimascontrol.ro/ceasuri-comparatoare.html",
+  "productCount": 4
+ },
+ {
+  "id": "flow-meters",
+  "parent": "metrology",
+  "name": {
+   "ro": "Debitmetre",
+   "hu": "Áramlásmérők",
+   "en": "Flow meters"
+  },
+  "slug": {
+   "ro": "debitmetre",
+   "hu": "aramlasmerok",
+   "en": "flow-meters"
+  },
+  "intro": {
+   "ro": "Debitmetre cu ultrasunete pentru măsurători neinvazive.",
+   "hu": "Ultrahangos áramlásmérők roncsolásmentes méréshez.",
+   "en": "Ultrasonic flow meters for non-invasive measurement."
+  },
+  "image": "products/debitmetru-cu-ultrasunete-pce-tds-100-h-1.jpg",
+  "source": "https://www.grimascontrol.ro/debitmetre-.html",
+  "productCount": 1
+ },
+ {
+  "id": "length-measurement",
+  "parent": "metrology",
+  "name": {
+   "ro": "Echipamente pentru măsurarea lungimilor",
+   "hu": "Hosszmérő berendezések",
+   "en": "Length measuring equipment"
+  },
+  "slug": {
+   "ro": "echipamente-pentru-masurarea-lungimilor",
+   "hu": "hosszmero-berendezesek",
+   "en": "length-measuring-equipment"
+  },
+  "intro": {
+   "ro": "Echipamente Hegewald & Peschke 1D și 3D, inclusiv soluții personalizate.",
+   "hu": "Hegewald & Peschke 1D és 3D hosszmérő berendezések, egyedi kivitelben is.",
+   "en": "Hegewald & Peschke 1D and 3D length measuring equipment, including custom solutions."
+  },
+  "image": "products/echipament-de-control-al-lungimii-de-banda-1d-1.jpg",
+  "source": "https://www.grimascontrol.ro/echipamente-pentru-masurarea-lungimilor.html",
+  "productCount": 5
+ },
+ {
+  "id": "gauges",
+  "parent": "metrology",
+  "name": {
+   "ro": "Etaloane, calibre și lere",
+   "hu": "Etalonok, idomszerek, hézagmérők",
+   "en": "Gauge blocks, gauges & feelers"
+  },
+  "slug": {
+   "ro": "etaloane-calibre-si-lere",
+   "hu": "etalonok-idomszerek-hezagmerok",
+   "en": "gauge-blocks-gauges-and-feelers"
+  },
+  "intro": {
+   "ro": "Cale plan-paralele și calibre inel filetate.",
+   "hu": "Párhuzamos mérőhasábok és menetes gyűrűs idomszerek.",
+   "en": "Parallel gauge blocks and threaded ring gauges."
+  },
+  "image": "products/cale-paralele-1.jpg",
+  "source": "https://www.grimascontrol.ro/etaloanecalibre-si-lere.html",
+  "productCount": 2
+ },
+ {
+  "id": "micrometers",
+  "parent": "metrology",
+  "name": {
+   "ro": "Micrometre",
+   "hu": "Mikrométerek",
+   "en": "Micrometers"
+  },
+  "slug": {
+   "ro": "micrometre",
+   "hu": "mikrometerek",
+   "en": "micrometers"
+  },
+  "intro": {
+   "ro": "Micrometre analogice, digitale și speciale.",
+   "hu": "Analóg, digitális és speciális mikrométerek.",
+   "en": "Analogue, digital and special micrometers."
+  },
+  "image": "products/micrometre-de-dimensiuni-mari-1.jpg",
+  "source": "https://www.grimascontrol.ro/micrometre.html",
+  "productCount": 4
+ },
+ {
+  "id": "micrometers-digital",
+  "parent": "micrometers",
+  "name": {
+   "ro": "Micrometre digitale",
+   "hu": "Digitális mikrométerek",
+   "en": "Digital micrometers"
+  },
+  "slug": {
+   "ro": "micrometre-digitale",
+   "hu": "digitalis-mikrometerek",
+   "en": "digital-micrometers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/micrometru-digital-0-25-mm-1.jpg",
+  "source": "https://www.grimascontrol.ro/micrometre-digitale.html",
+  "productCount": 1
+ },
+ {
+  "id": "micrometers-analog",
+  "parent": "micrometers",
+  "name": {
+   "ro": "Micrometre analogice",
+   "hu": "Analóg mikrométerek",
+   "en": "Analogue micrometers"
+  },
+  "slug": {
+   "ro": "micrometre-analogice",
+   "hu": "analog-mikrometerek",
+   "en": "analogue-micrometers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/micrometru-analogic-0-25-mm-set-1.jpg",
+  "source": "https://www.grimascontrol.ro/micrometre-nalogice.html",
+  "productCount": 1
+ },
+ {
+  "id": "micrometers-special",
+  "parent": "micrometers",
+  "name": {
+   "ro": "Micrometre speciale",
+   "hu": "Speciális mikrométerek",
+   "en": "Special micrometers"
+  },
+  "slug": {
+   "ro": "micrometre-speciale",
+   "hu": "specialis-mikrometerek",
+   "en": "special-micrometers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/micrometre-de-dimensiuni-mari-1.jpg",
+  "source": "https://www.grimascontrol.ro/micrometre-peciale.html",
+  "productCount": 2
+ },
+ {
+  "id": "magnifiers",
+  "parent": "metrology",
+  "name": {
+   "ro": "Microscoape și lupe speciale",
+   "hu": "Mikroszkópok és nagyítók",
+   "en": "Microscopes & magnifiers"
+  },
+  "slug": {
+   "ro": "microscoape-si-lupe-speciale",
+   "hu": "mikroszkopok-es-nagyitok",
+   "en": "microscopes-and-magnifiers"
+  },
+  "intro": {
+   "ro": "Microscoape stereo industriale, lupe de precizie și lupe digitale.",
+   "hu": "Ipari sztereomikroszkópok, precíziós és digitális nagyítók.",
+   "en": "Industrial stereo microscopes, precision and digital magnifiers."
+  },
+  "image": "products/lupa-cu-iluminare-1-1.jpg",
+  "source": "https://www.grimascontrol.ro/microscoape-si-lupe-speciale.html",
+  "productCount": 9
+ },
+ {
+  "id": "magnifiers-digital",
+  "parent": "magnifiers",
+  "name": {
+   "ro": "Lupe digitale",
+   "hu": "Digitális nagyítók",
+   "en": "Digital magnifiers"
+  },
+  "slug": {
+   "ro": "lupe-digitale",
+   "hu": "digitalis-nagyitok",
+   "en": "digital-magnifiers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/lupa-digitala-ash-ion-43-1.jpg",
+  "source": "https://www.grimascontrol.ro/lup-digitale.html",
+  "productCount": 1
+ },
+ {
+  "id": "magnifiers-classic",
+  "parent": "magnifiers",
+  "name": {
+   "ro": "Lupe diverse",
+   "hu": "Hagyományos nagyítók",
+   "en": "Classic magnifiers"
+  },
+  "slug": {
+   "ro": "lupe-diverse",
+   "hu": "hagyomanyos-nagyitok",
+   "en": "classic-magnifiers"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/lupa-cu-iluminare-1-1.jpg",
+  "source": "https://www.grimascontrol.ro/lupe-clasice-diferite.html",
+  "productCount": 5
+ },
+ {
+  "id": "microscopes-industrial",
+  "parent": "magnifiers",
+  "name": {
+   "ro": "Microscoape industriale",
+   "hu": "Ipari mikroszkópok",
+   "en": "Industrial microscopes"
+  },
+  "slug": {
+   "ro": "microscoape-industriale",
+   "hu": "ipari-mikroszkopok",
+   "en": "industrial-microscopes"
+  },
+  "intro": {
+   "ro": "",
+   "hu": "",
+   "en": ""
+  },
+  "image": "products/microscoape-stereo-1.jpg",
+  "source": "https://www.grimascontrol.ro/microscoape-industriale.html",
+  "productCount": 3
+ },
+ {
+  "id": "measuring-sets",
+  "parent": "metrology",
+  "name": {
+   "ro": "Seturi de măsură",
+   "hu": "Mérőeszköz-készletek",
+   "en": "Measuring tool sets"
+  },
+  "slug": {
+   "ro": "seturi-de-masura",
+   "hu": "meroeszkoz-keszletek",
+   "en": "measuring-tool-sets"
+  },
+  "intro": {
+   "ro": "Seturi de instrumente de măsură în cutii sau genți de aluminiu.",
+   "hu": "Mérőeszköz-készletek alumínium dobozban vagy táskában.",
+   "en": "Measuring tool sets in aluminium cases or bags."
+  },
+  "image": "products/set-de-masura-cu-28-piese-in-cutie-de-aluminiu-1.jpg",
+  "source": "https://www.grimascontrol.ro/seturi-de-masura.html",
+  "productCount": 5
+ },
+ {
+  "id": "calipers",
+  "parent": "metrology",
+  "name": {
+   "ro": "Șublere",
+   "hu": "Tolómérők",
+   "en": "Calipers"
+  },
+  "slug": {
+   "ro": "sublere",
+   "hu": "tolomerok",
+   "en": "calipers"
+  },
+  "intro": {
+   "ro": "Șublere analogice și digitale, de adâncime și de înălțime.",
+   "hu": "Analóg és digitális, mélység- és magasságmérő tolómérők.",
+   "en": "Analogue and digital, depth and height calipers."
+  },
+  "image": "products/sublere-de-adincime-1.jpg",
+  "source": "https://www.grimascontrol.ro/sublere.html",
+  "productCount": 2
+ },
+ {
+  "id": "pipe-bending",
+  "parent": null,
+  "name": {
+   "ro": "Mașini de îndoit țevi",
+   "hu": "Csőhajlító gépek",
+   "en": "Pipe bending machines"
+  },
+  "slug": {
+   "ro": "masini-de-indoit-tevi",
+   "hu": "csohajlito-gepek",
+   "en": "pipe-bending-machines"
+  },
+  "intro": {
+   "ro": "Dispozitive manuale și mașini semiautomate JUTEC pentru îndoirea țevilor și profilelor.",
+   "hu": "Kézi csőhajlítók és JUTEC félautomata csőhajlító gépek csövekhez és profilokhoz.",
+   "en": "Manual benders and JUTEC semi-automatic machines for bending pipes and profiles."
+  },
+  "image": "categories/pipe-bending.jpg",
+  "source": "https://www.grimascontrol.ro/masini-de-indoit-tevi.html",
+  "productCount": 9
+ },
+ {
+  "id": "pipe-bending-manual",
+  "parent": "pipe-bending",
+  "name": {
+   "ro": "Dispozitive de îndoit țevi (manuale)",
+   "hu": "Kézi csőhajlítók",
+   "en": "Manual pipe benders"
+  },
+  "slug": {
+   "ro": "dispozitive-de-indoit-tevi-manuale",
+   "hu": "kezi-csohajlitok",
+   "en": "manual-pipe-benders"
+  },
+  "intro": {
+   "ro": "Dispozitive manuale de îndoit țevi.",
+   "hu": "Kézi csőhajlító eszközök.",
+   "en": "Manual pipe bending devices."
+  },
+  "image": "products/dispozitiv-de-indoit-tevi-manual-tip-kbv-1.jpg",
+  "source": "https://www.grimascontrol.ro/dispozitive-de-indoit-tevi-manual.html",
+  "productCount": 1
+ },
+ {
+  "id": "pipe-bending-semi",
+  "parent": "pipe-bending",
+  "name": {
+   "ro": "Mașini semiautomate de îndoit țevi",
+   "hu": "Félautomata csőhajlító gépek",
+   "en": "Semi-automatic pipe benders"
+  },
+  "slug": {
+   "ro": "masini-semiautomate-de-indoit-tevi",
+   "hu": "felautomata-csohajlito-gepek",
+   "en": "semi-automatic-pipe-benders"
+  },
+  "intro": {
+   "ro": "Mașini JUTEC cu control PLC pentru îndoirea țevilor în producția de serie.",
+   "hu": "PLC-vezérlésű JUTEC csőhajlító gépek sorozatgyártáshoz.",
+   "en": "PLC-controlled JUTEC pipe benders for series production."
+  },
+  "image": "products/masina-de-indoit-tevi-jutec-seria-5000-1.jpg",
+  "source": "https://www.grimascontrol.ro/masini-semiautomate-de-indoit-tevi.html",
+  "productCount": 8
+ }
+]

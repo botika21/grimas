@@ -1,0 +1,57 @@
+{
+  "id": "masina-de-inglobat-ecopress-202",
+  "order": 1570,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de înglobat Ecopress 202",
+    "hu": "Ecopress 202 beágyazó prés",
+    "en": "Ecopress 202 mounting press"
+  },
+  "slug": {
+    "ro": "masina-de-inglobat-ecopress-202",
+    "hu": "ecopress-202-beagyazo-pres",
+    "en": "ecopress-202-mounting-press"
+  },
+  "category": "sample-prep-mounting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "oil-gas-power",
+    "building-diagnostics",
+    "automotive",
+    "electronics",
+    "furniture",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-inglobat-ecopress-202-1.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de înglobare la cald, programabilă cu cilindri dubli. Control cu ecran tactil HMI de 7\", cu unitate de control Siemens PLC, programabilă cu afișaj LCD colorat, montare pe bază de program secvențe de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina de înglobare la cald, programabilă cu cilindri dubli. Control cu ecran tactil HMI de 7\", cu unitate de control Siemens PLC, programabilă cu afișaj LCD colorat, montare pe bază de program secvențe de montare, presiune electrohidraulică (nu necesită aer), presiunenpână la 300 bar, temperatură până la 200 0C, timp de funcționare până la 35:00 minute, timp de ciclu scurt, încălzire controlată termostatic, putere de 2X1650W, ciclu de răcire automată cu trei moduri de rate de răcire( răcire standard, răcire lentă și pe bază de timp), preîncălzire și preîncărcare programabilă, temperatură de așteptare, dimensiuni selectabile ale matriței de la 25 mm la 50 mm, închidere cu baionetă ușor de închis, semnal de avertizare sonor.</p><p>Gata de funcționare.</p><p>230 V, monofazat, 50/60 Hz.</p><p>Include un set standard de consumabile de montaj compus din<br> 2 compuși de montare la cald diferiți; 1 kg din fiecare și un total de 2 kg</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de inglobat Ecopress 202 1",
+      "url": "https://www.grimascontrol.ro/fisiere/ecopress-202-1690973740.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-inglobat-ecopress-52",
+    "masina-de-inglobat-ecopress-102-103"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-inglobat-ecopress-202.html"
+}

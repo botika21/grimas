@@ -1,0 +1,58 @@
+{
+  "id": "durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2000-s",
+  "order": 940,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru pentru microdurități prin nanoindentare FISCHERSCOPE HM2000 S",
+    "hu": "FISCHERSCOPE HM2000 S mikrokeménységmérő (nanoindentáció)",
+    "en": "FISCHERSCOPE HM2000 S micro-hardness tester (nanoindentation)"
+  },
+  "slug": {
+    "ro": "durimetru-pentru-microduritati-prin-nanoindentare-fischerscope-hm2000-s",
+    "hu": "fischerscope-hm2000-s-mikrokemenysegmero-nanoindentacio",
+    "en": "fischerscope-hm2000-s-micro-hardness-tester-nanoindentation"
+  },
+  "category": "hardness-micro",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "goods-inspection",
+    "heat-treatment"
+  ],
+  "images": [
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2000-s-1.jpg",
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2000-s-2.jpg",
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2000-s-3.jpg",
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2000-s-4.jpg"
+  ],
+  "short": {
+    "ro": "Sistem de măsurare a microduritatii, cost-eficient pentru determinarea durității prin indentare, Modul de Indentare, duritate Martens HM, nanoindentare, cantitățile elastice caracteristice și a parametrilor de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Sistem de măsurare a microduritatii, cost-eficient pentru determinarea durității prin indentare, Modul de Indentare, duritate Martens HM, nanoindentare, cantitățile elastice caracteristice și a parametrilor de material suplimentare în gama micro și nanometri, folosind teste de indentare instrumentate conform ISO 14577-1 și E 2546 ASTM .<br> Pentru materiale de baza și straturi acoperitoare mai groase de 1 pm (0,04 mils).</p><p>Caracteristici :</p><p>Sarcina de incărcare amplă și gama de adâncime; poate fi utilizat pentru o gamă largă de aplicații de la polimerice straturi clare pentru automotive, la straturi ceramice, acoperiri diamantate de carbon.<br> Designul compact face <strong>HM2000S</strong> instrumentul ideal pentru toate mediile.<br> Cele mai multe probe pot fi măsurate rapid și fără pregătire specială probei.<br> Măsurarea suprafețelor întunecate fără pre-tratarea eșantionului.<br> Stabilitatea termica buna, permite măsurarea dependenta de rata proprietăților materiale ale polimerilor.<br> Indentare: sunt disponibile Vickers, Berkovich sau cu indentoare sferice,</p><p><strong>Opțional:</strong></p><p>Placa de granit cu tampoane amortizor din siliciu, pentru a reduce influența vibrațiilor,<br> Operare ușoară prin software personalizabil WIN-HCU®</p><p><strong>Domenii tipice de aplicații :</strong></p><p>Vopsea, acoperiri de materiale dure sau sintetice (PVD, CVD)<br> Acoperiri electrochimice (decorativ, funcțional)<br> Materialele utilizate în special în aplicații tehnologice medicale și componente electronice.<br> Sisteme de acoperire aplicate cu plasmă.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru pentru microduritati, prin Nanoindentare, in domeniul micrometric FISCHERSCOPE HM2000 S 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-pentru-microduritati-prin-nanoindentare-i.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2000-s.html"
+}

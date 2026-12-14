@@ -1,0 +1,188 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import HeroSlider from '../components/HeroSlider.astro';
+import ProductCard from '../components/ProductCard.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Icon from '../components/Icon.astro';
+import Todo from '../components/Todo.astro';
+import { groups, childrenOf, categoryUrl, tx, brands, industries, products, site, featuredProducts, sortProducts, fmtDate, isTodo } from '../lib/data';
+import { asset } from '../lib/images';
+import { page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import { posts, postUrl, type Route } from '../lib/pages';
+import { localBusiness, abs } from '../lib/seo';
+import { getImage } from 'astro:assets';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const base = Astro.site ?? Astro.url;
+const latest = (await posts()).filter((p) => p.data.lang === lang).slice(0, 3);
+const featured = sortProducts(featuredProducts()).slice(0, 8);
+const shownBrands = brands.filter((b) => b.productCount > 0).sort((a, b) => b.productCount - a.productCount);
+const whyIcons = ['shield', 'wrench', 'graduation', 'globe'];
+const contactImg = await getImage({ src: asset('site/contact.jpg')!, width: 1200, format: 'jpg' });
+const topIndustries = industries.filter((i) => products.some((p) => p.industries.includes(i.id)));
+---
+<Base
+  lang={lang}
+  title={ui.home.metaTitle}
+  description={ui.home.metaDescription}
+  alternates={route.alternates}
+  jsonLd={[localBusiness(base, lang, abs(base, contactImg.src))]}
+>
+  <HeroSlider lang={lang} heading={ui.home.h1} />
+
+  <!-- Category tiles -->
+  <section class="section" aria-labelledby="cat-title">
+    <div class="container-page">
+      <div class="max-w-3xl">
+        <p class="eyebrow">{ui.nav.products}</p>
+        <h2 id="cat-title" class="section-title mt-2">{ui.home.categoriesTitle}</h2>
+        <p class="mt-3 text-lg text-zinc-700">{ui.home.categoriesIntro}</p>
+      </div>
+      <div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {groups().map((g) => {
+          const img = asset(g.image);
+          return (
+            <article class="card group relative flex flex-col overflow-hidden">
+              <div class="aspect-[4/3] overflow-hidden bg-zinc-100">
+                {img && <Image src={img} alt="" quality={65} widths={[320, 480, 640]} sizes="(min-width: 1024px) 300px, (min-width: 640px) 45vw, 80vw" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />}
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <h3 class="text-lg font-bold"><a href={categoryUrl(lang, g)} class="after:absolute after:inset-0">{tx(g.name, lang)}</a></h3>
+                <p class="mt-2 line-clamp-3 text-sm text-zinc-600">{tx(g.intro, lang)}</p>
+                <ul class="relative z-10 mt-4 flex flex-wrap gap-1.5">
+                  {childrenOf(g.id).slice(0, 4).map((k) => <li><a href={categoryUrl(lang, k)} class="chip !py-0.5 !text-xs">{tx(k.name, lang).replace(/\s*\(.*\)$/, '')}</a></li>)}
+                </ul>
+                <p class="mt-auto pt-4 text-sm font-semibold text-ink-900">{g.productCount} {ui.home.productsCount} <Icon name="arrow" class="inline size-4" /></p>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href={page(lang, 'services')} class="btn-outline"><Icon name="wrench" class="size-4" />{ui.nav.services}</a>
+        <a href={page(lang, 'training')} class="btn-outline"><Icon name="graduation" class="size-4" />{ui.nav.training}</a>
+        <a href={page(lang, 'downloads')} class="btn-outline"><Icon name="download" class="size-4" />{ui.nav.downloads}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="bg-ink-900 text-white" aria-labelledby="stats-title">
+    <div class="container-page py-14">
+      <h2 id="stats-title" class="text-2xl font-bold !text-white">{ui.home.statsTitle}</h2>
+      <dl class="mt-8 grid grid-cols-2 gap-6 lg:grid-cols-4">
+        {site.stats.map((s: any) => (
+          <div class="flex flex-col border-l-4 border-brand-500 pl-4">
+            <dt class="text-sm text-zinc-300">{(ui.stats as any)[s.key]}</dt>
+            <dd class="order-first font-display text-4xl font-bold text-white">{isTodo(s.value) ? <span class="text-brand-500">TODO</span> : s.value}</dd>
+          </div>
+        ))}
+      </dl>
+      <p class="mt-6 text-xs text-zinc-400"><span class="badge-todo mr-2">TODO</span>{ui.home.statsNote}</p>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="section" aria-labelledby="feat-title">
+    <div class="container-page">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 id="feat-title" class="section-title">{ui.home.featured}</h2>
+        <a href={page(lang, 'products')} class="link">{ui.nav.allProducts} →</a>
+      </div>
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {featured.map((p) => <ProductCard p={p} lang={lang} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section bg-zinc-50" aria-labelledby="why-title">
+    <div class="container-page grid grid-cols-1 gap-10 lg:grid-cols-[1fr_2fr]">
+      <div>
+        <p class="eyebrow">GrimasControl</p>
+        <h2 id="why-title" class="section-title mt-2">{ui.home.whyTitle}</h2>
+        <p class="mt-4 text-zinc-700">{tx(site.intro, lang)}</p>
+        <div class="mt-6 flex items-center gap-4">
+          <Image src={asset('brand/iso-9001-14001.jpg')!} alt="ISO 9001 / ISO 14001" width={140} class="h-auto w-28 rounded border border-zinc-200 bg-white" />
+          <a href={page(lang, 'about')} class="link">{ui.nav.about} →</a>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        {ui.why.map((w, i) => (
+          <div class="card p-6">
+            <span class="inline-flex size-11 items-center justify-center rounded-lg bg-brand-500 text-ink-900"><Icon name={whyIcons[i]} class="size-6" /></span>
+            <h3 class="mt-4 text-lg font-bold">{w.title}</h3>
+            <p class="mt-2 text-sm text-zinc-700">{w.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section class="section" aria-labelledby="brands-title">
+    <div class="container-page">
+      <div class="max-w-3xl">
+        <h2 id="brands-title" class="section-title">{ui.home.brandsTitle}</h2>
+        <p class="mt-3 text-zinc-700">{ui.home.brandsIntro}</p>
+      </div>
+      <ul class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        {shownBrands.map((b) => (
+          <li>
+            <a href={`${page(lang, 'products')}?brand=${b.id}`} class="flex h-20 flex-col items-center justify-center rounded-xl border border-zinc-200 bg-white px-3 text-center transition hover:border-ink-900 hover:shadow-md">
+              <span class="font-display text-base leading-tight font-bold tracking-tight text-ink-900">{b.name}</span>
+              <span class="mt-1 text-xs text-zinc-500">{b.productCount} {ui.filters.results}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div class="mt-4"><Todo text={lang === 'hu' ? 'A márkalogók (SVG/PNG) a gyártói engedélyekkel együtt pótolandók – addig szöveges jelölés látható.' : lang === 'en' ? 'Brand logos (SVG/PNG, with manufacturer permission) to be supplied – text wordmarks shown until then.' : 'Logourile brandurilor (SVG/PNG, cu acordul producătorilor) urmează să fie furnizate – până atunci se afișează denumirea.'} /></div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="section border-t border-zinc-200" aria-labelledby="ind-title">
+    <div class="container-page">
+      <h2 id="ind-title" class="section-title">{ui.home.industriesTitle}</h2>
+      <p class="mt-3 max-w-3xl text-zinc-700">{ui.home.industriesIntro}</p>
+      <ul class="mt-8 flex flex-wrap gap-2">
+        {topIndustries.map((i) => <li><a class="chip !px-4 !py-2" href={`${page(lang, 'products')}?industry=${i.id}`}>{tx(i.name, lang)}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Knowledge base -->
+  {latest.length > 0 && (
+    <section class="section bg-zinc-50" aria-labelledby="blog-title">
+      <div class="container-page">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <h2 id="blog-title" class="section-title">{ui.home.blogTitle}</h2>
+          <a href={page(lang, 'blog')} class="link">{ui.blog.all} →</a>
+        </div>
+        <div class="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
+          {latest.map((p) => {
+            const cover = asset(p.data.cover);
+            return (
+              <article class="card group relative flex flex-col overflow-hidden">
+                <div class="aspect-[16/9] bg-white p-4">{cover && <Image src={cover} alt="" width={480} class="h-full w-full object-contain" />}</div>
+                <div class="flex flex-1 flex-col border-t border-zinc-100 p-5">
+                  <p class="text-xs text-zinc-600"><time datetime={p.data.date.toISOString().slice(0, 10)}>{fmtDate(p.data.date.toISOString().slice(0, 10), lang)}</time> · {p.data.readingMinutes} {ui.blog.minutes}</p>
+                  <h3 class="mt-2 text-lg leading-snug font-bold"><a href={postUrl(p)} class="after:absolute after:inset-0 hover:underline">{p.data.title}</a></h3>
+                  <p class="mt-2 line-clamp-3 text-sm text-zinc-600">{p.data.description}</p>
+                  <span class="mt-auto pt-4 text-sm font-semibold">{ui.blog.readMore} →</span>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <CtaBand lang={lang} />
+</Base>

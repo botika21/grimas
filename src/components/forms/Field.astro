@@ -1,0 +1,32 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+interface Props {
+  id: string;
+  name: string;
+  label: string;
+  type?: HTMLAttributes<'input'>['type'];
+  required?: boolean;
+  autocomplete?: string;
+  textarea?: boolean;
+  rows?: number;
+  value?: string;
+  placeholder?: string;
+  class?: string;
+  min?: string;
+  max?: string;
+  hint?: string;
+}
+const { id, name, label, type = 'text', required = false, autocomplete, textarea = false, rows = 4, value, placeholder, class: cls, min, max, hint } = Astro.props;
+const hasOptions = Astro.slots.has('default');
+---
+<div class={cls}>
+  <label for={id} class="field-label">{label}{required && <span class="text-red-700" aria-hidden="true"> *</span>}</label>
+  {hasOptions ? (
+    <select id={id} name={name} class="field" required={required} aria-describedby={hint ? `${id}-hint` : undefined}><slot /></select>
+  ) : textarea ? (
+    <textarea id={id} name={name} rows={rows} class="field" required={required} placeholder={placeholder} aria-describedby={hint ? `${id}-hint` : undefined}>{value}</textarea>
+  ) : (
+    <input id={id} name={name} type={type} class="field" required={required} autocomplete={autocomplete} value={value} placeholder={placeholder} min={min} max={max} aria-describedby={hint ? `${id}-hint` : undefined} />
+  )}
+  {hint && <p id={`${id}-hint`} class="mt-1 text-xs text-zinc-600">{hint}</p>}
+</div>

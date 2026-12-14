@@ -1,0 +1,50 @@
+{
+  "id": "masina-de-indoit-tevi-jutec-seria-6000",
+  "order": 1540,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de îndoit țevi JUTEC seria 6000",
+    "hu": "JUTEC 6000 sorozat csőhajlító gép",
+    "en": "JUTEC 6000 Series pipe bending machine"
+  },
+  "slug": {
+    "ro": "masina-de-indoit-tevi-jutec-seria-6000",
+    "hu": "jutec-6000-sorozat-csohajlito-gep",
+    "en": "jutec-6000-series-pipe-bending-machine"
+  },
+  "category": "pipe-bending-semi",
+  "brand": "jutec",
+  "industries": [],
+  "images": [
+    "products/masina-de-indoit-tevi-jutec-seria-6000-1.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-6000-2.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-6000-3.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-6000-4.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de îndoit Model “ 6000 S și D ” - Sistem compact , mobil, facilitează îndoiri precise și repetabile la locul de montaj, - Unghi de îndoire ușor de setat cu valorile nominal/actuale afișate pe un display…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Mașina de îndoit Model “ 6000 S și D ”</strong></p><p>- Sistem compact , mobil, facilitează îndoiri precise și repetabile la locul de montaj,<br> - Unghi de îndoire ușor de setat cu valorile nominal/actuale afișate pe un display digital,<br> - Pentru îndoiri complexe, programele de îndoire pot fi memorate ceea ce permite o succesiune de 9 unghiuri de îndoire pe geometrie,<br> - Patru role de transport (două decelerate) cu o baza trapezoidala ce confera mașinii stabilitate,<br> - Principiul “tub staționar și unelte rotative” permite îndoiri în spații cu cele mai mici dimensiuni,</p><p>- Pentru țevi cu peretele subțire, utilizarea de saboti inlatura posibilitatea cutarii țevii în timpul îndoirii sau în cazul țevilor din oțel inoxidabil sau cupru cu cea mai mica posibilitate de deformare,</p><p>- Cu adaptorul Model “PB20” se pot indoi plat-benzi, profile pătrate și bare rotunde fără problem,<br> - Capacitate de îndoire pentru “6000”S: ø 10-50x5 mm,<br> - Capacitate de îndoire pentru “6000”D: ø 10-60x5 mm,<br> - Raza de îndoire min/max : 36/250 mm,<br> - Opțional raze mari pina la 500 mm,<br> - Setare digitală a unghiului de îndoire (0,1°),<br> - Unghiul de îndoire maxim 180°,<br> - Ax hexagonal de 40 mm, pentru schimbare facila a uneltelor,<br> - Pedala de siguranța cu funcție de “STOP” de urgenta,<br> - Tensiune de alimentare 380 V trifazic,<br> - Greutate 110 Kg.</p><p>Accesorii opționale:<br> - adaptorul Model “PB20” pt. profile de oțel,<br> - de pina la 100x10 mm maxim și bare de oțel<br> - de pina la 20 mm maxim,<br> - platforma pt roluire Model “RB43” ,<br> - cutie de accesorii</p><p>Aplicații în :<br> - Sisteme de țevi hidraulice<br> - Construcții de centre de distributie<br> - Îndoiri cu meandre<br> - Prototipuri<br> - Sisteme sanitare și de încălzire</p><p>JUTEC Biegesystem 6000 from JuCad on Vimeo.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de indoit tevi Jutec Seria 6000 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-indoit-tevi-seria-6000.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-indoit-tevi-jutec-model-3000",
+    "masina-de-indoit-tevi-jutec-seria-4800",
+    "masina-de-indoit-tevi-jutec-10000",
+    "masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-indoit-tevi-jutec-seria-6000.html"
+}

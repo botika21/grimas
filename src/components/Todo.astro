@@ -1,0 +1,13 @@
+---
+/** Visible placeholder marker for content GrimasControl still has to supply. */
+interface Props { text?: string; inline?: boolean }
+const { text, inline = false } = Astro.props;
+---
+{inline
+  ? <span class="badge-todo" title={text}>TODO</span>
+  : (
+    <p class="flex items-start gap-2 rounded-lg border border-dashed border-amber-500 bg-amber-50 px-3 py-2 text-sm text-amber-900">
+      <span class="badge-todo shrink-0">TODO</span>
+      <span>{text}<slot /></span>
+    </p>
+  )}

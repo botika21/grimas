@@ -1,0 +1,57 @@
+---
+/**
+ * Common wrapper for every form. Submission is handled by src/scripts/forms.ts:
+ *  - PUBLIC_FORM_ENDPOINT set  → JSON POST to that endpoint (Formspree, Getform, own API…)
+ *  - not set (demo)            → nothing is sent; summary shown on the thank-you page.
+ * Without JavaScript the form falls back to a normal POST to the endpoint (or the thank-you page in demo).
+ */
+import { page, type Lang } from '../../lib/routes';
+import { t } from '../../lib/i18n';
+import { site } from '../../lib/data';
+
+interface Props {
+  lang: Lang;
+  type: 'quote' | 'question' | 'calibration' | 'course' | 'newsletter' | 'download' | 'contact';
+  id: string;
+  submit: string;
+  inline?: boolean;
+  success?: string;
+  gdpr?: boolean;
+  prefill?: boolean;
+  class?: string;
+  submitClass?: string;
+}
+const { lang, type, id, submit, inline = false, success, gdpr = true, prefill = false, class: cls, submitClass = 'btn-primary btn-lg' } = Astro.props;
+const ui = t(lang);
+const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT || page(lang, 'thanks');
+---
+<form
+  id={id}
+  class={cls}
+  action={endpoint}
+  method="post"
+  novalidate
+  data-form={type}
+  data-thanks={inline ? undefined : page(lang, 'thanks')}
+  data-inline={inline ? '' : undefined}
+  data-prefill={prefill ? '' : undefined}
+  data-sending={ui.forms.sending}
+  data-error={`${ui.forms.error} ${site.company.email}`}
+  data-invalid={ui.forms.invalid}
+  data-success={success}
+>
+  <slot />
+  <!-- Honeypot (spam bots fill it, humans don't see it) -->
+  <div class="hidden" aria-hidden="true"><label>Website <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
+  {gdpr && (
+    <label class="mt-5 flex items-start gap-2.5 text-sm text-zinc-700">
+      <input type="checkbox" name="gdpr" value="yes" required class="checkbox" />
+      <span>{ui.forms.gdpr} <a href={page(lang, 'privacy')} class="link" target="_blank">{ui.forms.privacyLink}</a>. <span class="text-red-700" aria-hidden="true">*</span></span>
+    </label>
+  )}
+  <div class="mt-6 flex flex-wrap items-center gap-4">
+    <button type="submit" class={submitClass}>{submit}</button>
+    <p class="text-sm text-zinc-600"><span class="text-red-700" aria-hidden="true">*</span> {ui.forms.required}</p>
+  </div>
+  <p class="mt-3 text-sm font-medium text-ink-900" role="status" aria-live="polite" data-form-status></p>
+</form>

@@ -1,0 +1,60 @@
+{
+  "id": "masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30",
+  "order": 1790,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea grosimii de strat de cupru pe PCB-uri cu Fischer SR-SCOPE® DMP® 30",
+    "hu": "Fischer SR-SCOPE® DMP® 30 – rézréteg-vastagság mérése NYÁK-on",
+    "en": "Fischer SR-SCOPE® DMP® 30 – copper thickness on PCBs"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30",
+    "hu": "fischer-sr-scope-dmp-30-rezreteg-vastagsag-merese-nyak-on",
+    "en": "fischer-sr-scope-dmp-30-copper-thickness-on-pcbs"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30-1.jpg",
+    "products/masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30-2.jpg",
+    "products/masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30-3.jpg",
+    "products/masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30-4.jpg"
+  ],
+  "short": {
+    "ro": "Instrument pentru măsurarea grosimii cuprului pe PCB-uri FISCHER SR-SCOPE DMP30 Prima dvs. soluție pentru măsurarea grosimii cuprului.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Instrument pentru măsurarea grosimii cuprului pe PCB-uri FISCHER SR-SCOPE DMP30</strong></p><p>Prima dvs. soluție pentru măsurarea grosimii cuprului.</p><p>Dispozitiv portabil robust și puternic pentru măsurarea grosimii cuprului pe plăcile cu circuite imprimate.</p><p><strong>Caracteristici:</strong></p><p>SR-SCOPE DMP30 măsoară grosimea straturilor de cupru pe partea de sus a placilor imprimate în conformitate cu normele</p><p>RO 14571 prin metoda micro-rezistenței.</p><p><strong>Domenii tipice de aplicare:</strong></p><p>Este deosebit de bine adaptat pentru măsurători pe multi-straturi sau pe laminate subțiri, deoarece ca urmare a metodei de măsurare, straturi de cupru, care sunt situate opus unul față de celălalt nu se influențează reciproc.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masurarea grosimii de strat de cupru pe PCB-uri cu Fischer SR-SCOPE® DMP® 30 1",
+      "url": "https://www.grimascontrol.ro/fisiere/TDS_DMP10-40-DFT_1008058_en-1716279239.pdf"
+    }
+  ],
+  "related": [
+    "tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp",
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+    "masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150",
+    "fischerscope-mms-automation"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope%C2%AE-dmp%C2%AE-30.html"
+}

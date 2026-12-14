@@ -1,0 +1,160 @@
+{
+  "id": "durimetru-portabil-dynatest-e",
+  "order": 980,
+  "featured": true,
+  "name": {
+    "ro": "Durimetru portabil Dynatest E",
+    "hu": "Dynatest E hordozható keménységmérő",
+    "en": "Dynatest E portable hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-portabil-dynatest-e",
+    "hu": "dynatest-e-hordozhato-kemenysegmero",
+    "en": "dynatest-e-portable-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-portabil-dynatest-e-1.jpg",
+    "products/durimetru-portabil-dynatest-e-2.jpg",
+    "products/durimetru-portabil-dynatest-e-3.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru portabil cu „sarcină grea” (100 kgf), care necesită o pregătire minimă a suprafeței – potrivit în special pentru fontă și oțel forjat.",
+    "hu": "„Nagy terhelésű” (100 kgf) hordozható keménységmérő minimális felület-előkészítéssel – különösen öntöttvashoz és kovácsolt acélhoz.",
+    "en": "Heavy-load (100 kgf) portable hardness tester requiring minimal surface preparation – especially suited to cast iron and forged steel."
+  },
+  "description": {
+    "ro": "<p>eDynatest este un durimetru portabil cu “sarcină grea” (100kgf) care necesită doar o pregătire minimă a zonei de testare și se dovedește a fi cel mai potrivit și mai precis durimetru portabil pentru fontă și oțel forjat</p><p><strong>Date tehnice</strong></p><ul><li>Principiul de funcționare: Rockwell</li><li>Preîncărcare: 7kgf (65N), Încărcare: 100kgf (980N)</li><li>Durități: HRC (10-70) 1HB30 (60-700) 2HB30 (100-500) N/mm² (350-2050) Kg/mm² (40-210)</li><li>Diametru minim măsurat: 25mm fără pregătirea suprafeței, 12mm cu pregătire</li><li>Afișaj pe tabletă 5.9\", stocare date 16 GB. Tabletă cu micro USB – micro TF slot. Output: wifi - bluetooth - gps</li><li>DIN 50157 (ASTM E-18 ISO 6507 ISO 6508 ISO 6506 metodă indirectă)</li><li>Precizie: +/- 0,3 HRC sau HB &lt; 1%</li></ul><p><strong>Principiul de funcționare și utilizarea</strong></p><ul><li>Datorită încărcării grele, e-dynatest nu este afectată de condițiile suprafeței de testat și poate fi utilizată pur și simplu prin apăsarea acesteia pe suprafața de testare</li><li>E-dynatest a fost proiectat pentru a evita orice influență prin deformare, elasticitate sau masă a probei de testare.</li><li>Toate acestea au fost realizate prin dezvoltarea unui nou sistem dinamic, în care sarcina acționează progresiv asupra indentorului într-un timp foarte scurt și fără impact</li><li>Diferența de penetrare între preîncărcare și încărcare este procesată și rezultatul durității este afișat imediat</li><li>E-dynatest este echipat cu un indentor diamantat conic rockwell și un indentor bilă din metal dur; În plus, este echipat cu adaptoare diferite pentru a fi utilizate cu diferite dimensiuni și forme de eșantioane</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Principiu Rockwell, sarcină dinamică progresivă",
+      "Indentor conic diamantat și bilă din metal dur",
+      "Tabletă 5,9\", 16 GB, Wi-Fi, Bluetooth, GPS",
+      "Adaptoare pentru diferite forme de probe"
+    ],
+    "hu": [
+      "Rockwell elv, progresszív dinamikus terhelés",
+      "Gyémánt kúpos és keményfém golyós szúrószerszám",
+      "5,9\" tablet, 16 GB, Wi-Fi, Bluetooth, GPS",
+      "Adapterek különböző mintaformákhoz"
+    ],
+    "en": [
+      "Rockwell principle, progressive dynamic loading",
+      "Diamond cone and hard-metal ball indenters",
+      "5.9\" tablet, 16 GB, Wi-Fi, Bluetooth, GPS",
+      "Adapters for various sample shapes"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Fontă",
+      "Oțel forjat",
+      "Piese mari în turnătorii"
+    ],
+    "hu": [
+      "Öntöttvas",
+      "Kovácsolt acél",
+      "Nagy öntvények"
+    ],
+    "en": [
+      "Cast iron",
+      "Forged steel",
+      "Large castings"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Principiu",
+        "hu": "Elv",
+        "en": "Principle"
+      },
+      "value": {
+        "ro": "Rockwell"
+      }
+    },
+    {
+      "label": {
+        "ro": "Preîncărcare / încărcare",
+        "hu": "Előterhelés / terhelés",
+        "en": "Preload / load"
+      },
+      "value": {
+        "ro": "7 kgf (65 N) / 100 kgf (980 N)"
+      }
+    },
+    {
+      "label": {
+        "ro": "Scale",
+        "hu": "Skálák",
+        "en": "Scales"
+      },
+      "value": {
+        "ro": "HRC 10–70, HB30 60–700, N/mm² 350–2050"
+      }
+    },
+    {
+      "label": {
+        "ro": "Diametru minim",
+        "hu": "Min. átmérő",
+        "en": "Min. diameter"
+      },
+      "value": {
+        "ro": "25 mm (12 mm cu pregătire)",
+        "hu": "25 mm (12 mm előkészítéssel)",
+        "en": "25 mm (12 mm with preparation)"
+      }
+    },
+    {
+      "label": {
+        "ro": "Precizie",
+        "hu": "Pontosság",
+        "en": "Accuracy"
+      },
+      "value": {
+        "ro": "± 0,3 HRC / HB < 1 %"
+      }
+    },
+    {
+      "label": {
+        "ro": "Standarde",
+        "hu": "Szabványok",
+        "en": "Standards"
+      },
+      "value": {
+        "ro": "DIN 50157, ASTM E-18, ISO 6506/6507/6508"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Durimetru portabil Dynatest E 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-portabil-dynatest-e.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-portabil-computest-e",
+    "durimetru-digital-portabil-th170",
+    "durimetru-digital-portabil-ernst-dynatest-sc",
+    "durimetru-portabil-brinell-king-3000-kg"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-portabil-dynatest-e.html"
+}

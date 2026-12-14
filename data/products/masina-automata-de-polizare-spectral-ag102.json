@@ -1,0 +1,53 @@
+{
+  "id": "masina-automata-de-polizare-spectral-ag102",
+  "order": 1390,
+  "featured": false,
+  "name": {
+    "ro": "Mașină automată de polizare Spectral AG102",
+    "hu": "Spectral AG102 automata köszörűgép",
+    "en": "Spectral AG102 automatic grinding machine"
+  },
+  "slug": {
+    "ro": "masina-automata-de-polizare-spectral-ag102",
+    "hu": "spectral-ag102-automata-koszorugep",
+    "en": "spectral-ag102-automatic-grinding-machine"
+  },
+  "category": "metallography-equipment",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive"
+  ],
+  "images": [
+    "products/masina-automata-de-polizare-spectral-ag102-1.jpg",
+    "products/masina-automata-de-polizare-spectral-ag102-2.jpg"
+  ],
+  "short": {
+    "ro": "Mașina automată de polizare, pentru o spectroscopie rapidă a probelor din fier și oțel, partea superioară prezintă un design compact, ecran tactil color de 7”HMI, cu sistem de comanda Siemens PLC, carcasa…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina automată de polizare, pentru o spectroscopie rapidă a probelor din fier și oțel, partea superioară prezintă un design compact, ecran tactil color de 7”HMI, cu sistem de comanda Siemens PLC, carcasa închisă, siguranța maximă asigurata de comutatorul de centralizare, spațiu mare de lucru cu lumina LED, alimentare automată cu viteze ajustabile, poziționare automată în funcție de înălțime a discului. Eliminarea materialului se face controlat prin setări digitale ce prezintă acuratețe de 0,01mm, cuplu motor mare 3 kW , viteza de 2800rpm este perfecta pentru a optine suprafețe optime din diferite materiale, toti parametrii sunt colorati pe ecranul LCD, gata de operațiuni. Fără sistemul de prindere. Fără sistem de răcire. 400V, 3 faze, 50Hz</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina automata de polizare Spectral AG102 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-automata-de-polizare-spectral-ag102.pdf"
+    }
+  ],
+  "related": [
+    "masina-automata-de-frezat-spectral-mmax",
+    "masina-de-polizare-spectral-pg52",
+    "masina-sutomata-de-frezat-mm102"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-automata-de-polizare-spectral-ag102.html"
+}

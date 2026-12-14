@@ -1,0 +1,48 @@
+{
+  "id": "chimicalesolutii-pentru-developare-automata-calbe",
+  "order": 570,
+  "featured": false,
+  "name": {
+    "ro": "Chimicale pentru developare automată CALBE",
+    "hu": "CALBE vegyszerek automata előhíváshoz",
+    "en": "CALBE chemicals for automatic processing"
+  },
+  "slug": {
+    "ro": "chimicale-pentru-developare-automata-calbe",
+    "hu": "calbe-vegyszerek-automata-elohivashoz",
+    "en": "calbe-chemicals-for-automatic-processing"
+  },
+  "category": "rt-chemicals-calbe",
+  "brand": "calbe",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/chimicalesolutii-pentru-developare-automata-calbe-1.jpg",
+    "products/chimicalesolutii-pentru-developare-automata-calbe-2.jpg"
+  ],
+  "short": {
+    "ro": "Chimicale/Soluții pentru developarea automată a filmelor radiografice industriale UNIROLL-D revelator pentru procesare automată.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Chimicale/Soluții pentru developarea automată a filmelor radiografice industriale</p><p>UNIROLL-D revelator pentru procesare automată. Soluție concentrată pentru prepararea cantității de 1X20 litrii soluție de developare</p><p>Setul conține :<br> - 1 buc. partea 1 x 5,0 l<br> - 1 buc. partea 2 x 0,5 l<br> - 1 buc. partea 3 x 0,5 l</p><p>UNIROLL-F, soluție concentrată pentru prepararea cantității de 1X20 litrii soluție de fixare.</p><p>Setul conține :<br> - 1 buc. partea 1 x 5,0 l<br> - 1 buc. partea 2 x 1,0 l</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "chimicalesolutii-pentru-developare"
+  ],
+  "source": "https://www.grimascontrol.ro/chimicalesolutii-pentru-developare-automata-calbe.html"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "debitmetru-cu-ultrasunete-pce-tds-100-h",
+  "order": 660,
+  "featured": false,
+  "name": {
+    "ro": "Debitmetru cu ultrasunete PCE-TDS 100 H",
+    "hu": "PCE-TDS 100 H ultrahangos áramlásmérő",
+    "en": "PCE-TDS 100 H ultrasonic flow meter"
+  },
+  "slug": {
+    "ro": "debitmetru-cu-ultrasunete-pce-tds-100-h",
+    "hu": "pce-tds-100-h-ultrahangos-aramlasmero",
+    "en": "pce-tds-100-h-ultrasonic-flow-meter"
+  },
+  "category": "flow-meters",
+  "brand": "pce",
+  "industries": [
+    "oil-gas-power",
+    "metrology"
+  ],
+  "images": [
+    "products/debitmetru-cu-ultrasunete-pce-tds-100-h-1.jpg",
+    "products/debitmetru-cu-ultrasunete-pce-tds-100-h-2.jpg",
+    "products/debitmetru-cu-ultrasunete-pce-tds-100-h-3.jpg",
+    "products/debitmetru-cu-ultrasunete-pce-tds-100-h-4.jpg"
+  ],
+  "short": {
+    "ro": "Debitmetru cu ultrasunete PCE-TDS 100H Domeniu de măsurare portabil ±32 m / s Rezoluție 0,0001 m / s Precizie pentru DN ≥ 50 mm: ± 1,5% Pentru DN <50 mm: ± 3,5% Reproductibilitate ± 1,0% din valoarea măsurată…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Debitmetru cu ultrasunete PCE-TDS 100H</p><p>Domeniu de măsurare portabil ±32 m / s<br> Rezoluție 0,0001 m / s<br> Precizie pentru DN ≥ 50 mm: ± 1,5% <br> Pentru DN &lt;50 mm: ± 3,5%</p><p>Reproductibilitate ± 1,0% din valoarea măsurată<br> Media: Toate lichidele cu o impuritate &lt;5% și un debit&gt; 0,03 m³ / h</p><p>Unități de debit: Metru cub [m³], Litru [l], Gallon (SUA) [gal], Imperial Gallon (UK) [igl], Milioane de galoane SUA [mgl], Picioare cubice [cf], Baril (SUA) [bal], Imperial Barrel (UK) [ib], Butoi de petrol [ob]</p><p>Setarea orei pe zi [/ d], pe oră [/ h], pe minut [/ m] și pe secundă [/ s]</p><p>Data logger 60000 puncte de măsurare<br> Interfață USB (pentru măsurarea online și citirea memoriei interne)<br> Clasa de protecție IP 52<br> Alimentare electrică: 3 baterii AA NiMH / 2100 mAh<br> (12 h timp de funcționare când este complet încărcat) 100 ... 240 V c.a.50 / 60 Hz<br> Dimensiuni: 214 x 104 x 40mm<br> Greutate: 450 g<br> Senzor: Dimensiune nominală DN 15 ... 700, 57 ... 720 mm<br> Temperatura lichidului -30 ... 160 ° C<br> Dimensiuni 50 x 45 x 45 mm<br> Greutate 260 g</p><p>Livrare<br> 1 x debitmetru cu ultrasunete PCE-TDS 100H<br> 2 x senzori TDS-M1<br> Cablu de conectare 2 x 5 m<br> 2 x legături cu velcro<br> 1 x sursa de alimentare<br> 1 x gel de contact cu ultrasunete<br> 1 x bandă de măsurare PCE<br> 1 x cutie de transport<br> 1 x manual de instrucțiuni<br> 1 x certificat de calibrare ISO PCE-TDS 100</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/debitmetru-cu-ultrasunete-pce-tds-100-h.html"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200",
+  "order": 930,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru pentru microdurități prin nanoindentare FISCHERSCOPE HM200",
+    "hu": "FISCHERSCOPE HM200 mikrokeménységmérő (nanoindentáció)",
+    "en": "FISCHERSCOPE HM200 micro-hardness tester (nanoindentation)"
+  },
+  "slug": {
+    "ro": "durimetru-pentru-microduritati-prin-nanoindentare-fischerscope-hm200",
+    "hu": "fischerscope-hm200-mikrokemenysegmero-nanoindentacio",
+    "en": "fischerscope-hm200-micro-hardness-tester-nanoindentation"
+  },
+  "category": "hardness-micro",
+  "brand": "fischer",
+  "industries": [],
+  "images": [
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200-1.jpg",
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200-2.jpg",
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200-3.jpg",
+    "products/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200-4.jpg"
+  ],
+  "short": {
+    "ro": "Instrument de indentare instrumentat \"user-friendly\" pentru a măsura Duritatatii Indentate, Indentare Modul, duritate în MPa, Vickers și Martens, Modul elastic, Creep și multe alte materiale de acoperire și de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrument de indentare instrumentat \"user-friendly\" pentru a măsura Duritatatii Indentate, Indentare Modul, duritate în MPa, Vickers și Martens, Modul elastic, Creep și multe alte materiale de acoperire și de baza cu ajutorul testului de indentare instrumentat în conformitate cu ISO 14577-1 și ASTM E 2546.<br> Pentru materiale de baza și învelișuri mai groase de 1 pm (0,04 mils).</p><p>Încărcare amplă și gama de adâncime; poate fi utilizat pentru o gamă largă de aplicații de la straturi clare polimerice la straturi ceramice, acoperiri de carbon, cum ar fi diamantele.<br> Axa z morizata și detectare complet automatizat a suprafeței pentru o productivitate mai mare;<br> Sistem optic de înaltă rezoluție îmbunătățită cu autofocus și multiple obiective;<br> Baza din granit personalizat pentru rigiditate sporită și zgomot redus;<br> Măsura în secțiuni transversale de mici structuri cu precizie mare și masă programabilă în axele X / Y;<br> Pregatirea minimă a probei datorită suprafață mare de lucru și suprafeței deschise;<br> Măsurarea suprafețelor întunecate fără pre-tratarea eșantionului; <br> Vickers, Berkovich sau indentors sferice sunt disponibile</p><p><strong>Opțional:</strong></p><p>masa de amortizare activă, pentru a reduce influența vibrațiilor</p><p>Operare ușoară prin software personalizabil WIN-HCU®</p><p><strong>Domenii tipice de aplicații:</strong></p><p>Vopsea, materiale de acoperiri dure sau sintetice (PVD, CVD)<br> Acoperiri electrochimice (decorative, funcționale)<br> Materialele utilizate în special în aplicații tehnologice medicale, Componente electronice, fire de legătura subțiri, etc<br> Sisteme de acoperire aplicat cu plasmă.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru pentru microduritati, prin Nanoindentare, in domeniul micrometric FISCHERSCOPE HM200 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200.pdf"
+    },
+    {
+      "title": "Durimetru pentru microduritati, prin Nanoindentare, in domeniul micrometric FISCHERSCOPE HM200 2",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2001.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm2000-s"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-pentru-microduritati-prin-nanoindentare-in-domeniul-micrometric-fischerscope-hm200.html"
+}

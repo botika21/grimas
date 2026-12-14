@@ -1,0 +1,70 @@
+{
+  "id": "masina-de-testare-universala-inspekt-100-kn-la-1500-kn",
+  "order": 1690,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de testare universală INSPEKT 100–1500 kN",
+    "hu": "INSPEKT 100–1500 kN univerzális anyagvizsgáló gép",
+    "en": "INSPEKT 100–1500 kN universal testing machine"
+  },
+  "slug": {
+    "ro": "masina-de-testare-universala-inspekt-100-1500-kn",
+    "hu": "inspekt-100-1500-kn-univerzalis-anyagvizsgalo-gep",
+    "en": "inspekt-100-1500-kn-universal-testing-machine"
+  },
+  "category": "mechanical-universal",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-1.jpg"
+  ],
+  "short": {
+    "ro": "Mașini de testare a materialelor de la 100 kN la 1500 kN Seria INSPEKT de mașini de testări mecanice universale ofera cea mai mare precizie mecanică a tuturor mașinilor Hegewald & Peschke.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașini de testare a materialelor de la 100 kN la 1500 kN</p><p>Seria INSPEKT de mașini de testări mecanice universale ofera cea mai mare precizie mecanică a tuturor mașinilor Hegewald &amp; Peschke. De asemenea, este caracterizata prin rigiditatea sa cu un cadru de primă clasă, electronica de control moderna, precum și un raport cost / performanță convingător. Mărimea spațiului de testare ale mașinilor individuale poate fi personalizat. Desigur, este de asemenea posibil să se adauge unul sau mai multe spații de testare. Mașini robuste de calitate superioară, pot fi folosite pentru aproape orice sarcină de testare la cea mai bună fiabilitate și precizie.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina De Testare Universala INSPEKT 100 kN la 1500 kN 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-100-kn-la-1500-kn.pdf"
+    },
+    {
+      "title": "Masina De Testare Universala INSPEKT 100 kN la 1500 kN 2",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-1.pdf"
+    },
+    {
+      "title": "Masina De Testare Universala INSPEKT 100 kN la 1500 kN 3",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-2.pdf"
+    },
+    {
+      "title": "Masina De Testare Universala INSPEKT 100 kN la 1500 kN 4",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-3.pdf"
+    },
+    {
+      "title": "Masina De Testare Universala INSPEKT 100 kN la 1500 kN 5",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-4.pdf"
+    },
+    {
+      "title": "Masina De Testare Universala INSPEKT 100 kN la 1500 kN 6",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-5.pdf"
+    },
+    {
+      "title": "Masina De Testare Universala INSPEKT 100 kN la 1500 kN 7",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-100-kn-la-1500-kn-6.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-testare-universala-inspekt-table-duo",
+    "masina-de-testare-universala-inspekt-table-250-kn",
+    "masina-de-testare-universala-inspekt-solo"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-testare-universala-inspekt-100-kn-la-1500-kn.html"
+}

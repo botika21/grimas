@@ -1,0 +1,49 @@
+{
+  "id": "ndt-scanner",
+  "order": 2030,
+  "featured": false,
+  "name": {
+    "ro": "NDT SCANNER",
+    "hu": "NDT SCANNER",
+    "en": "NDT SCANNER"
+  },
+  "slug": {
+    "ro": "ndt-scanner",
+    "hu": "ndt-scanner",
+    "en": "ndt-scanner"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "food"
+  ],
+  "images": [
+    "products/ndt-scanner-1.jpg"
+  ],
+  "short": {
+    "ro": "NDT SCANNER este un sistem automat de inspecție cu raze X conceput pentru a detecta obiecte străine și diferite tipuri de defecte în interiorul articolelor supuse examinării.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>NDT SCANNER este un sistem automat de inspecție cu raze X conceput pentru a detecta obiecte străine și diferite tipuri de defecte în interiorul articolelor supuse examinării. Produsele care urmează să fie inspectate pot fi de diferite forme și dimensiuni. O bandă transportoare, care poate fi integrată în liniile de producție preexistente, deplasează automat articolul care urmează să fie inspectat în echipament. Sistemul dispune de soluții hardware și software avansate, cuplate cu o mecanică simplă și adaptabilă, rezultat al experienței îndelungate a Gilardoni în domeniul razelor X. Scanerul NDT, cu designul său precis și ecranarea redundantă, poate fi instalat în medii industriale standard, fără a fi nevoie să se adauge protecții suplimentare împotriva scurgerilor de raze X.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "NDT SCANNER 1",
+      "url": "https://www.grimascontrol.ro/fisiere/NDT%20SCANNER%20-%20ENG%20(Cod.%2064860514)-1720172936.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-x-ff20-ct",
+    "cabina-cu-raze-x-cheetah",
+    "cabina-cu-raze-xe-l-he",
+    "cabina-cu-raze-xe-xl"
+  ],
+  "source": "https://www.grimascontrol.ro/ndt-scanner.html"
+}

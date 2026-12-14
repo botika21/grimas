@@ -1,0 +1,47 @@
+{
+  "id": "kit-educational-sonaspection",
+  "order": 1260,
+  "featured": false,
+  "name": {
+    "ro": "Kit educațional Sonaspection",
+    "hu": "Sonaspection oktatási készlet",
+    "en": "Sonaspection educational kit"
+  },
+  "slug": {
+    "ro": "kit-educational-sonaspection",
+    "hu": "sonaspection-oktatasi-keszlet",
+    "en": "sonaspection-educational-kit"
+  },
+  "category": "training-kits",
+  "brand": "sonaspection",
+  "industries": [
+    "materials-analysis",
+    "education"
+  ],
+  "images": [
+    "products/kit-educational-sonaspection-1.jpg",
+    "products/kit-educational-sonaspection-2.jpg",
+    "products/kit-educational-sonaspection-3.jpg"
+  ],
+  "short": {
+    "ro": "Cele mai precise specimene cu defecte de pe piață Specimene unice care conțin defecte induse în mod intenționat, care sunt dimensionate și localizate cu exactitate Toate specimenele trec printr-o gamă completă…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<ul><li>Cele mai precise specimene cu defecte de pe piață</li><li>Specimene unice care conțin defecte induse în mod intenționat, care sunt dimensionate și localizate cu exactitate</li><li>Toate specimenele trec printr-o gamă completă de procese de control al calității pentru ca defectele să fie de cea mai bună calitate</li><li>Documentație care detaliază tipurile de defecte, dimensiunile și localizarea furnizată împreună cu fiecare specimen</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Kit educational Sonaspection 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Kituri%20educationale-1712658520.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/kit-educational-sonaspection.html"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "spectruma-gda-alpha",
+  "order": 2410,
+  "featured": false,
+  "name": {
+    "ro": "Spectruma GDA Alpha",
+    "hu": "Spectruma GDA Alpha",
+    "en": "Spectruma GDA Alpha"
+  },
+  "slug": {
+    "ro": "spectruma-gda-alpha",
+    "hu": "spectruma-gda-alpha",
+    "en": "spectruma-gda-alpha"
+  },
+  "category": "gdoes",
+  "brand": "spectruma",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/spectruma-gda-alpha-1.jpg"
+  ],
+  "short": {
+    "ro": "Instrumentul de banc GDA-Alpha atrage atenția printr-o combinație convingătoare de dezvoltări tehnice de ultimă oră și o dimensiune compactă, atrăgătoare.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrumentul de banc <strong>GDA-Alpha</strong> atrage atenția printr-o combinație convingătoare de dezvoltări tehnice de ultimă oră și o dimensiune compactă, atrăgătoare.</p><p>Aceste noi progrese îl transformă într-un spectrometru inovator cu descărcare incandescentă, potrivit pentru o gamă largă de aplicații.</p><ul><li>Cel mai înalt nivel de precizie</li></ul><p>- Măsurarea precisă a grosimii și greutății stratului ultra-subțire/filmului subțire.<br> - Analiză de masă</p><p>- Măsurare a compoziției chimice a acoperirilor, substraturilor și materialelor complexe în vrac. eficient și ușor de utilizat, GDA-Alpha se poate integra perfect în operațiunile utilizatorilor săi fără a necesită extensii suplimentare.</p><ul><li>Domenii de aplicare</li></ul><ol><li>Testarea suprafețelor după procese de difuzie.</li><li>Analiza profilului de adâncime în zona de producție.</li><li>Investigarea proceselor de acoperire.</li><li>Analiza acoperirilor dure.</li><li>Evaluarea acoperirilor de zinc.</li><li>Flexibilitate în selectarea canalelor.</li><li>Măsurarea probelor curbate și chiar de formă neobișnuită.</li><li>Evaluarea completă a spectrelor.</li><li>Extinderea ușoară a metodelor analitice.</li></ol>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Spectruma GDA Alpha 1",
+      "url": "https://www.grimascontrol.ro/fisiere/GDOES%20-%20Introduction-1725455969.pdf"
+    }
+  ],
+  "related": [
+    "spectruma-gda-650-hr",
+    "software-spectruma",
+    "spectruma-gda-750-hr",
+    "spectruma-gda-550-hr"
+  ],
+  "source": "https://www.grimascontrol.ro/spectruma-gda-alpha.html"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sublere-de-adincime",
+  "order": 2420,
+  "featured": false,
+  "name": {
+    "ro": "Șublere de adâncime",
+    "hu": "Mélységmérő tolómérők",
+    "en": "Depth calipers"
+  },
+  "slug": {
+    "ro": "sublere-de-adancime",
+    "hu": "melysegmero-tolomerok",
+    "en": "depth-calipers"
+  },
+  "category": "calipers",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/sublere-de-adincime-1.jpg"
+  ],
+  "short": {
+    "ro": "Diferite șublere de adâncime , vă rugăm să vizualizați capitolul cu șublere de adâncime din Catalogul nostru !",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Diferite șublere de adâncime , vă rugăm să vizualizați capitolul cu șublere de adâncime din Catalogul nostru !</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Sublere de adincime 1",
+      "url": "https://www.grimascontrol.ro/fisiere/sublere-de-adincime.pdf"
+    }
+  ],
+  "related": [
+    "sublere-de-inaltime"
+  ],
+  "source": "https://www.grimascontrol.ro/sublere-de-adincime.html"
+}

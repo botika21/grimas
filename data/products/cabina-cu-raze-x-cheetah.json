@@ -1,0 +1,57 @@
+{
+  "id": "cabina-cu-raze-x-cheetah",
+  "order": 350,
+  "featured": false,
+  "name": {
+    "ro": "Cabină cu raze X Cheetah",
+    "hu": "Cheetah röntgenkabin",
+    "en": "Cheetah X-ray cabinet"
+  },
+  "slug": {
+    "ro": "cabina-cu-raze-x-cheetah",
+    "hu": "cheetah-rontgenkabin",
+    "en": "cheetah-x-ray-cabinet"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/cabina-cu-raze-x-cheetah-1.jpg"
+  ],
+  "short": {
+    "ro": "Y.Cheetah ~Soluția de control cu ​​raze X Yxlon Cheetah a fost dezvoltata pentru a satisface cea mai mare varietate de cerințe de inspecție în electronice, industria auto, proiecte militare, construcția de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><h3>Y.Cheetah</h3></p><p>~Soluția de control cu ​​raze X Yxlon Cheetah a fost dezvoltata pentru a satisface cea mai mare varietate de cerințe de inspecție în electronice, industria auto, proiecte militare, construcția de aeronave, telecomunicații și tehnologie medicală. Acesta poate fi adaptata rapid și ușor pentru a se conforma noilor cerințe de inspecție.</p><p>Funcțiile tehnologice sofisticate pot fi activate ușor și rapid, cu un simplu \"Click\".</p><p>Zoom + tehnologie: intensitatea razelor X rămâne constanta pastrand astfel o rezoluție la scală gri optimă - independenta de mărirea implicata. Setările și etalonările tubului sau detectoarelor nu sunt necesare astfel castigand timp.</p><p>Tehnologia PowerDrive: în modul PowerDrive, axa tub-detector se deplaseaza sincronizat în direcții opuse, la o mărire geometrica constanta. Datorită o reducerii distanței de focalizare-a-detectorului (FDD), imaginile sunt de înaltă calitate și disponibile în cel mai scurt interval de timp.</p><p>Prin utilizarea tuburilor cu raze X - FeinFocus/ Microfocus stabilite Y.Cheetah creează imagini strălucitoare într-un timp scurt. Y.QuickScan pentru radiografie industriala computerizată .</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cabina cu raze X Cheetah 1",
+      "url": "https://www.grimascontrol.ro/fisiere/cabina-cu-raze-x-yxlon-cheetah.pdf"
+    },
+    {
+      "title": "Cabina cu raze X Cheetah 2",
+      "url": "https://www.grimascontrol.ro/fisiere/cabina-cu-raze-x-yxlon-cheetah1.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-x-cougar",
+    "cabina-cu-raze-xe-s",
+    "cabina-cu-raze-x-ux20",
+    "cabina-cu-raze-xe-xl"
+  ],
+  "source": "https://www.grimascontrol.ro/cabina-cu-raze-x-cheetah.html"
+}

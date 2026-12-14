@@ -1,0 +1,55 @@
+{
+  "id": "cabina-cu-raze-xe-s",
+  "order": 400,
+  "featured": false,
+  "name": {
+    "ro": "Cabină cu raze XE-S",
+    "hu": "XE-S röntgenkabin",
+    "en": "XE-S X-ray cabinet"
+  },
+  "slug": {
+    "ro": "cabina-cu-raze-xe-s",
+    "hu": "xe-s-rontgenkabin",
+    "en": "xe-s-x-ray-cabinet"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/cabina-cu-raze-xe-s-1.jpg"
+  ],
+  "short": {
+    "ro": "XE-S Cabina cu raze X XE-S este cel mai mic din serie: versatil și modular, permite instalarea ulterioară a diferitelor componente și funcții suplimentare față de configurația inițială, adaptându-se la noile…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>XE-S</h3><p>Cabina cu raze X XE-S este cel mai mic din serie: versatil și modular, permite instalarea ulterioară a diferitelor componente și funcții suplimentare față de configurația inițială, adaptându-se la noile nevoi ale activității dumneavoastră.</p><p>În configurația sa de bază este echipat cu sursa de raze X minifocus 160kV \"AION\" produsă de Gilardoni, dar poate fi echipat cu alte surse minifocus până la 225 kV sau sursă microfocus pentru analize de înaltă rezoluție pe componente mici sau cu detalii de câțiva microni.<br> Utilizarea unui panou digital pentru achiziția de imagini, împreună cu un software de procesare de ultimă generație și filtre brevetate, permit obținerea de IMAGINI DE ÎNALTĂ CALITATE</p><p>Sistemul solid de manipulare cu 5 axe, cu encodere absolute multi-turn, permite utilizarea echipamentului fără operații de resetare după oprirea sau restabilirea sistemului.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cabina cu raze XE-S 1",
+      "url": "https://www.grimascontrol.ro/fisiere/XE-S%20-%20Radioscopy%20%26%20Tomography%20System%20-%20ENG%20(Cod.64860459)-1719573905.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-x-ff20-ct",
+    "cabina-cu-raze-x-cougar",
+    "cabina-cu-raze-xe-l-he",
+    "cabina-cu-raze-x-cheetah"
+  ],
+  "source": "https://www.grimascontrol.ro/cabina-cu-raze-xe-s.html"
+}

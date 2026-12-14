@@ -1,0 +1,108 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-px-7",
+  "order": 190,
+  "featured": true,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete PX-7",
+    "hu": "PX-7 ultrahangos falvastagságmérő",
+    "en": "PX-7 ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-px-7",
+    "hu": "px-7-ultrahangos-falvastagsagmero",
+    "en": "px-7-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-dakota",
+  "brand": "dakota",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-px-7-1.jpg"
+  ],
+  "short": {
+    "ro": "Modelul de bază al seriei de precizie Dakota PX: carcasă din aluminiu extrudat, mod Echo-Echo pentru măsurare prin vopsea și garanție de 5 ani.",
+    "hu": "A Dakota PX precíziós sorozat alapmodellje: extrudált alumínium ház, Echo-Echo mód festéken keresztüli méréshez és 5 év garancia.",
+    "en": "The entry model of the Dakota PX precision series: extruded aluminium housing, echo-to-echo mode for measuring through paint and a 5-year warranty."
+  },
+  "description": {
+    "ro": "<p>Seria DAKOTA ULTRASONICS PX cu o mare varietate de caracteristici oferite în PX-7 și PX-7DL permite utilizatorului să selecteze un instrument de calitate, care va îndeplini și chiar depăși nevoile specifice. În Modul Echo-to-Echo aveți capacitatea de a măsura grosimea materialelor fără a îndepărta vopseaua sau stratul de acoperire. <strong>GARANȚIA de 5 ani</strong> indica modul în care demonstram fiabilitatea și durabilitatea aparatelor din seria PX.</p><p>PX-7 este modelul de bază al aparatelor de precizie. Aparatele din Seria PX sunt construite într-un corp din aluminiu extrudat, cu capace nichelate de aluminiu. Seria PX sunt de obicei utilizate pentru aplicații pe materiale subțiri. Acest aparat are capacitatea de a se calibra la o varietate mare de materiale diferite, folosind opțiunea de calibrare cu un punct. Caracteristicile includ: caracteristica Scan (care permite utilizatorului pentru a scana o zonă de grosime minimă), modul de alarmă (sonor și vizual), mod diferential (+ / - de la valoarea grosime nominală), și port de ieșire RS232.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Mod Echo-Echo – măsurare fără îndepărtarea vopselei",
+      "Calibrare într-un punct pentru o gamă largă de materiale",
+      "Funcție Scan pentru grosimea minimă",
+      "Alarmă sonoră și vizuală, mod diferențial, ieșire RS232"
+    ],
+    "hu": [
+      "Echo-Echo mód – mérés a festék eltávolítása nélkül",
+      "Egypontos kalibrálás sokféle anyaghoz",
+      "Scan funkció a minimális vastagság kereséséhez",
+      "Hang- és fényjelzés, differenciál mód, RS232 kimenet"
+    ],
+    "en": [
+      "Echo-to-echo mode – measure without removing paint",
+      "One-point calibration for a wide range of materials",
+      "Scan feature to find minimum thickness",
+      "Audible and visual alarm, differential mode, RS232 output"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Materiale subțiri",
+      "Coroziune și eroziune",
+      "Control de calitate"
+    ],
+    "hu": [
+      "Vékony anyagok",
+      "Korrózió és erózió",
+      "Minőségellenőrzés"
+    ],
+    "en": [
+      "Thin materials",
+      "Corrosion and erosion",
+      "Quality control"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Garanție",
+        "hu": "Garancia",
+        "en": "Warranty"
+      },
+      "value": {
+        "ro": "5 ani",
+        "hu": "5 év",
+        "en": "5 years"
+      }
+    },
+    {
+      "label": {
+        "ro": "Ieșire date",
+        "hu": "Adatkimenet",
+        "en": "Data output"
+      },
+      "value": {
+        "ro": "RS232"
+      }
+    }
+  ],
+  "datasheets": [],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pvx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-px-7.html"
+}

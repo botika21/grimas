@@ -1,0 +1,59 @@
+{
+  "id": "analiza-metalelor-pretioase-cu-fischerscope-xan250",
+  "order": 80,
+  "featured": false,
+  "name": {
+    "ro": "Analiza metalelor prețioase cu FISCHERSCOPE XAN250",
+    "hu": "FISCHERSCOPE XAN250 – nemesfém-elemzés",
+    "en": "FISCHERSCOPE XAN250 – precious metal analysis"
+  },
+  "slug": {
+    "ro": "analiza-metalelor-pretioase-cu-fischerscope-xan250",
+    "hu": "fischerscope-xan250-nemesfem-elemzes",
+    "en": "fischerscope-xan250-precious-metal-analysis"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/analiza-metalelor-pretioase-cu-fischerscope-xan250-1.jpg",
+    "products/analiza-metalelor-pretioase-cu-fischerscope-xan250-2.jpg",
+    "products/analiza-metalelor-pretioase-cu-fischerscope-xan250-3.jpg",
+    "products/analiza-metalelor-pretioase-cu-fischerscope-xan250-4.jpg"
+  ],
+  "short": {
+    "ro": "FISCHERSCOPE X-RAY XAN 250 Instrument de măsura și analiză rapidă și non-distructivă universală și de înaltă performanță cu fluorescență în raze X (XRF) a materialelor și a grosimii stratului de acoperire.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>FISCHERSCOPE X-RAY XAN 250</strong></p><p>Instrument de măsura și analiză rapidă și non-distructivă universală și de înaltă performanță cu fluorescență în raze X (XRF) a materialelor și a grosimii stratului de acoperire.</p><p><strong>Caracteristici :</strong></p><ul><li>Instrument universal premium, cu capacități complete de măsurare;</li><li>4 diafragme (colimator) cu schimbare electrica și 6 filtre primare variabil electric;</li><li>Detector de drift din siliciu, de înaltă rezoluție (SDD), aplicabil pentru analize complexe cu multe elemente;</li><li>direcție de măsurare: de jos în sus, aceasta permite poziționarea rapidă și ușoară a probei</li></ul><p><strong>Domenii tipice de aplicare</strong></p><ul><li>Măsurarea acoperirii funcționale, pornind de la câteva nanometri, în electronică și industria semiconductoare;</li><li>Analiza de urmărire pentru protecția consumatorilor, de exemplu pentru conținutul de plumb în jucării;</li><li>Analiza de aliaje, de mare precizie, cu cele mai înalte cerințe din industria de bijuterii, ceasuri și în rafinarea metalelor;</li><li>Cercetare în universități și industrie;</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Analiza metalelor pretioase cu FISCHERSCOPE XAN250 1",
+      "url": "https://www.grimascontrol.ro/fisiere/instrument-pentru-masura-si-analiza-fischerscope-xan250.pdf"
+    }
+  ],
+  "related": [
+    "analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer",
+    "instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-xdv-sdd",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul"
+  ],
+  "source": "https://www.grimascontrol.ro/analiza-metalelor-pretioase-cu-fischerscope-xan250.html"
+}

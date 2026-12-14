@@ -1,0 +1,47 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-microgage-iii",
+  "order": 140,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete Microgage III",
+    "hu": "Microgage III ultrahangos falvastagságmérő",
+    "en": "Microgage III ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-microgage-iii",
+    "hu": "microgage-iii-ultrahangos-falvastagsagmero",
+    "en": "microgage-iii-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-microgage-iii-1.jpg"
+  ],
+  "short": {
+    "ro": "MICROGAGE III Marea varietate de caracteristici oferite de seria MICROGAGE III permite utilizatorului să aleaga un instrument de calitate care va depăși cu mult necesitățile sale.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>MICROGAGE III <br> Marea varietate de caracteristici oferite de seria MICROGAGE III permite utilizatorului să aleaga un instrument de calitate care va depăși cu mult necesitățile sale. Capacitatea Echo-to-Echo permite măsurarea grosimii materialelor fără îndepărtarea vopselelor sau acoperiri. <br> Compact și puternic Microgage III măsoară de la 0,1 mm sau 0.0040 inch de oțel și în ansamblu este ideal pentru o mare varietate de aplicații datorita lățimii de bandă 30 MHz.<br> Conceput cu utilizatorul în minte, MICROGAGE III utilizează tehnologia digitală de stat-of-the-art pentru a da citiri rapide și precise. Disponibil în 7 modele, inclusiv modelul de bază (B), datalogging (DL), cu și fără undă (W) cu ecran monocrom sau color (C). <br> Caracteristicile includ: <br> • 0,0001 domeniu de măsura (precizie) <br> • A-scan (color opțional) <br> • Vibrații și schimbarea culorii la alarma <br> • Stocare și rechemare de setup-uri <br> • 30 MHz lățime de bandă <br> • Zoom cu urmărire automată <br> • Datalogger 100.000 de citiri <br> • Moduri multiple pentru aplicații deosebite<br> • Ajustare în timp real al câștigului inițial, pantă, gama, rectificare, zoom și blankings. <br> • Lizibil în lumina soarelui <br> • Limbi: engleză, germană, cehă spaniolă, italiană, franceză, finlandeză, printre altele. <br> Toate instrumentele din seria Microgage III au o garanție limitată de 2 ani.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete Microgage III 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-cu-ultrasunete-microgage-iii-.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage",
+    "aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-microgage-ii"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-microgage-iii-.html"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2",
+  "order": 280,
+  "featured": false,
+  "name": {
+    "ro": "Aparat staționar pentru măsurarea grosimii de strat FISCHERSCOPE-MMS-PC2",
+    "hu": "FISCHERSCOPE-MMS-PC2 asztali rétegvastagság-mérő",
+    "en": "FISCHERSCOPE-MMS-PC2 benchtop coating thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2",
+    "hu": "fischerscope-mms-pc2-asztali-retegvastagsag-mero",
+    "en": "fischerscope-mms-pc2-benchtop-coating-thickness-gauge"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2-1.jpg",
+    "products/aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2-2.jpg",
+    "products/aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2-3.jpg",
+    "products/aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2-4.jpg"
+  ],
+  "short": {
+    "ro": "FISCHERSCOPE® MMS® PC2 Unitate premium staționară de măsurare a grosimii de strat de acoperire și de testare a materialelor, cu ecran tactil color, configurare individuală și interfețe diferite.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>FISCHERSCOPE® MMS® PC2</strong></p><p>Unitate premium staționară de măsurare a grosimii de strat de acoperire și de testare a materialelor, cu ecran tactil color, configurare individuală și interfețe diferite.</p><p><strong>Caracteristici :</strong></p><ul><li>Măsurători de grosime a stratului de acoperire și testare a materialelor cu doar un singur instrument!</li><li>Sistem de măsura compact și extrem de versatil staționar, cu multi-funcții de arhivare a datelor și prelucrare a datelor de măsurare.</li><li>\"User-friendly\" cu ecran LCD tactil color mare, de înaltă rezoluție și cu sistem de operare Windows CE®.</li><li>Modulele diferite de testare, permit numeroase configurații de instrumente pentru a satisface toate nevoile utilizatorului.</li><li>Designul modular permite modernizarea instrumentului la orice moment. Module similare sau diferite pot fi instalate în funcție de aplicațiile dorite.</li><li>Diferitele principii fizice de măsurare sunt aplicate pe modulele de tip plug-in : BETASCOPE®, SIGMASCOPE®, PHASCOPE®, DUPLEX, NICKELSCOPE®, SR-SCOPE® și PERMASCOPE®, detalii puteți vedea în broșura.</li><li>Măsurători multi-canal până la 8 locații de măsurare.</li><li>O mare varietate de sonde sunt disponibile, pentru măsurători pe piese cu geometrii și domenii diferite.</li><li>Livrare împreună cu software-ul PC FISCHER DataCenter cu următoarele funcționalități: Transfer și arhivarea datelor, evaluări statistice și grafice cuprinzătoare, crearea și imprimarea rapoartelor de inspecție.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat stationar pentru masurarea grosimii de strat FISCHERSCOPE-MMS-PC2 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2.pdf"
+    },
+    {
+      "title": "Aparat stationar pentru masurarea grosimii de strat FISCHERSCOPE-MMS-PC2 2",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2-1.pdf"
+    }
+  ],
+  "related": [
+    "accesorii-si-etaloane-de-calibrare-fischer",
+    "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350",
+    "masurarea-de-acoperiri-foarte-subtiri-organice-betascope",
+    "tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2.html"
+}

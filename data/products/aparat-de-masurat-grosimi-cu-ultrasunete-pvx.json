@@ -1,0 +1,50 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-pvx",
+  "order": 180,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete PVX",
+    "hu": "PVX ultrahangos falvastagságmérő",
+    "en": "PVX ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-pvx",
+    "hu": "pvx-ultrahangos-falvastagsagmero",
+    "en": "pvx-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-dakota",
+  "brand": "dakota",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-pvx-1.jpg"
+  ],
+  "short": {
+    "ro": "Aparatul PVX este echipat cu un înregistrator de date alfa-numeric pentru a oferi flexibilitate sporită la efectuarea de rapoarte personalizate.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Aparatul PVX este echipat cu un înregistrator de date alfa-numeric pentru a oferi flexibilitate sporită la efectuarea de rapoarte personalizate. Caracteristica de scanare de mare viteză accelerează procesul de inspecție prin 32 măsurători pe secundă. Alarma sonoră și vizuala cu setări toleranțe hi și lo-limit pe aplicații specifice. Caracteristicile Auto-Gasire localizează punctul de detecție și ajustează setările de afișare pentru a putea afișa forma de undă. PVX vine cu software-ul nostru PC - Windows ® pentru transferul de date către și de la un PC.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-9",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-pvx.html"
+}

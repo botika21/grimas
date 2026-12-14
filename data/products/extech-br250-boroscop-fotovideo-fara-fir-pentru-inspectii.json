@@ -1,0 +1,50 @@
+{
+  "id": "extech-br250-boroscop-fotovideo-fara-fir-pentru-inspectii",
+  "order": 1080,
+  "featured": false,
+  "name": {
+    "ro": "Boroscop foto/video fără fir Extech BR250",
+    "hu": "Extech BR250 vezeték nélküli fotó/videó boroszkóp",
+    "en": "Extech BR250 wireless photo/video borescope"
+  },
+  "slug": {
+    "ro": "boroscop-foto-video-fara-fir-extech-br250",
+    "hu": "extech-br250-vezetek-nelkuli-foto-video-boroszkop",
+    "en": "extech-br250-wireless-photo-video-borescope"
+  },
+  "category": "vt-endoscopes",
+  "brand": "extech",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/extech-br250-boroscop-fotovideo-fara-fir-pentru-inspectii-1.jpg"
+  ],
+  "short": {
+    "ro": "Diametrul camerei 9mm și 3.5 \"color TFT LCD Monitor fără fir Caracteristici: - Include card de 2GB de memorie microSD pentru capturarea de imagini (JPEG) sau video (AVI) pentru vizualizarea pe PC-ul dvs.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Diametrul camerei 9mm și 3.5 \"color TFT LCD Monitor fără fir</p><p><strong>Caracteristici:</strong></p><p>- Include card de 2GB de memorie microSD pentru capturarea de imagini (JPEG) sau video (AVI) pentru vizualizarea pe PC-ul dvs.</p><p>- Afișajul detașabil color fără fir poate fi vizualizat de la o distanță de până la 10m de la punctul de măsurare</p><p>- Cablu flexibil de 1 metru, cu camerat impermeabila (cu diametrul de 9mm) și 4 LED-uri luminoase pentru zonele intunecate</p><p>- Clipurile capturate și imaginile pot fi vizualizate pe monitorul wireless sau transferate pe PC prin intermediul cardului micro SD sau cablului USB</p><p>- Meniu în 10 limbi: engleză, chineză, germană, franceză, spaniolă, portugheză, italiană, japoneză, olandeză, rusă.</p><p>- Complet cu 4 baterii AA , baterii reîncărcabile, afișare cartela microSD cu adaptor, cablu USB și video, instrumente de extensie, 100-240V adaptor AC, stand și servieta de transport.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "EXTECH BR250 : Boroscop foto/video fara fir pentru inspectii 1",
+      "url": "https://www.grimascontrol.ro/fisiere/extech-.pdf"
+    }
+  ],
+  "related": [
+    "br-9cam-5m-sonda-boroscop-inlocuire-camera-de-9mm",
+    "video-endoscop-wohler-ve-200",
+    "video-endoscop-wohler-vis-700",
+    "videoscop-wohler-vis-350"
+  ],
+  "source": "https://www.grimascontrol.ro/extech-br250-boroscop-fotovideo-fara-fir-pentru-inspectii.html"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "durimetru-universal-kb-3000",
+  "order": 1020,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru universal KB 3000",
+    "hu": "KB 3000 univerzális keménységmérő",
+    "en": "KB 3000 universal hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-universal-kb-3000",
+    "hu": "kb-3000-univerzalis-kemenysegmero",
+    "en": "kb-3000-universal-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "kb",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-universal-kb-3000-1.jpg"
+  ],
+  "short": {
+    "ro": "Noua generație de durimetre universale de la KB PRÜFTECHNIK GmbH convinge prin precizie și reproductibilitatea extraordinara.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Noua generație de durimetre universale de la KB PRÜFTECHNIK GmbH convinge prin precizie și reproductibilitatea extraordinara. Utilizatorul introduce o nouă tehnologie de testare a duritatatii prin utilizarea noului software KB HardWin XL. Testarea pe durimetrele KB pot testa supradeterminată Brinell, Vickers, Rockwell, Knoop, măsurarea adâncimii Vickers, Brinell <br> măsurare adâncime, Jominy și Martens. <br> Noile evoluții inovatoare permite noi posibilități de automatizare care ghidează utilizatorul rapid și rapid de a lui rezultatele testelor. Bazele linie de produse de încărcare Seria Cell asupra diferite stadii de extindere, video, SA și FA, care <br> din nou sunt furnizate în diferite etape de sarcină, 150R, 250, 750, 1000, 3000. Această subdiviziune combinat cu numeroase <br> opțiuni suplimentare potrivi mașini de testare KB duritate optim la nevoile individuale ale utilizatorului.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru universal KB 3000 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-universal-kb-3000.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-fix-de-banc-ernst-at250",
+    "durimetru-universal-kb-250-bvrz",
+    "durimetru-fix-de-banc-ernst-nr3d",
+    "durimetru-fix-de-banc-ernst-at130-d"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-universal-kb-3000.html"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "masina-de-indoit-tevi-jutec-seria-7000-9000",
+  "order": 1550,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de îndoit țevi JUTEC seria 7000-9000",
+    "hu": "JUTEC 7000-9000 sorozat csőhajlító gép",
+    "en": "JUTEC 7000-9000 Series pipe bending machine"
+  },
+  "slug": {
+    "ro": "masina-de-indoit-tevi-jutec-seria-7000-9000",
+    "hu": "jutec-7000-9000-sorozat-csohajlito-gep",
+    "en": "jutec-7000-9000-series-pipe-bending-machine"
+  },
+  "category": "pipe-bending-semi",
+  "brand": "jutec",
+  "industries": [],
+  "images": [
+    "products/masina-de-indoit-tevi-jutec-seria-7000-9000-1.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-7000-9000-2.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-7000-9000-3.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-7000-9000-4.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de îndoit țevi semi-automată cu dorn Seria „7000-9000” Mașinile de îndoit JUTEC seria „7000 și 9000” sunt cost-eficiente pentru raze de îndoire înguste.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Mașina de îndoit țevi semi-automată cu dorn Seria „7000-9000” </strong></p><p>Mașinile de îndoit JUTEC seria „7000 și 9000” sunt cost-eficiente pentru raze de îndoire înguste. Modelele care sunt<br> identice constructiv diferă în performanțele de îndoire. Pentru dimensiuni de țevi de la 20mm la 88.9mm acest sistem de îndoire ofera soluții pentru geometrii complexe cu raze standard de 2xø. În funcție de calitatea materialului și de grosimea peretelui, razele de 1.5xø pot fi realizate în producție de serie. La înălțimea de<br> 120mm a mașinii, există de asemenea posibilități suficiente pentru profile speciale. Experiența de lungă durată și de „know-how” asigura o unitate extrem de precisă în axa de îndoire. Stabilitatea și construcția rigidă a suportului mandrinei și a brațului de îndoit, contribuie de asemenea la rezultatul dorit.</p><p>Accesoriile de îndoire atasabile permit modificarea rapidă pentru îndoirea altor dimensiuni de țevi. Un sistem hidraulic rapid pentru reducerea timpilor de îndoire este un factor important pentru producția de serie. Clema hidraulică de presiune pentru fixarea țevii poate fi ajustată optim. Control SPS cu stocare de date și interfață bus CAN poate stoca cca. 200 de programe pentru unghiul de îndoire, măsura liniară și unghiul de torsiune pentru un maxim de 30 de secvente de îndoire la o lungime de tub. O bază de date care conține 100 de tipuri de materiale este disponibilă pentru monitorizarea valorilor de elasticitate. Mașina dispune de două moduri de funcționare: În \"îndoire simplă\", lungimea și torsiunea arcurilor față de fiecare parte, sunt afișate automat. În modul \"îndoire controlată\", datele sunt stocate în prealabil și permanent se face o comparație nominal / reala în timpul îndoirii. În acest fel poziționare gresita într-o fereastră de toleranță este exclusă și astfel rata de eroare este redusa la minimum. Mesajele generale de eroare sunt afișate pe ecranul mare cu textul integral. Retragerea mandrinei poate fi programată și poate fi retrasă înainte de termen atunci când un anumit unghi de îndoire a fost realizat.</p><p><strong>Date tehnice:</strong><br> - Capacitate de îndoire “7000”: ø20-70 x 5 mm<br> - Capacitate de îndoire “9000”: ø20-90 x 5 mm<br> - Raza de îndoire min/max 40-140 mm,<br> - Raze de îndoire minim 1,5xø (standard 2xø)<br> - Setare digitală a unghiului de îndoire(0,1°),<br> - Lungimea suportului mandrinei: 300/450/600 cm,<br> (chiar mai lungi ,cu construcție specială),<br> - Unghi de îndoire max 180°,<br> - Greutate 1600-3200 Kg (depinde de tipul constructiv),</p><p><strong>Aplicații în :</strong><br> - Sisteme de țevi hidraulice,<br> - Construcții de sisteme de țevi,<br> - Construcții metalice<br> - Construcții de uzine (ex. Industria chimică),<br> - Prototipuri,</p><p><strong>Accesorii opționale :</strong><br> - Lubrifiere automată a mandrinei,<br> - Prindere hidraulică a țevii<br> - Poziționarea pe lungime și torsiune cu <br> funcție de frânare automată sau manualaprin pedala<br> - Retragerea automată a dispozitivelor<br> - Măsurători automate a lungimii și torsiunii,<br> - Display de 10” Touch screen, cu soft de calcul<br> - Raza de îndoire pina la 250 mm,<br> - Program de calcul a țevilor<br> - Convertor de frecvență pentru axa de îndoire<br> - Control total al functiilor pe bordul de comanda<br> (rotativ și deplasabil)<br> - Transmisii de date prin LAN, Wlan și USB,</p><p>JUTEC Biegesystem 7000-9000 from JuCad on Vimeo.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de indoit tevi Jutec Seria 7000-9000 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-indoit-tevi-semi-automata-cu-mandrina-seria-7000-9000.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-indoit-tevi-jutec-seria-5000",
+    "masina-de-indoit-tevi-jutec-seria-6000",
+    "masina-de-indoit-tevi-jutec-10000",
+    "masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-indoit-tevi-jutec-seria-7000-9000.html"
+}

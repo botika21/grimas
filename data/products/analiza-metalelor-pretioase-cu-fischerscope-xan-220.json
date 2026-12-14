@@ -1,0 +1,58 @@
+{
+  "id": "analiza-metalelor-pretioase-cu-fischerscope-xan-220",
+  "order": 70,
+  "featured": false,
+  "name": {
+    "ro": "Analiza metalelor prețioase cu FISCHERSCOPE XAN 220",
+    "hu": "FISCHERSCOPE XAN 220 – nemesfém-elemzés",
+    "en": "FISCHERSCOPE XAN 220 – precious metal analysis"
+  },
+  "slug": {
+    "ro": "analiza-metalelor-pretioase-cu-fischerscope-xan-220",
+    "hu": "fischerscope-xan-220-nemesfem-elemzes",
+    "en": "fischerscope-xan-220-precious-metal-analysis"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/analiza-metalelor-pretioase-cu-fischerscope-xan-220-1.jpg",
+    "products/analiza-metalelor-pretioase-cu-fischerscope-xan-220-2.jpg",
+    "products/analiza-metalelor-pretioase-cu-fischerscope-xan-220-3.jpg"
+  ],
+  "short": {
+    "ro": "FISCHERSCOPE XAN 220 Instrument cu raze X de măsurare a fluorescenței pentru analiza rapidă și non-distructivă a aurului și aliajelor de argint.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>FISCHERSCOPE XAN 220</strong><br>Instrument cu raze X de măsurare a fluorescenței pentru analiza rapidă și non-distructivă a aurului și aliajelor de argint.<br><strong>Caracteristici :</strong><ul><li>Optimizat pentru analiza nedistructivă de bijuterii, monede și metale prețioase;</li><li>Diafragma și filtru fixe; potrivit mai ales pentru analiza metalelor prețioase;</li><li>De inaltă rezoluție cu detector de drift din siliciu (SDD), aplicabil pentru analize complexe cu mai multe elemente;</li><li>Direcția de măsurare: de jos în sus, ceea ce permite poziționarea rapidă și ușoară a probei;</li><li>Domenii tipice de aplicare :</li><li>Analiza aur și metale prețioase în industria de bijuterii și ceasuri;</li><li>Analiza aliaje dentare</li></ul></p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Analiza metalelor pretioase cu FISCHERSCOPE XAN 220 1",
+      "url": "https://www.grimascontrol.ro/fisiere/TDS_XAN220-222_952-091_en-1615446737.pdf"
+    }
+  ],
+  "related": [
+    "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdv-i",
+    "instrument-pentru-masura-si-analiza-fischerscope-xdal",
+    "spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500",
+    "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdlm-pcb-210"
+  ],
+  "source": "https://www.grimascontrol.ro/analiza-metalelor-pretioase-cu-fischerscope-xan-220.html"
+}

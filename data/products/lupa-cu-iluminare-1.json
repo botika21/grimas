@@ -1,0 +1,47 @@
+{
+  "id": "lupa-cu-iluminare-1",
+  "order": 1320,
+  "featured": false,
+  "name": {
+    "ro": "Lupă cu iluminare (model 1)",
+    "hu": "Megvilágított nagyító (1. modell)",
+    "en": "Illuminated magnifier (model 1)"
+  },
+  "slug": {
+    "ro": "lupa-cu-iluminare-model-1",
+    "hu": "megvilagitott-nagyito-1-modell",
+    "en": "illuminated-magnifier-model-1"
+  },
+  "category": "magnifiers-classic",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/lupa-cu-iluminare-1-1.jpg"
+  ],
+  "short": {
+    "ro": "Lupa clasică cu iluminare - 35 mm - 50 mm",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Lupa clasică cu iluminare</p><p>- 35 mm</p><p>- 50 mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Lupa cu iluminare 1 1",
+      "url": "https://www.grimascontrol.ro/fisiere/lupa-cu-iluminare-1.pdf"
+    }
+  ],
+  "related": [
+    "lupa-cu-iluminare-2",
+    "lupa-simpla-pentru-inspectie-sau-citit",
+    "lupa-de-precizie-cu-grila-de-masurare-1",
+    "lupa-de-precizie-cu-grila-de-masurare-2"
+  ],
+  "source": "https://www.grimascontrol.ro/lupa-cu-iluminare-1.html"
+}

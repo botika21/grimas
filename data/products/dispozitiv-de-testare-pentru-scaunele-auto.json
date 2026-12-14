@@ -1,0 +1,45 @@
+{
+  "id": "dispozitiv-de-testare-pentru-scaunele-auto",
+  "order": 780,
+  "featured": false,
+  "name": {
+    "ro": "Dispozitiv de testare pentru scaunele auto",
+    "hu": "Vizsgálóberendezés autóülésekhez",
+    "en": "Test rig for car seats"
+  },
+  "slug": {
+    "ro": "dispozitiv-de-testare-pentru-scaunele-auto",
+    "hu": "vizsgaloberendezes-autoulesekhez",
+    "en": "test-rig-for-car-seats"
+  },
+  "category": "mechanical-furniture",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/dispozitiv-de-testare-pentru-scaunele-auto-1.jpg"
+  ],
+  "short": {
+    "ro": "Dispozitiv de testare pentru încercare orizontală și verticală a scaunelor auto. Un dispozitiv de acționare electromecanic, fără tampoane de încărcare, incluzand și un senzor de forță.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Dispozitiv de testare pentru încercare orizontală și verticală a scaunelor auto.</p><p>Un dispozitiv de acționare electromecanic, fără tampoane de încărcare, incluzand și un senzor de forță.</p><p>Procedura de testare susținută de un software cuprinzător.</p><p>Date tehnice:<br> • 3 senzori de poziție incrementale pentru toate axele liniare (X, Y și Z)<br> • Sarcina maximă: 5000N<br> • Cursa maximă: 200mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Dispozitiv de testare pentru scaunele auto 1",
+      "url": "https://www.grimascontrol.ro/fisiere/dispozitiv-de-testare-pentru-scaunele-auto.pdf"
+    }
+  ],
+  "related": [
+    "dispozitiv-de-testare-pivotant",
+    "instalatie-de-testare-la-indoire-plc-sezut-si-spatar"
+  ],
+  "source": "https://www.grimascontrol.ro/dispozitiv-de-testare-pentru-scaunele-auto.html"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "spectruma-gda-750-hr",
+  "order": 2400,
+  "featured": true,
+  "name": {
+    "ro": "Spectruma GDA 750 HR",
+    "hu": "Spectruma GDA 750 HR",
+    "en": "Spectruma GDA 750 HR"
+  },
+  "slug": {
+    "ro": "spectruma-gda-750-hr",
+    "hu": "spectruma-gda-750-hr",
+    "en": "spectruma-gda-750-hr"
+  },
+  "category": "gdoes",
+  "brand": "spectruma",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/spectruma-gda-750-hr-1.jpg"
+  ],
+  "short": {
+    "ro": "Cel mai puternic spectrometru GDOES din clasa sa, ideal pentru cercetare și dezvoltare – analizează atât probe conductoare, cât și neconductoare.",
+    "hu": "Kategóriája legnagyobb teljesítményű GDOES spektrométere, ideális kutatás-fejlesztéshez – vezető és nem vezető minták elemzésére egyaránt.",
+    "en": "The most powerful GDOES spectrometer in its class, ideal for R&D – analyses both conductive and non-conductive samples."
+  },
+  "description": {
+    "ro": "<p><strong>GDA 750 HR - High-End-Line</strong><br> Cel mai bun dispozitiv din aceasta clasa !</p><p>GDA 750 HR este cel mai puternic spectrometru GDOES din clasa sa, fiind o soluție ideală pentru aplicații de cercetare și dezvoltare. Conceptul său modular inovator permite configurații versatile pentru a se potrivi nevoilor dumneavoastră specifice. În plus, GDA 750 HR oferă capacitatea unică de a analiza atât probe conductoare, cât și probe neconductoare din punct de vedere electric, ceea ce îl diferențiază ca instrument analitic versatil și de ultimă generație.</p><p>Cu capacitatea sa de a detecta până la 79 de canale de elemente prin tuburi fotomultiplicatoare, spectrometrul cu descărcare incandescentă GDA 750 HR excelează în gestionarea aplicațiilor dificile. Acesta oferă flexibilitate de neegalat, limite de detecție excepționale și precizie analitică, chiar și pentru cele mai subțiri straturi. Pentru a extinde și mai mult capacitățile sale, optica optică opțională Spectruma® CCD de înaltă rezoluție permite includerea unor canale de elemente aproape nelimitate în sarcinile dumneavoastră analitice. Caracteristicile standard ale GDA 750 HR includ o pompă scroll pentru măsurători fără hidrocarburi și o sursă de descărcare incandescentă de înaltă frecvență, care permite analiza probelor neconductoare electric. Pentru probele care sunt dificil de excitat, aprinderea cu scântei de plasmă oferă o soluție de analiză mai ușoară. Cu aceste caracteristici, GDA 750 HR este proiectat pentru a îndeplini cele mai exigente cerințe de analiza.</p><p><strong>De la tratament termic la sisteme complexe cu mai multe straturi, PMT-urile rapide ale GDA 750 HR detectează straturi sub 100 nm cu cea mai mare precizie.</strong></p><ol><li>Achiziția rapidă de date a PMT-urilor permite detectarea straturilor sub 100 nm.</li><li>Măsurătorile de adâncime se extind până la 200 μm.</li><li>Achiziționarea rapidă a datelor permite realizarea de profiluri de adâncime, chiar și pentru straturile neconductoare, cum ar fi oxizii cu grosime nanometrică.</li><li>Analiză cuprinzătoare a conținutului metalelor și aliajelor metalice.</li><li>Capacitate de a analiza probe neconductoare, inclusiv ceramică, sticlă și straturi de vopsea.</li><li>Curbele de calibrare prezintă o liniaritate excelentă.</li><li>Măsurarea probelor curbate și cu forme neobișnuite.</li></ol>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Până la 79 de canale de elemente (fotomultiplicatori)",
+      "Concept modular, configurații flexibile",
+      "Optică CCD de înaltă rezoluție opțională",
+      "Limite de detecție excepționale, chiar și pentru straturi foarte subțiri"
+    ],
+    "hu": [
+      "Akár 79 elemcsatorna (fotoelektron-sokszorozók)",
+      "Moduláris felépítés, rugalmas konfigurációk",
+      "Opcionális nagy felbontású CCD optika",
+      "Kiváló kimutatási határok, nagyon vékony rétegeknél is"
+    ],
+    "en": [
+      "Up to 79 element channels (photomultipliers)",
+      "Modular concept, flexible configurations",
+      "Optional high-resolution CCD optics",
+      "Exceptional detection limits, even for very thin layers"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Cercetare și dezvoltare",
+      "Profile de adâncime ale straturilor",
+      "Analiza materialelor"
+    ],
+    "hu": [
+      "Kutatás-fejlesztés",
+      "Rétegek mélységi profilja",
+      "Anyagelemzés"
+    ],
+    "en": [
+      "Research & development",
+      "Layer depth profiling",
+      "Material analysis"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Canale de elemente",
+        "hu": "Elemcsatornák",
+        "en": "Element channels"
+      },
+      "value": {
+        "ro": "până la 79",
+        "hu": "legfeljebb 79",
+        "en": "up to 79"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Spectruma GDA 750 HR 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Brochure%20GDA%20550%20HR%20-%20750%20HR%20EN-1725518533.pdf"
+    }
+  ],
+  "related": [
+    "software-spectruma",
+    "spectruma-gda-150-hr",
+    "spectruma-gda-650-hr",
+    "spectruma-gda-alpha"
+  ],
+  "source": "https://www.grimascontrol.ro/spectruma-gda-750-hr.html"
+}

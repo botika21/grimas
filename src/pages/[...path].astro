@@ -1,0 +1,42 @@
+---
+/**
+ * One catch-all route generates every localized page (/ro/…, /hu/…, /en/…) from src/lib/pages.ts.
+ * Each view renders its own <Base> layout with title, description, hreflang and JSON-LD.
+ */
+import type { GetStaticPaths } from 'astro';
+import { allRoutes, type Route } from '../lib/pages';
+import Home from '../views/Home.astro';
+import Catalog from '../views/Catalog.astro';
+import Category from '../views/Category.astro';
+import Product from '../views/Product.astro';
+import Services from '../views/Services.astro';
+import Calibration from '../views/Calibration.astro';
+import Custom from '../views/Custom.astro';
+import Training from '../views/Training.astro';
+import Blog from '../views/Blog.astro';
+import Post from '../views/Post.astro';
+import References from '../views/References.astro';
+import CaseStudy from '../views/CaseStudy.astro';
+import Downloads from '../views/Downloads.astro';
+import About from '../views/About.astro';
+import Contact from '../views/Contact.astro';
+import Quote from '../views/Quote.astro';
+import Thanks from '../views/Thanks.astro';
+import Compare from '../views/Compare.astro';
+import Search from '../views/Search.astro';
+import Legal from '../views/Legal.astro';
+
+export const getStaticPaths = (async () => {
+  return (await allRoutes()).map((route) => ({ params: { path: route.path }, props: { route } }));
+}) satisfies GetStaticPaths;
+
+const { route } = Astro.props as { route: Route };
+const VIEWS = {
+  home: Home, catalog: Catalog, category: Category, product: Product, services: Services, calibration: Calibration,
+  custom: Custom, training: Training, blog: Blog, post: Post, references: References, case: CaseStudy,
+  downloads: Downloads, about: About, contact: Contact, quote: Quote, thanks: Thanks, compare: Compare,
+  search: Search, privacy: Legal, terms: Legal, cookies: Legal,
+} as const;
+const View = VIEWS[route.view];
+---
+<View route={route} />

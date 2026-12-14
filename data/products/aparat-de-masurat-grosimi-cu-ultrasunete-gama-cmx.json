@@ -1,0 +1,62 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx",
+  "order": 110,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete gama CMX",
+    "hu": "CMX család – ultrahangos falvastagságmérő",
+    "en": "CMX range ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx",
+    "hu": "cmx-csalad-ultrahangos-falvastagsagmero",
+    "en": "cmx-range-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-dakota",
+  "brand": "dakota",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx-1.jpg",
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx-2.jpg",
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx-3.jpg",
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx-4.jpg"
+  ],
+  "short": {
+    "ro": "Instrumentul de măsurare a grosimii coroziunii cu ultrasunete Dakota CMX este disponibil în patru modele - de la un instrument de măsurare a grosimii cu ultrasunete Dakota CMX1 pentru începători până la…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrumentul de măsurare a grosimii coroziunii cu ultrasunete Dakota CMX este disponibil în patru modele - de la un instrument de măsurare a grosimii cu ultrasunete Dakota CMX1 pentru începători până la instrumentul de măsurare a grosimii cu ultrasunete Dakota CMX3-DL pentru vârful de gamă.</p><p>Gama de opțiuni de afișare și măsurare: Pulse-Echo, Echo-Echo, Pulse-Echo Temp, Comp Mode (PETP), Coating Only Mode (CT), Pulse-Echo Coating Mode (PECT)<br> Control manual sau automat al câștigului (AGC) cu interval reglabil de 110 dB<br> Controlul porții<br> Reglarea pragului<br> 64 de setări definite de utilizator<br> Afișaj în mai multe limbi<br> Opțiuni multiple de calibrare și selecție a materialului<br> Mod de scanare de mare viteză: 250 de citiri pe secundă (Dakota CMX1 Ultrasonic Thickness Gauge și Dakota CMX1-DL Ultrasonic Thickness Gauge), 50 de citiri pe secundă (Dakota CMX2-DL Ultrasonic Thickness Gauge și Dakota CMX3-DL Ultrasonic Thickness Gauge)<br> Vizualizări A-Scan portret și peisaj (numai pentru instrumentul de măsurare a grosimii cu ultrasunete Dakota CMX3-DL)<br> Moduri de alarmă diferențială și de grosime minimă<br> Ieșire și stocare date: Memorie internă de 4 GB<br> Descărcare către software-ul de gestionare a datelor DakMaster™</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete gama CMX 1",
+      "url": "https://www.grimascontrol.ro/fisiere/CMX1_CMX1-DL-1742305360.pdf"
+    },
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete gama CMX 2",
+      "url": "https://www.grimascontrol.ro/fisiere/CMX2-DL_CMX3-DL-1742305368.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-9",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pvx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx.html"
+}

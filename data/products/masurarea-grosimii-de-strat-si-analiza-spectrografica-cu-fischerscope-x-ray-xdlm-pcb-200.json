@@ -1,0 +1,51 @@
+{
+  "id": "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200",
+  "order": 1810,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea grosimii de strat și analiza spectrografică cu FISCHERSCOPE X-RAY XDLM-PCB 200",
+    "hu": "FISCHERSCOPE X-RAY XDLM-PCB 200 XRF rétegvastagság-mérő és anyagelemző",
+    "en": "FISCHERSCOPE X-RAY XDLM-PCB 200 XRF coating thickness & material analyser"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200",
+    "hu": "fischerscope-x-ray-xdlm-pcb-200-xrf-retegvastagsag-mero-es-anyagelemzo",
+    "en": "fischerscope-x-ray-xdlm-pcb-200-xrf-coating-thickness-and-material-analyser"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200-1.jpg"
+  ],
+  "short": {
+    "ro": "Spectrometru cu raze X pentru măsurare și analiza FISCHERSCOPE X-RAY XDLM-PCB 200 Instrument \"entry-level\" robust, cu diafragma și filtru fixe, tub de raze X micro-focus, tub proporțional ca detector de raze X…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Spectrometru cu raze X pentru măsurare și analiza FISCHERSCOPE X-RAY XDLM-PCB 200</strong></p><p>Instrument \"entry-level\" robust, cu diafragma și filtru fixe, tub de raze X micro-focus, tub proporțional ca detector de raze X și suprafața de expunere proba fixa.</p><p><strong>Opțiuni:</strong><br> Extensie suprafeței pentru probe pentru a mări suprafața utilizabilă de plasare a eșantionului pina la 1200 x 900 mm (47 x 35 în)<br> Direcție de măsurare: de jos în sus, aceasta permite poziționarea rapidă și ușoară a mostrei.</p><p><em>Un indicator laser combinat cu masa piesei, servește ca ajutor de poziționare.</em></p><p><strong>Domenii tipice de aplicare:</strong><br> Măsurători de acoperiri diferite în electronică și industria de semiconductoare;<br> Determinarea compoziției din băi de galvanizare;<br> Etc.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-xdv-sdd",
+    "analiza-metalelor-pretioase-cu-goldscope",
+    "spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500",
+    "analiza-metalelor-pretioase-cu-fischerscope-xan-220"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200.html"
+}

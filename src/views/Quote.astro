@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import FormShell from '../components/forms/FormShell.astro';
+import ContactFields from '../components/forms/ContactFields.astro';
+import Field from '../components/forms/Field.astro';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const q = ui.quote;
+const L = {
+  ro: { desc: 'Trimiteți o cerere de ofertă pentru echipamentele selectate din catalogul GrimasControl.', delivery: 'Localitate de livrare', deadline: 'Termen dorit', vat: 'CUI firmă' },
+  hu: { desc: 'Küldjön ajánlatkérést a GrimasControl katalógusából kiválasztott berendezésekre.', delivery: 'Szállítási helyszín', deadline: 'Kívánt határidő', vat: 'Adószám' },
+  en: { desc: 'Send a quotation request for the equipment selected from the GrimasControl catalogue.', delivery: 'Delivery location', deadline: 'Required by', vat: 'Company VAT no.' },
+}[lang];
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: q.title, href: page(lang, 'quote') }];
+---
+<Base lang={lang} title={q.title} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={q.title} intro={q.intro} breadcrumbs={crumbs} />
+  <div class="container-page grid grid-cols-1 gap-10 py-12 lg:grid-cols-[1.1fr_1fr]" data-quote-page>
+    <section aria-labelledby="items-title">
+      <h2 id="items-title" class="text-xl font-bold">{q.items} (<span data-quote-count>0</span>)</h2>
+      <ul class="mt-4 divide-y divide-zinc-200 border-y border-zinc-200" data-quote-list hidden></ul>
+      <div class="mt-4 rounded-xl border border-dashed border-zinc-300 p-8 text-center" data-quote-empty>
+        <Icon name="clipboard" class="mx-auto size-10 text-zinc-400" />
+        <p class="mt-3 text-zinc-700">{q.empty}</p>
+        <a href={page(lang, 'products')} class="btn-dark mt-4">{q.browse}</a>
+      </div>
+      <p class="mt-4 text-sm text-zinc-600"><Icon name="info" class="mr-1 inline size-4 align-[-3px]" />{lang === 'hu' ? 'A lista ebben a böngészőben tárolódik (localStorage).' : lang === 'en' ? 'The list is stored in this browser (localStorage).' : 'Lista este salvată în acest browser (localStorage).'}</p>
+    </section>
+    <section class="card p-6 sm:p-8" aria-labelledby="qform-title">
+      <h2 id="qform-title" class="text-xl font-bold">{ui.contact.companyData}</h2>
+      <FormShell lang={lang} type="quote" id="quote-form" submit={q.send} class="mt-6">
+        <ContactFields lang={lang} prefix="q" companyRequired />
+        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <Field id="q-vat" name="vat_id" label={L.vat} />
+          <Field id="q-city" name="delivery_location" label={L.delivery} autocomplete="address-level2" />
+          <Field id="q-deadline" name="deadline" label={L.deadline} type="date" />
+        </div>
+        <Field id="q-notes" name="message" label={ui.forms.notes} textarea rows={4} class="mt-4" />
+      </FormShell>
+    </section>
+  </div>
+</Base>

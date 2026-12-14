@@ -1,0 +1,53 @@
+{
+  "id": "masina-automata-de-frezat-spectral-mmax",
+  "order": 1380,
+  "featured": false,
+  "name": {
+    "ro": "Mașină automată de frezat Spectral MMax",
+    "hu": "Spectral MMax automata marógép",
+    "en": "Spectral MMax automatic milling machine"
+  },
+  "slug": {
+    "ro": "masina-automata-de-frezat-spectral-mmax",
+    "hu": "spectral-mmax-automata-marogep",
+    "en": "spectral-mmax-automatic-milling-machine"
+  },
+  "category": "metallography-equipment",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive"
+  ],
+  "images": [
+    "products/masina-automata-de-frezat-spectral-mmax-1.jpg",
+    "products/masina-automata-de-frezat-spectral-mmax-2.jpg"
+  ],
+  "short": {
+    "ro": "Mașina complet automată de frezat , pentru prepararea oțelurilor, a fontei și a neferoaselor pentru analize OES și XRF.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina complet automată de frezat , pentru prepararea oțelurilor, a fontei și a neferoaselor pentru analize OES și XRF. Programabilă cu un ecran tactil HMI de 10 inchi, unitate de control Siemens PLC, ofera o siguranța maximă, spațiu de lucru mare cu ilumiare LED, dispozitiv special de prindere potrivit pentru toate formele de mostre( cilindrice, rotunde, ovale, etc.) pentru probele de până la 60mm dia., cu maxim 65 HRC, sistem integrat de răcire a aerului, poziționarea inaltimii automate a capului de frezare pentru operatie. Alimentarea automată de probe cu controlul vitezei relagil, setare digitală a adancimii, setare digitală a inaltimii de frezare cu o precizie de 0,01 mm, motor de frezat de 5,5 kW, setare digitală a vitezei de rotație a capului pentru a optine suprafețe optime pentru diferite materiale, gata de folosire. Fără cap de frezare. 400v, 3 faze, 50Hz.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina automata de frezat Spectral MMax 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-automata-de-frezat-spectral-mmax.pdf"
+    }
+  ],
+  "related": [
+    "masina-sutomata-de-frezat-mm102",
+    "masina-automata-de-polizare-spectral-ag102",
+    "masina-de-polizare-spectral-pg52"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-automata-de-frezat-spectral-mmax.html"
+}

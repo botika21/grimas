@@ -1,0 +1,52 @@
+{
+  "id": "durimetru-automat-ernst-eagle-3000",
+  "order": 810,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru automat ERNST Eagle 3000",
+    "hu": "ERNST Eagle 3000 automata keménységmérő",
+    "en": "ERNST Eagle 3000 automatic hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-automat-ernst-eagle-3000",
+    "hu": "ernst-eagle-3000-automata-kemenysegmero",
+    "en": "ernst-eagle-3000-automatic-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-automat-ernst-eagle-3000-1.jpg",
+    "products/durimetru-automat-ernst-eagle-3000-2.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru automat Ernst- Eagle 3000 EAGLE 3000 este capabil de a efectua teste de duritate cu forțe de testare în intervalul 613 Na 29413 N (62.5 la 3000 kgf), în conformitate cu standardele DIN EN ISO 6506…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Durimetru automat Ernst- Eagle 3000</strong><br>EAGLE 3000 este capabil de a efectua teste de duritate cu forțe de testare în intervalul 613 Na 29413 N (62.5 la 3000 kgf), în conformitate cu standardele DIN EN ISO 6506, ASTM E10 pentru Brinell și permite pentru selectarea cu ușurință a forței de testare.<br> EAGLE 3000 poate trimite date la o imprimantă sau în rețea. Fiecare imagine poate fi stocata și permite măsura de control, chiar și la mult timp după testul în sine.<br> EAGLE 3000 are interfața în limbile : engleză, franceză, germană sau italiană. Limbi suplimentare sunt disponibile la cerere.<br> EAGLE 3000 este conceput pentru a permite întreținerea în mod rapid și ușor.<br> Capul revolver la 45 ° de mare precizie automat, permite rotirea a penetratorului și lentilelor și poziționarea exact pe imaginea impresiei pentru efectuarea măsurătorilor pe ecran. Mai jos găsiti datele tehnice; pentru informații suplimentare, vă rugăm să nu ezitați să ne contactați: vom ajuta să găsiți soluția ideală pentru aplicațiile dumneavoastră.</p><p>- principiul de funcționare<strong> : </strong>Brinell</p><p>- timp de încărcare selectabil între: 3 și 30 sec.</p><p>- obiectiv lentile: Lentile de 0,7 X 3X</p><p>- alimentare electrică: 230 V, 50 Hz (220 VA)</p><p>- Norme și certificări: DIN EN ISO 6506, ASTM E 10</p><p>- Încărcare: 62,5, 125, 187,5, 250, 500, 750,1000, 3000 kgf (N 613, 1226,1839, 2452, 4905, 9810, 29430)</p><p>- metoda de aplicare a sarcinii : motor electric cu circuit închis și celula de sarcină</p><p>- interfețe de ieșire : USB 2.0, Ethernet</p><p>- dimensiuni zona de lucru :</p><ul><li>H max 1.200 de mm</li><li>H max cu șurub de ridicare 600 mm</li><li>H max fără șurub înălțător 800 mm</li><li>P 300 mm</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "durimetru-automat-ernst-twin",
+    "durimetru-universal-kb-250-bvrz",
+    "durimetru-fix-de-banc-ernst-nr3d",
+    "durimetru-universal-kb-3000"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-automat-ernst---eagle-3000.html"
+}

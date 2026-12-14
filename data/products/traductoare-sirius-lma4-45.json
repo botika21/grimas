@@ -1,0 +1,53 @@
+{
+  "id": "traductoare-sirius-lma4-45",
+  "order": 2490,
+  "featured": false,
+  "name": {
+    "ro": "Traductoare Sirius LMA4-45",
+    "hu": "Sirius LMA4-45 ultrahangos vizsgálófej",
+    "en": "Sirius LMA4-45 ultrasonic transducer"
+  },
+  "slug": {
+    "ro": "traductoare-sirius-lma4-45",
+    "hu": "sirius-lma4-45-ultrahangos-vizsgalofej",
+    "en": "sirius-lma4-45-ultrasonic-transducer"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/traductoare-sirius-lma4-45-1.jpg"
+  ],
+  "short": {
+    "ro": "Traductoare tip SIRIUS LMA4-45 (Large Angle Transducer) Frecvență : 4.0 MHz Unghi : 45° Element : 20 X 22 mm Conectare : LEMO 00 Echivalent : WB45-4",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Traductoare tip SIRIUS LMA4-45 (Large Angle Transducer)<br>Frecvență : 4.0 MHz<br> Unghi : 45°<br> Element : 20 X 22 mm<br> Conectare : LEMO 00<br> Echivalent : WB45-4</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Traductoare Sirius LMA4-45 1",
+      "url": "https://www.grimascontrol.ro/fisiere/traductoare-sirius-lma4-45-.pdf"
+    }
+  ],
+  "related": [
+    "cablu-ultrasonic-monofilar-pc-bl",
+    "cuplant-sonagel-w",
+    "cablu-ultrasonic-monofilar-pc-ll",
+    "traductoare-ultrasonice-pentru-temperaturi-ridicate"
+  ],
+  "source": "https://www.grimascontrol.ro/traductoare-sirius-lma4-45-.html"
+}

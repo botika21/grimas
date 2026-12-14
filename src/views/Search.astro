@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import { groups, categoryUrl, tx } from '../lib/data';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const s = ui.search;
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: s.title, href: page(lang, 'search') }];
+---
+<Base lang={lang} title={s.title} description={s.placeholder} alternates={route.alternates} breadcrumbs={crumbs}>
+  <div data-search-page>
+    <PageHero title={s.title} breadcrumbs={crumbs}>
+      <form role="search" action={page(lang, 'search')} method="get" class="mt-6 flex max-w-2xl gap-2">
+        <label for="search-q" class="sr-only">{s.label}</label>
+        <input id="search-q" name="q" type="search" class="field !py-3 text-base" placeholder={s.placeholder} autocomplete="off" autofocus />
+        <button type="submit" class="btn-dark btn-lg"><Icon name="search" class="size-5" /><span class="sr-only sm:not-sr-only">{s.label}</span></button>
+      </form>
+    </PageHero>
+    <div class="container-page py-10">
+      <p class="text-sm font-semibold text-ink-900" role="status" aria-live="polite" data-search-status>{s.hint}</p>
+      <h2 class="sr-only">{s.resultsFor}</h2>
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" data-search-list></div>
+      <nav class="mt-12 border-t border-zinc-200 pt-8" aria-label={ui.nav.products}>
+        <ul class="flex flex-wrap gap-2">{groups().map((g) => <li><a class="chip" href={categoryUrl(lang, g)}>{tx(g.name, lang)}</a></li>)}</ul>
+      </nav>
+    </div>
+  </div>
+</Base>

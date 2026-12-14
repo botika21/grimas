@@ -1,0 +1,63 @@
+{
+  "id": "durimetru-portabil-brinell-king-3000-kg",
+  "order": 950,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru portabil Brinell King 3000 KG",
+    "hu": "Brinell King 3000 KG hordozható keménységmérő",
+    "en": "Brinell King 3000 KG portable hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-portabil-brinell-king-3000-kg",
+    "hu": "brinell-king-3000-kg-hordozhato-kemenysegmero",
+    "en": "brinell-king-3000-kg-portable-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-portabil-brinell-king-3000-kg-1.jpg",
+    "products/durimetru-portabil-brinell-king-3000-kg-2.jpg",
+    "products/durimetru-portabil-brinell-king-3000-kg-3.jpg",
+    "products/durimetru-portabil-brinell-king-3000-kg-4.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru portabil Brinell King Standard Portabil, greutate redusă: 15,50 kg (34 lbs) Repetabilitate și precizie: conform ISO 6506/ASTM E110 Fortă de testare: 3000kg (500kg, 750kg, 1000kg, și 1500kg opțional…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Durimetru portabil Brinell King Standard</h3><ul><li><p>Portabil, greutate redusă: 15,50 kg (34 lbs)</p></li><li><p>Repetabilitate și precizie: conform ISO 6506/ASTM E110</p></li><li><p>Fortă de testare: 3000kg (500kg, 750kg, 1000kg, și 1500kg opțional</p></li><li><p>Indentor conform ASTM E-10: bilă din oțel carbon cu diametrul de 10 mm (2.5mm &amp; 5mm opțional)</p></li><li><p>Domeniul de testare: 16-650 HBW</p></li><li><p>Principiul de funcționare: acționare hidraulică</p></li><li><p>Acționare: manuală</p></li><li><p>Înălțimea pieselor: max 13” (33 cm)</p></li><li><p>Adâncimea de testare: max 4” (10 cm)</p></li><li><p>Nicovală: în forma “V”, plat, sferic</p></li><li><p>Livrat cu: certificat de calibrare / garanție / conformitate, instrucțiuni de utilizare și manual de întreținere</p></li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru portabil Brinell King 3000 KG 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-portabil-brinell-king-3000-kg.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-digital-portabil-ernst-esatest-handy",
+    "durimetru-digital-portabil-ernst-computest-scx",
+    "durimetru-digital-portabil-th-1100",
+    "durimetru-digital-portabil-ernst-dynatest-sc"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-portabil-brinell-king-3000-kg.html"
+}

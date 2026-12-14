@@ -1,0 +1,54 @@
+{
+  "id": "instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare",
+  "order": 20,
+  "featured": false,
+  "name": {
+    "ro": "Instrumente de măsură pentru plăci de circuit imprimat (PCB) și plăci de test",
+    "hu": "Mérőműszerek nyomtatott áramköri lapokhoz (NYÁK) és tesztlapokhoz",
+    "en": "Measuring instruments for printed circuit boards (PCB) and test boards"
+  },
+  "slug": {
+    "ro": "instrumente-de-masura-pentru-placi-de-circuit-imprimat-pcb-si-placi-de-test",
+    "hu": "meromuszerek-nyomtatott-aramkori-lapokhoz-nyak-es-tesztlapokhoz",
+    "en": "measuring-instruments-for-printed-circuit-boards-pcb-and-test-boards"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare-1.jpg",
+    "products/instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare-2.jpg",
+    "products/instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare-3.jpg",
+    "products/instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare-4.jpg"
+  ],
+  "short": {
+    "ro": "Instrumente pentru placi imprimate de circuit \"PCB\" Grimas Control vă oferă o gamă largă de instrumente FISCHER XRF specifice pentru măsurarea grosimii de strat acoperitor și analiză a materialului de pe…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Instrumente pentru placi imprimate de circuit \"PCB\" </strong></p><p>Grimas Control vă oferă o gamă largă de instrumente FISCHER XRF specifice pentru măsurarea grosimii de strat acoperitor și analiză a materialului de pe circuitele imprimate (Printed Circuit Boards sau PCB).</p><p>Vă rugăm sa intrati pe : Control nedistructiv » Control cu Radiatii Penetrante (RT) » Măsurarea grosimii de strat în Raze X (XRF) pentru a vedea aparatele pentru măsurarea grosimii de strat și analiza a materialelor pentru industria electronica.</p><p><strong>Mai multe informații:</strong></p><p>Pentru a vedea mai multe instrumente specifice de măsură pentru PCB și placi de testare, cu fluorescenta în raze X (XRF) , pe urmati link-urile de mai jos :</p><p>http://pcb-xray.com/xrf-wafer-instruments/</p><p>http://pcb-xray.com/xrf-wafer-instruments/</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-220",
+    "instrument-pentru-masura-si-analiza-fischerscope-xdal",
+    "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdv-i",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200"
+  ],
+  "source": "https://www.grimascontrol.ro/-instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare.html"
+}

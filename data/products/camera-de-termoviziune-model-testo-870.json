@@ -1,0 +1,58 @@
+{
+  "id": "camera-de-termoviziune-model-testo-870",
+  "order": 480,
+  "featured": false,
+  "name": {
+    "ro": "Cameră de termoviziune testo 870",
+    "hu": "testo 870 hőkamera",
+    "en": "testo 870 thermal imaging camera"
+  },
+  "slug": {
+    "ro": "camera-de-termoviziune-testo-870",
+    "hu": "testo-870-hokamera",
+    "en": "testo-870-thermal-imaging-camera"
+  },
+  "category": "vt-thermal-cameras",
+  "brand": "testo",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "forensics",
+    "building-diagnostics",
+    "education",
+    "aerospace",
+    "automotive",
+    "waste",
+    "electronics",
+    "plastics",
+    "goods-inspection",
+    "maintenance",
+    "life-sciences",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/camera-de-termoviziune-model-testo-870-1.jpg",
+    "products/camera-de-termoviziune-model-testo-870-2.jpg"
+  ],
+  "short": {
+    "ro": "Camera de termovziune 870 este proiectată special pentru aplicațiile dumneavoastră, în cooperare cu specialiștii în sistemele de încălzire, anteprenorii din construții, inginerii de service și specialiști în…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Camera de termovziune 870 este proiectată special pentru aplicațiile dumneavoastră, în cooperare cu specialiștii în sistemele de încălzire, anteprenorii din construții, inginerii de service și specialiști în managementul instalațiilor - de exemplu, pentru aplicații de detectare a scurgerilor, localizare a punților reci saun pentru vizualizarea contactelor supraîncălzite. Datorită ecranului mare, detectorului de înaltă calitate, câmpului larg de vizualizare și operării facile, camera de termoviziune testo 870 vă ajută să lucrați mai bine, mai rapid și mai productiv.</p><p>- rezoluție detector 160 x 120 pixeli: cu 19.200 puncte de măsurare a temperaturii, obiectul de măsurat este analizat într-o imagine foarte bună, clară și precisă</p><p>- tehnologie SuperResolution pentru rezoluție de 320 x 240 pixeli: cu tehnologia SuperResolution, calitatea imaginii este îmbunătățită cu o clasă, mai exact, rezoluția imaginilor termice este de 4 ori mai mare.<br> - Sensibilitate termică &lt; 100 mK: datorită unei rezoluții excelente a temperaturii mai mică de 100 mK, sunt vizibile chiar și diferențele mici de temperatură.- Focus fix și lentile de 34°: lentilele de 34° permit vizualizarea rapidă a unei secțiuni mari de imagine oferind astfel o prezentare generală ideală a distribuției de temperatură pe obiectul măsurat.<br> - Recunoaștere automată a punctelor cald - rece: temperaturile critice sunt afișate direct utilizând funcția de recunoaștere automată.<br> - Operare ușoară - apăsați butonul de pornire a camerei și măsurați.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "camera-de-termoviziune-model-testo-875"
+  ],
+  "source": "https://www.grimascontrol.ro/camera-de-termoviziune-model-testo-870.html"
+}

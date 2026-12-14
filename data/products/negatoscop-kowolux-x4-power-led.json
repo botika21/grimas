@@ -1,0 +1,159 @@
+{
+  "id": "negatoscop-kowolux-x4-power-led",
+  "order": 2130,
+  "featured": true,
+  "name": {
+    "ro": "Negatoscop Kowolux X4 Power LED",
+    "hu": "Kowolux X4 Power LED negatoszkóp",
+    "en": "Kowolux X4 Power LED film viewer"
+  },
+  "slug": {
+    "ro": "negatoscop-kowolux-x4-power-led",
+    "hu": "kowolux-x4-power-led-negatoszkop",
+    "en": "kowolux-x4-power-led-film-viewer"
+  },
+  "category": "rt-viewers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-kowolux-x4-power-led-1.jpg"
+  ],
+  "short": {
+    "ro": "Negatoscop Power-LED (lumină rece) pentru filme radiografice industriale de până la 10 × 24 cm, cu economie de energie de cca. 80–90% față de modelele cu halogen.",
+    "hu": "Power-LED (hideg fényű) negatoszkóp ipari röntgenfilmekhez 10 × 24 cm-ig, a halogénes típusokhoz képest kb. 80–90% energiamegtakarítással.",
+    "en": "Power-LED (cold light) film viewer for industrial radiographic films up to 10 × 24 cm, saving approx. 80–90% energy compared with halogen viewers."
+  },
+  "description": {
+    "ro": "<p>Negatoscop Kowolux X4 Power LED (lumina rece) pentru observarea filmelor radiografice industriale până dimensiunea de 10x24 cm<br><strong>Date tehnice:</strong><br>- Iluminare, max: 300 000 cd. / m<sup>2</sup><br> - Densitate film, max: 4,5 EN 25580 / ISO 5580<br> ASTM E 1390<br> - Vizualizare ecran: 225x80mm pentru filme de 10x24 cm<br> - Alimentare: 100 ... 240 V AC / 47 ... 63 Hz<br> - Putere nominală: 200 W<br> - Dimensiuni: 305 x 220 x 205 mm (LxAxÎ)<br> - Greutate: 6.8 kg<br> - POWER-LED<br> - Flux Iluminare, nom: 32 x 245 Im<br> - Putere, nom: 32 x 3 W.<br> - Temperatura de culoare: 5000 K - alb<br>Economia de energie cu noile negatoscoape seria X, în comparație cu negatoscoapele clasice cu becuri halogene este de cca. 80 – 90 % - și nu este necesar<br> schimbarea becurilor.<br>Aceste avantaje sunt importante la amortizarea aparatelor, și la opririle nedorite din cauza lămpilor defecte.<br> Dacă luăm în calcul costurile ridicate de funcționare și costurile ridicate legate de schimbarea becurilor halogene la aparatele convenționale ajungem la rezultatul că (în funcție de timpul de exploatare) după cca. 2 ani am plătit încă odată aparatul convențional.<br>Noile negatoscoape seria X asigură lumină albă constantă pe toată suprafața de examinare și asigură un contrast mai bun la interpretarea defectelor.<br> Deoarece degajarea de căldură este redusă cu 85 %, negatoscopul seria X, nu necesită o ventilare puternică și din această cauză aparatul funcționează la un nivel de zgomot foarte redus.<br>Durata de viața al LED-urilor este de 40.000 ore la funcționare cu sarcină maximă de 8 ore/zi, lucru ce înseamna o durata de viața de peste 20 de ani.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Luminanță max. 300 000 cd/m²",
+      "Densitate film max. 4,5 (EN 25580 / ISO 5580, ASTM E 1390)",
+      "Fără schimbarea becurilor",
+      "Temperatura de culoare 5000 K"
+    ],
+    "hu": [
+      "Max. fénysűrűség 300 000 cd/m²",
+      "Max. filmdenzitás 4,5 (EN 25580 / ISO 5580, ASTM E 1390)",
+      "Nincs izzócsere",
+      "Színhőmérséklet 5000 K"
+    ],
+    "en": [
+      "Max. luminance 300,000 cd/m²",
+      "Max. film density 4.5 (EN 25580 / ISO 5580, ASTM E 1390)",
+      "No lamp replacement",
+      "Colour temperature 5000 K"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Evaluarea filmelor radiografice",
+      "Inspecția sudurilor"
+    ],
+    "hu": [
+      "Röntgenfilmek kiértékelése",
+      "Hegesztésvizsgálat"
+    ],
+    "en": [
+      "Radiographic film interpretation",
+      "Weld inspection"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Luminanță max.",
+        "hu": "Max. fénysűrűség",
+        "en": "Max. luminance"
+      },
+      "value": {
+        "ro": "300 000 cd/m²"
+      }
+    },
+    {
+      "label": {
+        "ro": "Densitate film max.",
+        "hu": "Max. filmdenzitás",
+        "en": "Max. film density"
+      },
+      "value": {
+        "ro": "4,5"
+      }
+    },
+    {
+      "label": {
+        "ro": "Fereastră vizualizare",
+        "hu": "Nézőablak",
+        "en": "Viewing area"
+      },
+      "value": {
+        "ro": "225 × 80 mm"
+      }
+    },
+    {
+      "label": {
+        "ro": "Alimentare",
+        "hu": "Tápellátás",
+        "en": "Power supply"
+      },
+      "value": {
+        "ro": "100–240 V AC, 47–63 Hz"
+      }
+    },
+    {
+      "label": {
+        "ro": "Putere nominală",
+        "hu": "Névleges teljesítmény",
+        "en": "Rated power"
+      },
+      "value": {
+        "ro": "200 W"
+      }
+    },
+    {
+      "label": {
+        "ro": "Dimensiuni (L×A×Î)",
+        "hu": "Méretek (H×Sz×M)",
+        "en": "Dimensions (L×W×H)"
+      },
+      "value": {
+        "ro": "305 × 220 × 205 mm"
+      }
+    },
+    {
+      "label": {
+        "ro": "Greutate",
+        "hu": "Tömeg",
+        "en": "Weight"
+      },
+      "value": {
+        "ro": "6,8 kg"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Negatoscop Kowolux X4 Power LED 1",
+      "url": "https://www.grimascontrol.ro/fisiere/negatoscop-kowolux-x4-power-led-.pdf"
+    }
+  ],
+  "related": [
+    "negatoscop-kowolux-m",
+    "negatoscop-kowolux-4",
+    "negatoscop-kowolux-x3",
+    "negatoscop-kowolux-x3-eco-power-led"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-kowolux-x4-power-led-.html"
+}

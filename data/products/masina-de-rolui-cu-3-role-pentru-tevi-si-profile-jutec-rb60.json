@@ -1,0 +1,50 @@
+{
+  "id": "masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60",
+  "order": 1620,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de roluit cu 3 role pentru țevi și profile JUTEC RB60",
+    "hu": "JUTEC RB60 háromgörgős cső- és profilhajlító",
+    "en": "JUTEC RB60 three-roll bender for pipes and profiles"
+  },
+  "slug": {
+    "ro": "masina-de-roluit-cu-3-role-pentru-tevi-si-profile-jutec-rb60",
+    "hu": "jutec-rb60-haromgorgos-cso-es-profilhajlito",
+    "en": "jutec-rb60-three-roll-bender-for-pipes-and-profiles"
+  },
+  "category": "pipe-bending-semi",
+  "brand": "jutec",
+  "industries": [],
+  "images": [
+    "products/masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60-1.jpg",
+    "products/masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60-2.jpg",
+    "products/masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60-3.jpg",
+    "products/masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60-4.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de roluit pentru țevi și profile Jutec RB60 cu 3-role, La elaborarea acestei mașini compacte și mobile, pentru îndoire pe orizontală s-a pus accentul în mod clar pe producția de spirale…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina de roluit pentru țevi și profile Jutec RB60 cu 3-role,</p><p>La elaborarea acestei mașini compacte și mobile, pentru îndoire pe orizontală s-a pus accentul în mod clar pe producția de spirale „exact-pe-dimensiuni” , cum ar fi de exemplu, balustradele pentru scări în spirală. Aceasta este o sarcina deosebita, deoarece există doi parametri care se influențează reciproc (raza și înclinarea), care trebuie să fie uniți într-o geometrie curbă exacta în dimensiuni . Interacțiunea dintre metoda de calcul a țevii pe calculator, punerea în aplicare pe mașina de îndoit și apoi de control prin intermediul dispozitivelor de măsurare cu corecția finală a valorilor de încovoiere, asigură precizia la montare. Prin introducerea unor date minimale în programul de calcul al țevii pe calculator, oferă prin imprimare pe o foaie A4, un suport care să conțină toate datele necesare pentru corectie și îndoire pe aceasta mașina. Un nou concept de unitate extrem de puternica, permite setarea continua și variabilă a vitezei de îndoire și necesită doar o conexiune de 230 V curent alternativ.</p><p>Pentru aceasta mașina sunt disponibile și role din oțel călit, protejate la suprafața cu plastic dur. În scopul de a optimiza alimentarea cu material, la îndoiri cu raze de înguste, sunt antrenate toate cele trei role de îndoire . Utilizatorii mașinii de îndoit „6000” au posibilitatea de a achiziționa aceasta unitate cu role de îndoire, fără unitatea de antrenare a rolelor. Unitatea cu role de îndoire cu denumirea RB43 poate fi montata și pe sistemul de îndoit '6000' fără a necesită modificari sau alte accesorii, în acest caz mașina „6000” servește doar ca unitate de acționare.</p><p><strong>Domenii de aplicare:</strong><br> - Balustrade, pentru scări în spirală<br> - Construcții metalice generale</p><p><strong>Accesorii opționale:</strong><br> - Suport cu role - în vederea stabilizării mașinii<br> - Rola ridicatoare - pentru înclinare controlată<br> - MGR - dispozitiv de măsurare pentru a determina raza corect<br> - MGV - dispozitiv de măsurare pentru a determina înclinarea corectă prin răsucire torsionala<br> - MPW - program de calcul pentru determinarea valorilor corecte de îndoire pentru calculator<br> - RB4305 - accesoriu universal de îndoire pentru profile până la o înălțime de 60mm</p><p><strong>Date tehnice:</strong><br> - Capacitatea de îndoire: 10-60mm Ø<br> - Raza de îndoire minimă: 300mm la 42.4mm Ø<br> - Direcția de îndoire pe dreapta și stânga <br> - Setare digitală de îndoire pentru rază și înclinarea<br> - Pedala de siguranța cu funcția de oprire de urgență<br> - Tensiune de alimentare 230 V AC<br> - Greutate 280 kg</p><p>JUTEC Biegesystem RB60 from JuCad on Vimeo.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de rolui cu 3-role pentru tevi si profile Jutec RB60 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-indoit-tevi-cu-dorn-jutec-model-7000-si-9000.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-indoit-tevi-jutec-seria-6000",
+    "masina-de-indoit-tevi-jutec-model-3000",
+    "dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel",
+    "masina-de-indoit-tevi-jutec-10000"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60.html"
+}

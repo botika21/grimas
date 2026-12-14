@@ -1,0 +1,55 @@
+{
+  "id": "aparat-de-masurat-grosimi-sonatest-b-gage",
+  "order": 260,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi Sonatest B-Gage",
+    "hu": "Sonatest B-Gage falvastagságmérő",
+    "en": "Sonatest B-Gage thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-sonatest-b-gage",
+    "hu": "sonatest-b-gage-falvastagsagmero",
+    "en": "sonatest-b-gage-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-sonatest-b-gage-1.jpg"
+  ],
+  "short": {
+    "ro": "B-Gage este un instrument portabil, ușor de utilizat, de mână, pentru măsurarea grosimii peretelui materialelor cu ultrasunete .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>B-Gage este un instrument portabil, ușor de utilizat, de mână, pentru măsurarea grosimii peretelui materialelor cu ultrasunete .</p><p>Materialele de aplicare tipice includ: metale, sticlă din plastic, ceramică și orice material care se va poate măsura în mod satisfăcător cu ultrasunete.</p><p>Principala aplicație pentru B-Gage este de a evaluarea grosimii peretelui datorită coroziunii / eroziunii, în următoarele medii :<br> • Schimbător de căldură, Tuburi ;<br> • Recipiente sub presiune;<br> • Piese turnate;<br> • Cazane;<br> • Piese forjate;<br> • Axe / Șine / Roti;<br> • Industria Navala / Pardoseala profesionala;<br> •Piese de mașină;<br> • Rezervoare de stocare;<br> • Placă &amp; Țevi;</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi Sonatest B-Gage 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-sonatest-b-gage.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage",
+    "aparate-ultrasonice-teletest-focus",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-sonatest-b-gage.html"
+}

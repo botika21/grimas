@@ -1,0 +1,52 @@
+{
+  "id": "uscator-pentru-filme-radiografice-developate",
+  "order": 2590,
+  "featured": false,
+  "name": {
+    "ro": "Uscător pentru filme radiografice developate",
+    "hu": "Szárító előhívott röntgenfilmekhez",
+    "en": "Dryer for processed radiographic films"
+  },
+  "slug": {
+    "ro": "uscator-pentru-filme-radiografice-developate",
+    "hu": "szarito-elohivott-rontgenfilmekhez",
+    "en": "dryer-for-processed-radiographic-films"
+  },
+  "category": "rt-mobile-lab",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/uscator-pentru-filme-radiografice-developate-1.jpg"
+  ],
+  "short": {
+    "ro": "Kowodry cu montare pe perete - pentru 40 de filme 10 x 48 cm - controlat cu termostat de încălzire 1000 W, - construit cu termometru, lampa contoll, - dimensiuni (exterior): 84,5 x 100 x 43,5 cm…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Kowodry cu montare pe perete<br>- pentru 40 de filme 10 x 48 cm<br> - controlat cu termostat de încălzire 1000 W,<br> - construit cu termometru, lampa contoll,<br> - dimensiuni (exterior): 84,5 x 100 x 43,5 cm<br> - dimensiuni (interior): 70 x 96 x 40 cm<br> - alimentare : 230 V / 50 Hz<br> - greutate: 27 kg.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "unitate-manuala-de-procesare-a-filmelor-radiografice-kowotest-te-22-pk",
+    "negatoscop-cu-led-uri-pentru-filme-umede",
+    "negatoscop-kowolux-x4-eco-power-led-lumina-rece",
+    "lampa-inactinica-cu-led-uri-pentru-camera-obscura"
+  ],
+  "source": "https://www.grimascontrol.ro/uscator-pentru-filme-radiografice-developate-.html"
+}

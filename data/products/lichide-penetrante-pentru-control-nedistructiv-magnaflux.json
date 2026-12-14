@@ -1,0 +1,59 @@
+{
+  "id": "lichide-penetrante-pentru-control-nedistructiv-magnaflux",
+  "order": 1300,
+  "featured": false,
+  "name": {
+    "ro": "Lichide penetrante pentru control nedistructiv MAGNAFLUX",
+    "hu": "MAGNAFLUX penetrációs folyadékok",
+    "en": "MAGNAFLUX penetrant liquids"
+  },
+  "slug": {
+    "ro": "lichide-penetrante-pentru-control-nedistructiv-magnaflux",
+    "hu": "magnaflux-penetracios-folyadekok",
+    "en": "magnaflux-penetrant-liquids"
+  },
+  "category": "pt",
+  "brand": "magnaflux",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/lichide-penetrante-pentru-control-nedistructiv-magnaflux-1.jpg"
+  ],
+  "short": {
+    "ro": "Produse specifice pentru controlul nedistructiv. Detectarea fisurilor și defectelor cu deschidere la suprafață. Metode de control: examinări la lumina zilei.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Produse specifice pentru controlul nedistructiv.</p><p>Detectarea fisurilor și defectelor cu deschidere la suprafață. Metode de control: examinări la lumina zilei.<br>Lichide penetrante contrast culoare, lavabile cu apă marca <strong>MAGNAFLUX</strong> Germania.<br>1. Degresant <strong>SKC-S</strong> flacon (spray) de 520 ml - conținut net 400 ml<br>2. Penetrant roșu <strong>SKL-WP2</strong> flacon (spray) de 520 ml - conținut net 400 ml<br>3. Developer <strong>SKD-S2</strong> flacon (spray) de 520 ml - conținut net 400 ml<br>Produsele <strong>MAGNAFLUX</strong> sunt ambalate în cutii din carton (1 cutie = 10 buc. spray de 520 ml)<br>Avantajele lichidelor penetrante <strong>Magnaflux</strong>:<br> - proprietăți excelente de indicație<br> - caracteristici de acoperire foarte bune<br> - caracterisitici foarte bune privind spălarea/îndepărtarea<br> - aerosolul (spray-ul) permite o pulverizare uniformă și<br> optimă din punct de vedere a cantității, pe suprafața de<br> examinat ca urmare este foarte economic<br> - nu are miros neplăcut ca urmare este ideal pentru<br> examinări în spații închise</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Lichide penetrante pentru control nedistructiv MAGNAFLUX 1",
+      "url": "https://www.grimascontrol.ro/fisiere/SKD-S2-PDS-1610538927.pdf"
+    },
+    {
+      "title": "Lichide penetrante pentru control nedistructiv MAGNAFLUX 2",
+      "url": "https://www.grimascontrol.ro/fisiere/SKL-WP2-PDS-1610538936.pdf"
+    },
+    {
+      "title": "Lichide penetrante pentru control nedistructiv MAGNAFLUX 3",
+      "url": "https://www.grimascontrol.ro/fisiere/SKC-S-PDS-1610538942.pdf"
+    }
+  ],
+  "related": [
+    "lichide-penetrante-pentru-control-nedistructiv-pfinder"
+  ],
+  "source": "https://www.grimascontrol.ro/lichide-penetrante-pentru-control-nedistructiv-magnaflux.html"
+}

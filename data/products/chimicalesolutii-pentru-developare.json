@@ -1,0 +1,40 @@
+{
+  "id": "chimicalesolutii-pentru-developare",
+  "order": 560,
+  "featured": false,
+  "name": {
+    "ro": "Chimicale pentru developare manuală CALBE",
+    "hu": "CALBE vegyszerek kézi előhíváshoz",
+    "en": "CALBE chemicals for manual processing"
+  },
+  "slug": {
+    "ro": "chimicale-pentru-developare-manuala-calbe",
+    "hu": "calbe-vegyszerek-kezi-elohivashoz",
+    "en": "calbe-chemicals-for-manual-processing"
+  },
+  "category": "rt-chemicals-calbe",
+  "brand": "calbe",
+  "industries": [],
+  "images": [
+    "products/chimicalesolutii-pentru-developare-1.jpg",
+    "products/chimicalesolutii-pentru-developare-2.jpg"
+  ],
+  "short": {
+    "ro": "Chimicale/Soluții pentru developare universală: Revelator T32 liquid, Fixator T325 liquid 5 litri soluție concentrată pentru prepararea a 25 de litri soluție de revelare/fixare (diluare : 5l concentrat + 20 l…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Chimicale/Soluții pentru developare universală:</p><p>Revelator T32 liquid, Fixator T325 liquid<br> 5 litri soluție concentrată pentru prepararea a 25 de litri soluție de revelare/fixare<br> (diluare : 5l concentrat + 20 l apa = 25 l)<br> Modul de ambalare : bidon 5 Litri</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "chimicalesolutii-pentru-developare-automata-calbe"
+  ],
+  "source": "https://www.grimascontrol.ro/chimicalesolutii-pentru-developare-.html"
+}

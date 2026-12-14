@@ -1,0 +1,72 @@
+{
+  "id": "pulberi-magnetice-pfinder",
+  "order": 2160,
+  "featured": false,
+  "name": {
+    "ro": "Pulberi magnetice PFINDER",
+    "hu": "PFINDER mágneses porok",
+    "en": "PFINDER magnetic powders"
+  },
+  "slug": {
+    "ro": "pulberi-magnetice-pfinder",
+    "hu": "pfinder-magneses-porok",
+    "en": "pfinder-magnetic-powders"
+  },
+  "category": "mt-particles",
+  "brand": "pfinder",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/pulberi-magnetice-pfinder-1.jpg",
+    "products/pulberi-magnetice-pfinder-2.jpg",
+    "products/pulberi-magnetice-pfinder-3.jpg",
+    "products/pulberi-magnetice-pfinder-4.jpg"
+  ],
+  "short": {
+    "ro": "PULBERI MAGNETICE: PENTRU EXAMINĂRI NEDISTRUCTIVE SUB RAZE ULTRAVIOLETE - PFINDER 150 - Suspensie de pulbere magnetică, fluorescenta - acest produs este o suspensie gata-de-utilizare de particule magnetice…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>PULBERI MAGNETICE:<br> PENTRU EXAMINĂRI NEDISTRUCTIVE SUB RAZE ULTRAVIOLETE</strong></p><p>- <strong>PFINDER 150</strong> - Suspensie de pulbere magnetică, fluorescenta</p><p>- acest produs este o suspensie gata-de-utilizare de particule magnetice fluorescente în ulei purtator de mica vascozitate cu aditivi<br> - cu acest produs defectele de suprafața a materialelor magnetizabile pot fi puse ușor în evidenta sub lumina ultravioleta,<br> - AVANTAJE : indicatii fluorescente extraordinare, soluție inodora, compatibil cu materiale neferoase<br> - fără conținut de silicon, nitriti/halogeni,<br> - mărimea particulelor (granulație) : 3 µm<br> - conținut scazut de sulfuri și halogeni conform normei EN ISO 9934-2.<br> - produs conform normelor : ASME V rt.7, ASTM E 1444, ASTM E 709, AMS 2641, AMS 3044, AMS 3045, AMS 3046, RCCM, PMUC.<br> - acest produs se livreaza în trei moduri de ambalare :<br> Spray de 650 conținut net 500 mL, Bidon de 5 L, Canistra de 30 L</p><p><strong>PULBERI MAGNETICE<br> PENTRU EXAMINĂRI NEDISTRUCTIVE LA LUMINA ZILEI</strong></p><p>- <strong>PFINDER 250</strong> - Suspensie de pulbere magnetică, neagra</p><p>- acest produs este o suspensie gata-de-utilizare de particule magnetice negre în ulei purtator de mica vascozitate cu aditivi ,<br> - cu acest produs defectele de suprafața a materialelor magnetizabile pot fi puse ușor în evidenta la lumina zilei,<br> - se utilizează direct fără diluare,</p><p><strong>AVANTAJE</strong>: indicatii strălucitoare excelente, special pentru testarea suprafețelor rugoase, aproape fără miros, compatibil cu materiale neferoase, nu conține silicon și nitriti/halogeni<br> - mărimea particulelor (granulație) : 0,6 µm<br> - conform normelor : EN ISO 9934-2, ASME V Art.7, ASTM E 1444*, ASTM E 709*,AMS 2641, AMS 3041, RCCM*, PMUC.( * nu se aplica pentru ambalarea cu aerosoli)<br> - acest produs se livreaza în trei moduri de ambalare :<br> Spray de 650 conținut net 500 mL,Bidon de 5 L,Canistra de 30 L</p><p>- <strong>PFINDER 280 </strong>- Vopsea alba de contrast</p><p>- acest produs este o vopsea de contrast cu uscare rapidă care se utilizează împreună cu pulberea magnetică Pfinder 250, pune în evidenta defectiunile materialelor magnetizabile la lumina zilei.<br> - produsul se utilizează fără diluare</p><p><strong>AVANTAJE </strong>: Uscare rapidă , consum redus datorit opacitatii marite, nu crapa la temperaturi scăzute, fără silicon și nitriti/halogeni.<br> - EN ISO 9934-2, ASME V art. 7, ASTM E709, PMUC.<br> - Conținut redus de sulfuri și halogeni conform cu norma ENISO9934-2<br> - acest produs se livreaza în trei moduri de ambalare :<br> Spray de 650 conținut net 500 mL,Bidon de 5 L,Canistra de 30 L</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Pulberi magnetice PFINDER 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Pfinder%20251-1600346533.pdf"
+    },
+    {
+      "title": "Pulberi magnetice PFINDER 2",
+      "url": "https://www.grimascontrol.ro/fisiere/Pfinder%20280-1600346539.pdf"
+    },
+    {
+      "title": "Pulberi magnetice PFINDER 3",
+      "url": "https://www.grimascontrol.ro/fisiere/Pfinder%20890-1600346552.pdf"
+    },
+    {
+      "title": "Pulberi magnetice PFINDER 4",
+      "url": "https://www.grimascontrol.ro/fisiere/Pfinder%20150-1600346561.pdf"
+    },
+    {
+      "title": "Pulberi magnetice PFINDER 5",
+      "url": "https://www.grimascontrol.ro/fisiere/Pfinder%20240-1600346570.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/pulberi-magnetice-pfinder.html"
+}

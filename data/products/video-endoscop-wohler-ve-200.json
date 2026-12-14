@@ -1,0 +1,52 @@
+{
+  "id": "video-endoscop-wohler-ve-200",
+  "order": 2600,
+  "featured": false,
+  "name": {
+    "ro": "Video endoscop Wöhler VE 200",
+    "hu": "Wöhler VE 200 videoendoszkóp",
+    "en": "Wöhler VE 200 video endoscope"
+  },
+  "slug": {
+    "ro": "video-endoscop-wohler-ve-200",
+    "hu": "wohler-ve-200-videoendoszkop",
+    "en": "wohler-ve-200-video-endoscope"
+  },
+  "category": "vt-endoscopes",
+  "brand": "wohler",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/video-endoscop-wohler-ve-200-1.jpg",
+    "products/video-endoscop-wohler-ve-200-2.jpg",
+    "products/video-endoscop-wohler-ve-200-3.jpg"
+  ],
+  "short": {
+    "ro": "Video endoscop Wöhler VE 200 Date Tehnice : transmitere a semnalului : Wi-Fi Rețea standard IEEE 80211 b / g / n Integrat antena IPEX antenă Frecvență de 2,4 GHz Rată de transfer la 80 211 a / ​​b / g / n la…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Video endoscop <strong>Wöhler VE 200</strong></p><p>Date Tehnice :</p><ul><li>transmitere a semnalului : Wi-Fi</li><li>Rețea standard IEEE 80211 b / g / n</li><li>Integrat antena IPEX antenă</li><li>Frecvență de 2,4 GHz</li><li>Rată de transfer la 80 211 a / ​​b / g / n la 150 Mbit / s</li><li>înregistrare</li><li>Ø camera 8.5 mm</li><li>Rezoluția imaginii 2,0 megapixeli</li><li>Focus 60 mm la 100 mm</li><li>Rezoluție video - 800 x 600 pixeli, 1024 x 768 pixeli, 1280 x 720 pixeli</li><li>Unghi de vizualizare de 60 °</li><li>Lungime sondă 1,2 m</li><li>Formate de fișiere : jpg și avi</li><li>Sursă de lumină 6 LED-uri cu intensitate reglabilă</li><li>Lampă suplimentară de 1 watt LED-uri</li><li>Alimentare cu 4 baterii AA</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Video endoscop Wohler VE 200 1",
+      "url": "https://www.grimascontrol.ro/fisiere/video-endoscop-wi.pdf"
+    }
+  ],
+  "related": [
+    "sonda-boroscop-br-17cam-5-metri",
+    "heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay",
+    "extech-hdv640w-videoscop-hd-cu-receptor-fara-fir-sonda-articulata",
+    "video-endoscop-wohler-vis-700"
+  ],
+  "source": "https://www.grimascontrol.ro/video-endoscop-wohler-ve-200.html"
+}

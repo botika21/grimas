@@ -1,0 +1,47 @@
+{
+  "id": "uscator-de-filme-radiografice-kowotherm-k30",
+  "order": 2580,
+  "featured": false,
+  "name": {
+    "ro": "Uscător de filme radiografice KOWOTHERM K30",
+    "hu": "KOWOTHERM K30 röntgenfilm-szárító",
+    "en": "KOWOTHERM K30 radiographic film dryer"
+  },
+  "slug": {
+    "ro": "uscator-de-filme-radiografice-kowotherm-k30",
+    "hu": "kowotherm-k30-rontgenfilm-szarito",
+    "en": "kowotherm-k30-radiographic-film-dryer"
+  },
+  "category": "rt-dryers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/uscator-de-filme-radiografice-kowotherm-k30-1.jpg"
+  ],
+  "short": {
+    "ro": "KOWOTHERM K30 - Uscător pentru filme radiografice 10 x 48 cm •Dimensiuni 600 x 500 x 900 mm •Putere 500 W •Reglarea temperaturii cu termostat •Capacitate 20 rame 10 x 48 cm •Greutate 27 kg •Tensiune alimentare…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>KOWOTHERM K30 - Uscător pentru filme radiografice 10 x 48 cm<br> •Dimensiuni 600 x 500 x 900 mm<br> •Putere 500 W<br> •Reglarea temperaturii cu termostat<br> •Capacitate 20 rame 10 x 48 cm<br> •Greutate 27 kg<br> •Tensiune alimentare 230 V/50 Hz<br> •Fabricat în Germania</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "uscator-de-filme-radiografice-colenta-indx-37-ndt-dryer"
+  ],
+  "source": "https://www.grimascontrol.ro/uscator-de-filme-radiografice-kowotherm-k30-.html"
+}

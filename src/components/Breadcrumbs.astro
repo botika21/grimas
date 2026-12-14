@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+interface Props { items: { name: string; href: string }[]; dark?: boolean }
+const { items, dark = false } = Astro.props;
+---
+{items.length > 1 && (
+  <nav aria-label="Breadcrumb" class:list={['text-sm', dark ? 'text-zinc-300' : 'text-zinc-600']}>
+    <ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+      {items.map((it, i) => (
+        <li class="flex items-center gap-1.5">
+          {i > 0 && <Icon name="chevron-right" class="size-3.5 opacity-60" />}
+          {i < items.length - 1
+            ? <a href={it.href} class:list={['hover:underline', dark ? 'hover:text-white' : 'hover:text-ink-900']}>{it.name}</a>
+            : <span aria-current="page" class:list={['line-clamp-1', dark ? 'text-white' : 'text-ink-900 font-medium']}>{it.name}</span>}
+        </li>
+      ))}
+    </ol>
+  </nav>
+)}

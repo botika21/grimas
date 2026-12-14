@@ -1,0 +1,55 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-ct-gagedldl",
+  "order": 100,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete CT-Gage/DL/DL+",
+    "hu": "CT-Gage/DL/DL+ ultrahangos falvastagságmérő",
+    "en": "CT-Gage/DL/DL+ ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-ct-gage-dl-dl-plus",
+    "hu": "ct-gage-dl-dl-plus-ultrahangos-falvastagsagmero",
+    "en": "ct-gage-dl-dl-plus-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-ct-gagedldl-1.jpg"
+  ],
+  "short": {
+    "ro": "CT Gage a fost conceput ca un aparat cu ultrasunete multifuncțional și posibilitatea de a măsura grosimi și prin stratul de acoperire.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>CT Gage</strong> a fost conceput ca un aparat cu ultrasunete multifuncțional și posibilitatea de a măsura grosimi și prin stratul de acoperire. Caracteristicile CT-Gage este capabil să măsoare simultan și independent grosimea materialului și grosimea stratului acoperitor, sau poate comuta la vizualizarea de baza <strong>B Scan</strong> pentru a vedea o vedere în secțiune transversală a materialului pe care îl inspectati.</p><p>Aparatul are 5 moduri de măsurare: <br> • Pulse-Echo <br> • Pulse-Echo / acoperire <br> • Echo-Echo <br> • Pulse Echo / compensare a temperaturii <br> • Acoperire</p><p><strong>CT-Gage</strong> include: <br> • Unul sau două puncte de calibrare, opțiune pentru materiale și acoperire sau selectați din baza de date tipul de material. <br> • Probe Zero automat<br> • Recunoașterea automată a traductorului<br> • Compensare automată a temperaturii <br> • Automatic Gain Control <br> O configurație de calibrare personalizata pentru materialul și tipul de acoperire ofera măsurători exacte.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete CT-Gage/DL/DL+ 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-cu-ultrasunete-ct-gagedldl-.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-ct-gagedldl-.html"
+}

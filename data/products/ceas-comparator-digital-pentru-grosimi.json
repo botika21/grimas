@@ -1,0 +1,46 @@
+{
+  "id": "ceas-comparator-digital-pentru-grosimi",
+  "order": 540,
+  "featured": false,
+  "name": {
+    "ro": "Ceas comparator digital pentru grosimi",
+    "hu": "Digitális vastagságmérő óra",
+    "en": "Digital thickness dial gauge"
+  },
+  "slug": {
+    "ro": "ceas-comparator-digital-pentru-grosimi",
+    "hu": "digitalis-vastagsagmero-ora",
+    "en": "digital-thickness-dial-gauge"
+  },
+  "category": "dial-indicators",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/ceas-comparator-digital-pentru-grosimi-1.jpg"
+  ],
+  "short": {
+    "ro": "Ceas comparator Digital pentru grosimi",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Ceas comparator Digital pentru grosimi</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Ceas comparator Digital pentru grosimi 1",
+      "url": "https://www.grimascontrol.ro/fisiere/ceas-comparator-digital-pentru-grosimi.pdf"
+    }
+  ],
+  "related": [
+    "ceas-comparator-analogic-0-10-mm",
+    "ceas-comparator-digital-13-mm",
+    "ceas-comparator-pupitast"
+  ],
+  "source": "https://www.grimascontrol.ro/ceas-comparator-digital-pentru-grosimi.html"
+}

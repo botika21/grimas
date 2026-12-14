@@ -1,0 +1,35 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CatalogGrid from '../components/Catalog.astro';
+import { groups, categoryUrl, products, tx } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.products, href: page(lang, 'products') }];
+---
+<Base lang={lang} title={ui.catalog.title} description={ui.catalog.metaDescription} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={ui.catalog.title} intro={ui.catalog.intro} breadcrumbs={crumbs}>
+    <nav aria-label={ui.filters.method} class="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      {groups().map((g) => {
+        const img = asset(g.image);
+        return (
+          <a href={categoryUrl(lang, g)} class="group flex items-center gap-3 rounded-xl border border-zinc-200 bg-white p-2.5 pr-4 transition hover:border-ink-900">
+            {img && <Image src={img} alt="" width={112} height={84} class="size-14 shrink-0 rounded-lg object-cover" />}
+            <span class="text-sm leading-tight font-semibold text-ink-900">{tx(g.name, lang)}<span class="block text-xs font-normal text-zinc-500">{g.productCount} {ui.filters.results}</span></span>
+          </a>
+        );
+      })}
+    </nav>
+  </PageHero>
+  <div class="container-page py-10">
+    <CatalogGrid lang={lang} scope="" products={products} />
+  </div>
+</Base>

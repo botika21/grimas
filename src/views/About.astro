@@ -1,0 +1,132 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import Todo from '../components/Todo.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { site, brands, isTodo, tx } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const ab = ui.about;
+const c = site.company;
+const L = {
+  ro: { title: 'Despre GrimasControl', desc: 'GRIMAS Control S.R.L. – din 2008 în Sfântu Gheorghe, parte a grupului Grimas (Austria, Ungaria): echipamente de testare, service, calibrare și instruire. ISO 9001, ISO 14001, membru ARoENd.', certNo: 'Nr. certificat', valid: 'Valabil până la', founded: 'Înființare', otherBrands: 'Alți producători reprezentați', regOffice: 'Sediu social (de confirmat)' },
+  hu: { title: 'A GrimasControlról', desc: 'GRIMAS Control S.R.L. – 2008 óta Sepsiszentgyörgyön, a Grimas-csoport (Ausztria, Magyarország) tagjaként: vizsgálóberendezések, szerviz, kalibrálás és képzés. ISO 9001, ISO 14001, ARoENd-tag.', certNo: 'Tanúsítvány száma', valid: 'Érvényes', founded: 'Alapítás', otherBrands: 'További képviselt gyártók', regOffice: 'Székhely (megerősítendő)' },
+  en: { title: 'About GrimasControl', desc: 'GRIMAS Control S.R.L. – in Sfântu Gheorghe since 2008, part of the Grimas group (Austria, Hungary): testing equipment, service, calibration and training. ISO 9001, ISO 14001, ARoENd member.', certNo: 'Certificate no.', valid: 'Valid until', founded: 'Founded', otherBrands: 'Other manufacturers represented', regOffice: 'Registered office (to be confirmed)' },
+}[lang];
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.about, href: page(lang, 'about') }];
+const listedBrands = brands.filter((b) => b.country || b.productCount > 0).sort((a, b) => a.name.localeCompare(b.name));
+const iso = asset('brand/iso-9001-14001.jpg')!;
+---
+<Base lang={lang} title={L.title} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={L.title} intro={tx(site.intro, lang)} breadcrumbs={crumbs} />
+
+  <section class="section">
+    <div class="container-page grid grid-cols-1 gap-12 lg:grid-cols-2">
+      <div>
+        <h2 class="section-title">{ab.mission}</h2>
+        {(site.mission[lang] as string[]).map((p) => <p class="mt-4 text-zinc-700">{p}</p>)}
+        <dl class="mt-8 grid grid-cols-2 gap-4 text-sm">
+          <div class="card p-4"><dt class="text-zinc-600">{L.founded}</dt><dd class="font-display text-2xl font-bold text-ink-900">{c.founded}</dd></div>
+          <div class="card p-4"><dt class="text-zinc-600">{ui.contact.reg}</dt><dd class="font-display text-lg font-bold text-ink-900">{c.tradeRegister}</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2 class="section-title">{ab.history}</h2>
+        <ol class="mt-6 border-l-2 border-brand-500 pl-6">
+          {site.history.map((h: any) => (
+            <li class="relative pb-8 last:pb-0">
+              <span class="absolute top-1 -left-[33px] size-4 rounded-full border-4 border-white bg-ink-900 ring-2 ring-brand-500" aria-hidden="true"></span>
+              <p class="font-display text-xl font-bold text-ink-900">{isTodo(h.year) ? <span class="badge-todo">TODO</span> : h.year}</p>
+              <p class="mt-1 text-zinc-700">{tx(h.text, lang)}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-zinc-50" aria-labelledby="team-title">
+    <div class="container-page">
+      <h2 id="team-title" class="section-title">{ab.team}</h2>
+      <div class="mt-4"><Todo text={ab.teamTodo} /></div>
+      <ul class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {site.team.map((m: any) => (
+          <li class="card p-5 text-center">
+            <div class="mx-auto flex size-24 items-center justify-center rounded-full bg-zinc-200 text-zinc-500"><Icon name="users" class="size-10" /></div>
+            <p class="mt-4 font-semibold text-ink-900">{isTodo(m.name) ? <span class="badge-todo">TODO</span> : m.name}</p>
+            <p class="text-sm text-zinc-600">{tx(m.role, lang)}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cert-title">
+    <div class="container-page grid grid-cols-1 gap-10 lg:grid-cols-[1fr_2fr] lg:items-start">
+      <Image src={iso} alt="ISO 9001 / ISO 14001" width={420} class="w-full max-w-sm rounded-xl border border-zinc-200" />
+      <div>
+        <h2 id="cert-title" class="section-title">{ab.certifications}</h2>
+        <ul class="mt-6 space-y-4">
+          {site.certifications.map((cert: any) => (
+            <li class="card flex gap-4 p-5">
+              <span class="flex size-11 shrink-0 items-center justify-center rounded-lg bg-brand-500"><Icon name={cert.id === 'aroend' ? 'users' : 'award'} class="size-6" /></span>
+              <div>
+                <p class="font-bold text-ink-900">{cert.name}</p>
+                <p class="text-sm text-zinc-700">{tx(cert.text, lang)}</p>
+                {cert.certificateNo && <p class="mt-1 text-xs text-zinc-600">{L.certNo}: <span class="badge-todo">{cert.certificateNo}</span> · {L.valid}: <span class="badge-todo">{cert.validUntil}</span></p>}
+                {cert.url && <a href={cert.url} class="link mt-1 inline-block text-sm" target="_blank" rel="noopener">aroend.ro<Icon name="external" class="ml-1 inline size-3.5" /></a>}
+              </div>
+            </li>
+          ))}
+        </ul>
+        <a href={page(lang, 'downloads')} class="btn-outline mt-6"><Icon name="download" class="size-4" />{ui.nav.downloads}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-ink-900 text-white" aria-labelledby="partners-title">
+    <div class="container-page">
+      <h2 id="partners-title" class="section-title !text-white">{ab.partners}</h2>
+      <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {site.partners.map((p: any) => (
+          <article class="rounded-2xl border border-ink-700 bg-ink-800 p-6">
+            <p class="eyebrow !text-brand-500">{tx(p.country, lang)}</p>
+            <h3 class="mt-2 text-xl font-bold !text-white">{p.name}</h3>
+            <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+              <li class="flex gap-2"><Icon name="pin" class="size-4 shrink-0" />{p.address}</li>
+              <li class="flex gap-2"><Icon name="phone" class="size-4 shrink-0" /><a class="hover:text-white" href={`tel:${p.phone.replace(/[^+\d]/g, '')}`}>{p.phone}</a></li>
+              <li class="flex gap-2"><Icon name="mail" class="size-4 shrink-0" /><a class="hover:text-white" href={`mailto:${p.email}`}>{p.email}</a></li>
+            </ul>
+            <a href={p.url} class="btn-primary mt-5" target="_blank" rel="noopener">{ab.visit}<Icon name="external" class="size-4" /></a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="brands-title">
+    <div class="container-page">
+      <h2 id="brands-title" class="section-title">{ab.brands}</h2>
+      <ul class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        {listedBrands.map((b) => (
+          <li class="rounded-xl border border-zinc-200 px-4 py-3">
+            {b.productCount > 0 ? <a class="font-semibold text-ink-900 hover:underline" href={`${page(lang, 'products')}?brand=${b.id}`}>{b.name}</a> : <span class="font-semibold text-ink-900">{b.name}</span>}
+            {b.country && <span class="block text-xs text-zinc-600">{tx(b.country, lang)}</span>}
+          </li>
+        ))}
+      </ul>
+      {site.aboutBrandsOnly?.length > 0 && <p class="mt-4 text-sm text-zinc-700"><strong>{L.otherBrands}:</strong> {site.aboutBrandsOnly.join(', ')}.</p>}
+      <p class="mt-8 text-sm text-zinc-600">{c.legalName} · {ui.contact.reg} {c.tradeRegister} · {ui.contact.vat} {c.vatId} · {L.regOffice}: {c.registeredOffice.street}, {c.registeredOffice.city} <span class="badge-todo">TODO</span></p>
+    </div>
+  </section>
+  <CtaBand lang={lang} />
+</Base>

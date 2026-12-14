@@ -1,0 +1,56 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { services, getCategory, categoryUrl, tx } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, subpage, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const L = {
+  ro: { title: 'Soluții personalizate de măsurare și testare', desc: 'Echipamente de măsurare a lungimilor, standuri de testare pentru mobilier, aparate de măsură a grosimii de strat și mașini de îndoit țevi adaptate cerințelor clientului.', see: 'Vezi produsele', ask: 'Descrieți-ne sarcina', askText: 'Trimiteți-ne piesa, cerința de măsurare și volumul – revenim cu o propunere tehnică.' },
+  hu: { title: 'Egyedi mérési és vizsgálati megoldások', desc: 'Ügyféligényre szabott hosszmérő berendezések, bútorvizsgáló padok, rétegvastagság-mérők és csőhajlító gépek.', see: 'Termékek megtekintése', ask: 'Írja le a feladatot', askText: 'Küldje el a munkadarabot, a mérési igényt és a mennyiséget – műszaki javaslattal jelentkezünk.' },
+  en: { title: 'Custom measuring and testing solutions', desc: 'Length measuring equipment, furniture test rigs, coating thickness instruments and pipe bending machines tailored to customer requirements.', see: 'View products', ask: 'Describe your task', askText: 'Send us the part, the measuring requirement and the volume – we will come back with a technical proposal.' },
+}[lang];
+const crumbs = [
+  { name: ui.breadcrumbHome, href: home(lang) },
+  { name: ui.nav.services, href: page(lang, 'services') },
+  { name: ui.nav.custom, href: subpage(lang, 'services', 'custom') },
+];
+---
+<Base lang={lang} title={L.title} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={L.title} intro={tx(services.custom.intro, lang)} breadcrumbs={crumbs} />
+  <section class="section">
+    <div class="container-page grid grid-cols-1 gap-6 md:grid-cols-2">
+      {services.custom.items.map((it: any) => {
+        const cat = getCategory(it.category);
+        const img = asset(cat.image);
+        return (
+          <article class="card flex flex-col overflow-hidden sm:flex-row">
+            {img && <div class="flex shrink-0 items-center justify-center bg-white p-4 sm:w-44"><Image src={img} alt="" width={320} class="max-h-36 w-auto object-contain" /></div>}
+            <div class="flex flex-1 flex-col p-6 sm:border-l sm:border-zinc-100">
+              <h2 class="text-xl font-bold">{tx(it.name, lang)}</h2>
+              <p class="mt-2 text-sm text-zinc-700">{tx(it.text, lang)}</p>
+              <a href={categoryUrl(lang, cat)} class="link mt-auto self-start pt-4 text-sm">{L.see}: {tx(cat.name, lang)} →</a>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+    <div class="container-page mt-10">
+      <div class="rounded-2xl bg-zinc-50 p-8 ring-1 ring-zinc-200">
+        <h2 class="text-2xl font-bold">{L.ask}</h2>
+        <p class="mt-2 text-zinc-700">{L.askText}</p>
+        <a href={`${page(lang, 'contact')}?subject=general`} class="btn-dark mt-5"><Icon name="mail" class="size-4" />{ui.nav.contact}</a>
+      </div>
+    </div>
+  </section>
+  <CtaBand lang={lang} />
+</Base>

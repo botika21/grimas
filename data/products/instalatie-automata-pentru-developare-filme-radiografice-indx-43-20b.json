@@ -1,0 +1,51 @@
+{
+  "id": "instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b",
+  "order": 1200,
+  "featured": false,
+  "name": {
+    "ro": "Instalație automată pentru developare filme radiografice INDX 43_20b",
+    "hu": "INDX 43_20b automata röntgenfilm-előhívó",
+    "en": "INDX 43_20b automatic X-ray film processor"
+  },
+  "slug": {
+    "ro": "instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b",
+    "hu": "indx-43-20b-automata-rontgenfilm-elohivo",
+    "en": "indx-43-20b-automatic-x-ray-film-processor"
+  },
+  "category": "rt-processors",
+  "brand": "colenta",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b-1.jpg"
+  ],
+  "short": {
+    "ro": "Instalație automată pentru developare filme radiografice INDX 43 Specificații : Formate film : toate formatele până la lățimea de 43 cm și filme rolă Timpul de developare : reglabil de la 25 sec.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Instalație automată pentru developare filme radiografice INDX 43</strong></p><p>Specificații :<br> Formate film : toate formatele până la lățimea de 43 cm și filme rolă<br> Timpul de developare : reglabil de la 25 sec. până la 170 sec.<br> Temperatura de developare : ajustabil de la 18ºC până la 43ºC<br> Uscarea filmelor : uscător cu aer cald ajustabil de la 18ºC până la 55ºC<br> Sitemul de regenerare chimicale : regenerare complet automată în funcție de aria filmelor developate măsurat cu senzori infraroșii<br> Tancurile de regenerare : 2 X 30 litru (revelator, fixator)<br> Volumul tancurilor : 7,0 litri revelator (incl. sistem de filtrare revelator), 6,5 litri fixator, 6,5 litri apă<br> Consum de apă : consum redus 2,5 litrii / min în timpul developării<br> Alimentarea cu apă : racord ¾”, 3 – 10 bari presiune<br> Alimentare curent electric : 220 – 240 V, 16 A, 50/60 Hz<br> Consumul de energie : 3,1 kW în timpul developării și 0,7 kW în stand-by mod<br> Greutatea instalației : 150 kg gol și 170 kg plin</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "unitate-pentru-developare-manuala-filme-radiografice",
+    "sistem-digital-radiografic-fuji-dynamix-hr2-dynamix-vu",
+    "instalatie-automata-pentru-developare-filme-radiografice-indx-900"
+  ],
+  "source": "https://www.grimascontrol.ro/instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b.html"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "heine-rwd8-320-8mm",
+  "order": 1150,
+  "featured": false,
+  "name": {
+    "ro": "Endoscop rigid HEINE RWD8-320, 8 mm",
+    "hu": "HEINE RWD8-320 merev endoszkóp, 8 mm",
+    "en": "HEINE RWD8-320 rigid endoscope, 8 mm"
+  },
+  "slug": {
+    "ro": "endoscop-rigid-heine-rwd8-320-8-mm",
+    "hu": "heine-rwd8-320-merev-endoszkop-8-mm",
+    "en": "heine-rwd8-320-rigid-endoscope-8-mm"
+  },
+  "category": "vt-endoscopes",
+  "brand": "heine",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/heine-rwd8-320-8mm-1.jpg",
+    "products/heine-rwd8-320-8mm-2.jpg"
+  ],
+  "short": {
+    "ro": "Endoscop Heine RWD8-320 ENDOSCOPE Ø 8mm Endoscop convențional rigid cu lentile optice Diametru: 8mm Lungimi de lucru: 320mm Direcția de vedere: 90 ° Câmp de vedere: 56 ° Gama focală: de la 5mm la infinit…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Endoscop Heine <br> RWD8-320 ENDOSCOPE Ø 8mm</p><p>Endoscop convențional rigid cu lentile optice</p><p>Diametru: 8mm <br> Lungimi de lucru: 320mm <br> Direcția de vedere: 90 ° <br> Câmp de vedere: 56 ° <br> Gama focală: de la 5mm la infinit <br> Lungime de lucru la RWD8-320 = 320mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Heine RWD8-320 8MM 1",
+      "url": "https://www.grimascontrol.ro/fisiere/endoscop-heine-rwd8-320-8mm.pdf"
+    }
+  ],
+  "related": [
+    "video-endoscop-wohler-vis-700",
+    "boroscop-hirox-mx-stz",
+    "videoscop-wohler-vis-350",
+    "sonda-boroscop-br-17cam-5-metri"
+  ],
+  "source": "https://www.grimascontrol.ro/heine-rwd8-320-8mm.html"
+}

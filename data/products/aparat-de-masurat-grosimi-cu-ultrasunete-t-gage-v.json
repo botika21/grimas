@@ -1,0 +1,55 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v",
+  "order": 210,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete T-Gage V",
+    "hu": "T-Gage V ultrahangos falvastagságmérő",
+    "en": "T-Gage V ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v",
+    "hu": "t-gage-v-ultrahangos-falvastagsagmero",
+    "en": "t-gage-v-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v-1.jpg"
+  ],
+  "short": {
+    "ro": "Seria T-Gage V cuprinde o gamă de instrumente cu ultrasunete de mână proiectate special pentru a măsura grosimea peretelui structurilor metalice. Există trei modele, T-Gage VB , T-Gage V și T-Gage VDL .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Seria T-Gage V cuprinde o gamă de instrumente cu ultrasunete de mână proiectate special pentru a măsura grosimea peretelui structurilor metalice. Există trei modele, <strong>T-Gage VB</strong>, <strong>T-Gage V </strong>și <strong>T-Gage VDL</strong>. Ecranul color (C) sau funcția de scanare A / B (W) pot fi adăugate la modelele V &amp; T VDL-Gage, prin simplă adăugare de C sau W după tipul aparatului. Seria T-GAGE V oferă caracteristici care fac munca mai simplă și interpretarea datelor mai rapid și mai ușor de interpretat.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete T - gage V 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-cu-ultrasunete-t---gage-v.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+    "aparate-ultrasonice-teletest-focus",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-ct-gagedldl",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-t---gage-v.html"
+}

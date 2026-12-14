@@ -1,0 +1,50 @@
+{
+  "id": "br-9cam-5m-sonda-boroscop-inlocuire-camera-de-9mm",
+  "order": 340,
+  "featured": false,
+  "name": {
+    "ro": "Sondă boroscop de schimb BR-9CAM-5M, cameră de 9 mm",
+    "hu": "BR-9CAM-5M csere boroszkópszonda, 9 mm kamera",
+    "en": "BR-9CAM-5M replacement borescope probe, 9 mm camera"
+  },
+  "slug": {
+    "ro": "sonda-boroscop-de-schimb-br-9cam-5m-camera-de-9-mm",
+    "hu": "br-9cam-5m-csere-boroszkopszonda-9-mm-kamera",
+    "en": "br-9cam-5m-replacement-borescope-probe-9-mm-camera"
+  },
+  "category": "vt-endoscopes",
+  "brand": null,
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/br-9cam-5m-sonda-boroscop-inlocuire-camera-de-9mm-1.jpg"
+  ],
+  "short": {
+    "ro": "BR-9CAM-5M: Sonda boroscop, înlocuire, camera de 9mm 5m semi-rigid, sonda cu 0,75\" (19mm) conector Caracteristici: ■ Camera de 9mm diametru ■ Cablu (5m) semi-rigide ■ Vine cu instrumente de extensie (oglindă…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>BR-9CAM-5M: Sonda boroscop, înlocuire, camera de 9mm<br> 5m semi-rigid, sonda cu 0,75\" (19mm) conector<br>Caracteristici:<br> ■ Camera de 9mm diametru<br> ■ Cablu (5m) semi-rigide <br> ■ Vine cu instrumente de extensie (oglindă, cârlig și magnet)<br> ■ Compatibil cu Boroscopurile Extech BR100, BR200 și BR250</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "BR-9CAM-5M: Sonda boroscop, inlocuire, camera de 9mm 1",
+      "url": "https://www.grimascontrol.ro/fisiere/br-9cam-5m-sonda-boroscop-i.pdf"
+    }
+  ],
+  "related": [
+    "heine-rwd8-320-8mm",
+    "extech-hdv640w-videoscop-hd-cu-receptor-fara-fir-sonda-articulata",
+    "video-endoscop-wohler-ve-200",
+    "video-endoscop-wohler-vis-700"
+  ],
+  "source": "https://www.grimascontrol.ro/br-9cam-5m-sonda-boroscop-inlocuire-camera-de-9mm.html"
+}

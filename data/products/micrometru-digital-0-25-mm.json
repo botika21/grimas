@@ -1,0 +1,42 @@
+{
+  "id": "micrometru-digital-0-25-mm",
+  "order": 1910,
+  "featured": false,
+  "name": {
+    "ro": "Micrometru digital 0–25 mm",
+    "hu": "Digitális mikrométer, 0–25 mm",
+    "en": "Digital micrometer, 0–25 mm"
+  },
+  "slug": {
+    "ro": "micrometru-digital-0-25-mm",
+    "hu": "digitalis-mikrometer-0-25-mm",
+    "en": "digital-micrometer-0-25-mm"
+  },
+  "category": "micrometers-digital",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/micrometru-digital-0-25-mm-1.jpg"
+  ],
+  "short": {
+    "ro": "Micrometru digital 0-25 mm,",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Micrometru digital 0-25 mm,</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Micrometru digital 0-25 mm 1",
+      "url": "https://www.grimascontrol.ro/fisiere/micrometru-digital-0-25-mm.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/micrometru-digital-0-25-mm.html"
+}

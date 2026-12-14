@@ -1,0 +1,46 @@
+{
+  "id": "cale-paralele",
+  "order": 460,
+  "featured": false,
+  "name": {
+    "ro": "Cale paralele",
+    "hu": "Párhuzamos mérőhasábok",
+    "en": "Parallel gauge blocks"
+  },
+  "slug": {
+    "ro": "cale-paralele",
+    "hu": "parhuzamos-merohasabok",
+    "en": "parallel-gauge-blocks"
+  },
+  "category": "gauges",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/cale-paralele-1.jpg",
+    "products/cale-paralele-2.jpg",
+    "products/cale-paralele-3.jpg"
+  ],
+  "short": {
+    "ro": "Cale paralele sau etaloane de grosime, metalice sau ceramice unice sau în set",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Cale paralele sau etaloane de grosime, metalice sau ceramice unice sau în set</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cale paralele 1",
+      "url": "https://www.grimascontrol.ro/fisiere/cale-paralele.pdf"
+    }
+  ],
+  "related": [
+    "calibru-inel-filetat"
+  ],
+  "source": "https://www.grimascontrol.ro/cale-paralele.html"
+}

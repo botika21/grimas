@@ -1,0 +1,113 @@
+{
+  "id": "masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150",
+  "order": 1760,
+  "featured": true,
+  "name": {
+    "ro": "Măsurarea grosimii de strat cu Fischer Dualscope FMP 100 și 150",
+    "hu": "Fischer Dualscope FMP 100 és 150 rétegvastagság-mérő",
+    "en": "Fischer Dualscope FMP 100 and 150 coating thickness gauge"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150",
+    "hu": "fischer-dualscope-fmp-100-es-150-retegvastagsag-mero",
+    "en": "fischer-dualscope-fmp-100-and-150-coating-thickness-gauge"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150-1.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150-2.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150-3.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150-4.jpg"
+  ],
+  "short": {
+    "ro": "Instrumente portabile premium cu ecran tactil color pentru măsurarea nedistructivă a grosimii stratului acoperitor pe aproape toate metalele.",
+    "hu": "Prémium hordozható, színes érintőképernyős műszerek a bevonatvastagság roncsolásmentes mérésére szinte minden fémen.",
+    "en": "Premium portable instruments with colour touchscreen for non-destructive coating thickness measurement on almost all metals."
+  },
+  "description": {
+    "ro": "<p>Instrumente portabile din clasa premium pentru măsurarea non-distructivă a grosimii stratului acoperitor, cu ecran tactil color pentru aproape toate metalele.</p><p><strong>Tipuri constructive:</strong></p><p><strong>DUALSCOPE® FMP100</strong></p><p>Pentru măsurarea acoperirilor de vopsea, lac sau plastic pe substrat de metal non-feromagnetic, acoperiri anodice pe aluminiu și acoperiri conductoare electric pe materiale de baza non-conductoare electric. (Măsurarea cu metoda curenți turbionari în conformitate cu ISO 2360, ASTM D7091)</p><p><strong>DUALSCOPE® FMP15O</strong></p><p>Trei metode de măsurare sunt disponibile într-un singur instrument (Eddy-curents, inducție magnetică și metode magnetice). Canalul magnetic permite o gamă extinsă de măsurare.</p><p>Toate tipurile de instrumente de măsură în conformitate cu ISO 2178, ASTM D7091 și ISO 2360</p><p>Caracteristici :</p><ul><li>Sistem de operare Windows® CE cu interfață grafica și un fișier definit de utilizator și folder structură;</li><li>Rezoluție înaltă, touchscreen cu tastatura virtuală care poate fi operata cu ajutorul unui stylus sau cu degetul;</li><li>Memorie mare pentru câteva mii de măsurari;</li><li>Aplicații cu diverse calibrări;</li><li>Evaluare și statistici cu funcții extinse și opțiuni grafice de prezentare, (de exemplu cu FDD)</li><li>Livrare cu software-ul <strong>PC FISCHER DataCenter</strong> cu următoarele funcționalități: Transferul și arhivarea datelor, evaluări statistice și grafice cuprinzătoare, crearea și imprimarea rapoartelor de inspecție;</li><li>Gama largă de sonde de înaltă precizie, mai multe sonde specializate pentru aplicații din cele mai sofisticate;</li></ul><p><strong>Domenii tipice de aplicare pentru : </strong></p><p><strong>FMP100 :</strong></p><ul><li>Măsurători de grosime a acoperirii cu materiale de nemagnetice, cum ar fi Zn, Cr, Cu, staniu , pe oțel:</li><li>Galvanizare</li><li>Productie de : vopsea, lac, plastic pe oțel sau pe Al, Cu, alamă;</li><li>Industria de automobile: măsurare stratului de vopsea în cavitatile din caroseriile de oțel cu sonda specilala;</li><li>Industria chimică: Email-uri în recipientele din oțel;</li><li>Acoperiri pe aluminiu anodizat:</li><li>Aeronautica</li></ul><p><strong>FMP150:</strong></p><p>În plus fata de cele de mai sus :</p><ul><li>Măsurători rapide de strat de acoperire din cupru și crom pe fier și oțel, de exemplu, pe cilindri de imprimare;</li><li>Măsurători de :</li></ul><p>- acoperiri groase, izolante pe fier,</p><p>- acoperiri conductoare groase pe fier și nichel,</p><p>- acoperiri pe metale neferoase,</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "FMP100: metoda curenților turbionari (ISO 2360, ASTM D7091)",
+      "FMP150: curenți turbionari, inducție magnetică și metodă magnetică într-un singur instrument",
+      "Memorie pentru mii de măsurători, statistici extinse",
+      "Software PC FISCHER DataCenter inclus"
+    ],
+    "hu": [
+      "FMP100: örvényáramos módszer (ISO 2360, ASTM D7091)",
+      "FMP150: örvényáram, mágneses indukció és mágneses módszer egy műszerben",
+      "Több ezer mérés tárolása, bővített statisztika",
+      "FISCHER DataCenter PC-szoftver a csomagban"
+    ],
+    "en": [
+      "FMP100: eddy current method (ISO 2360, ASTM D7091)",
+      "FMP150: eddy current, magnetic induction and magnetic method in one instrument",
+      "Memory for thousands of readings, extended statistics",
+      "FISCHER DataCenter PC software included"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Galvanizare (Zn, Cr, Cu, Sn pe oțel)",
+      "Vopsea, lac, plastic pe oțel sau aluminiu",
+      "Industria auto",
+      "Acoperiri anodice pe aluminiu"
+    ],
+    "hu": [
+      "Galvanizálás (Zn, Cr, Cu, Sn acélon)",
+      "Festék, lakk, műanyag acélon vagy alumíniumon",
+      "Autóipar",
+      "Anódos bevonatok alumíniumon"
+    ],
+    "en": [
+      "Plating (Zn, Cr, Cu, Sn on steel)",
+      "Paint, lacquer, plastic on steel or aluminium",
+      "Automotive",
+      "Anodic coatings on aluminium"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Standarde",
+        "hu": "Szabványok",
+        "en": "Standards"
+      },
+      "value": {
+        "ro": "ISO 2178, ISO 2360, ASTM D7091"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Masurarea grosimii de strat cu Fischer Dualscope FMP 100 si 150 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-pentru-masurarea-grosimii-de-strat-fischer-fmp-100-si-150.pdf"
+    },
+    {
+      "title": "Masurarea grosimii de strat cu Fischer Dualscope FMP 100 si 150 2",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-pentru-masurarea-grosimii-de-strat-fischer-fmp-100-si-150-1.pdf"
+    }
+  ],
+  "related": [
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series",
+    "masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30",
+    "masurarea-de-acoperiri-foarte-subtiri-organice-betascope",
+    "aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-cu-fischer-dualscope-fmp-100-si-150.html"
+}

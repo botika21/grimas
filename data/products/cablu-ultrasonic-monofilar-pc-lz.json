@@ -1,0 +1,48 @@
+{
+  "id": "cablu-ultrasonic-monofilar-pc-lz",
+  "order": 450,
+  "featured": false,
+  "name": {
+    "ro": "Cablu ultrasonic monofilar PC-LZ",
+    "hu": "PC-LZ egyes ultrahangos kábel",
+    "en": "PC-LZ single ultrasonic cable"
+  },
+  "slug": {
+    "ro": "cablu-ultrasonic-monofilar-pc-lz",
+    "hu": "pc-lz-egyes-ultrahangos-kabel",
+    "en": "pc-lz-single-ultrasonic-cable"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cablu-ultrasonic-monofilar-pc-lz-1.jpg"
+  ],
+  "short": {
+    "ro": "Cablu ultrasonic monofilar PC-LZ Lemo 1 - Lemo 00 Lungimea : 2 m Echivalent MPKL 2",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Cablu ultrasonic monofilar PC-LZ</p><p>Lemo 1 - Lemo 00<br> Lungimea : 2 m<br> Echivalent MPKL 2</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "cablu-ultrasonic-bifilar-tpc-lz",
+    "cuplant-sonagel-o",
+    "traductoare-sirius-lma4-45",
+    "carucior-purtator-pentru-defectoscop-ultrasonic-gritester"
+  ],
+  "source": "https://www.grimascontrol.ro/cablu-ultrasonic-monofilar-pc-lz-.html"
+}

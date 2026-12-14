@@ -1,0 +1,57 @@
+{
+  "id": "durimetru-fix-de-banc-ernst-at250",
+  "order": 890,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru de banc ERNST AT250",
+    "hu": "ERNST AT250 asztali keménységmérő",
+    "en": "ERNST AT250 benchtop hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-de-banc-ernst-at250",
+    "hu": "ernst-at250-asztali-kemenysegmero",
+    "en": "ernst-at250-benchtop-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-fix-de-banc-ernst-at250-1.jpg",
+    "products/durimetru-fix-de-banc-ernst-at250-2.jpg"
+  ],
+  "short": {
+    "ro": "Cu durimetrul AT 250 este posibilă măsurarea pe componente de dimensiuni mari. În acest caz indentorul are o extensie de 50mm și ansamblul de bază a fost eliminat.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Cu durimetrul <strong>AT 250</strong> este posibilă măsurarea pe componente de dimensiuni mari.</p><p>În acest caz indentorul are o extensie de 50mm și ansamblul de bază a fost eliminat.</p><p>La cerere, capacitatea demasurare pe verticală poate fi mărită la 100mm - 300mm - 500mm, prin urmare, este posibil să se efectueze testarea pieselor mari cu o greutete de 200-300 kg, în conformitate cu standardele, .</p><p>Este disponibil cu 4 standuri la alegere :</p><p>- Stand NX - Stand convențional</p><p>- Stand TX - cel mai versatil</p><p>- CAR - Stand mobil</p><p>- MUR - montare pe perete</p><p><strong><em>Datele tehnice privind standurile sunt dispozibile pe partea din spate a broșurii</em></strong></p><p><strong>Date tehnice :</strong></p><p>- Cirea datelor directă - pe afișajul tactil în următoarele scale de duritate :</p><p>- Rockwell : A - B - C</p><p>- Brinell : D ² 30 pentru metale feroase</p><p>D ² 10 - D ² 5 pentru metale neferoase</p><p>- Scală rezistență Kg mm ²</p><p>- Scală rezistență N mm ² (alte scale la cerere)</p><p>- Capacitate de depozitare de 400 de fișiere</p><p>(pentru fiecare fișier pot fi stocati parametrii : cod, numele clientului, toleranță, scală duritate valori etc.)</p><p>- Capacitate de stocare a 2500 de valori pentru fiecare fișier;</p><p>- Posibilitatea de a seta 5 valori de toleranță în testarea lotului și evaluarea statistică a rezultatelor testelor prin procesorul cu 8 nuclee .</p><p>- Statistici și histograma ;</p><p>- Mufă USB pentru conectare a imprimantei;</p><p>- Mufă USB pentru export direct pe stick USB;</p><p>- Testare sarcini :</p><p>- Rockwell : Kp 60 ( N 588,40 ) 100 ( N 980,70 ) 150 ( N 1471 )</p><p>- Brinell : Kp 62,5 ( N 612,90 ) 125 ( N 1226 ) 187,5 ( N 1839 )</p><p>- Preîncărcare automată care reduce timpul de testare și erorile de operare</p><p>- Testarea nu este influențată de îndoiri sau deformare;</p><p>- Posibilitatea de a controla piese care se suprapun;</p><p>- Accesorii integrate;</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru fix de banc Ernst - AT250 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-fix-de-banc-ernst---at250.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-universal-kb-3000",
+    "durimetru-fix-de-banc-ernst-at130-d",
+    "durimetru-automat-ernst-twin",
+    "durimetru-fix-de-banc-ernst-esatest-mtr"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-fix-de-banc-ernst---at250.html"
+}

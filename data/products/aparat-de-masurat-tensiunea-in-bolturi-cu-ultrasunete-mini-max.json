@@ -1,0 +1,50 @@
+{
+  "id": "aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max",
+  "order": 270,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat tensiunea în bolțuri cu ultrasunete Mini-Max",
+    "hu": "Mini-Max ultrahangos csavarfeszültség-mérő",
+    "en": "Mini-Max ultrasonic bolt tension meter"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max",
+    "hu": "mini-max-ultrahangos-csavarfeszultseg-mero",
+    "en": "mini-max-ultrasonic-bolt-tension-meter"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max-1.jpg"
+  ],
+  "short": {
+    "ro": "Aparatul MINI-MAX este un monitor ce măsoara tensiunea în bolțuri cu ultrasunete, măsoară alungirea efectivă produsă de strângerea cu un dispozitiv de fixare cu filet.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Aparatul MINI-MAX este un monitor ce măsoara tensiunea în bolțuri cu ultrasunete, măsoară alungirea efectivă produsă de strângerea cu un dispozitiv de fixare cu filet. MINI-MAX poate măsura alungirea foarte precis în elemente de fixare pe aproape orice material de la 1,2 cm la 4 metri lungime. Măsurarea se realizează prin determinarea schimbării timpului de tranzit, a unei unde de șoc ultrasonice pe lungimea elementului de fixare, dispozitivul de fixare poate fi strâns (fixat) prin orice metodă. Microcomputerul încorporat interpretează automat această măsură de timp și va afișa ora (nanosecunde), alungirea, sarcina, stresul, sau % pe elementul de strângere a dispozitivului de fixare. Prin procesarea de mare viteza a semnalului digital și diagnosticarea automată, MINI-MAX reduce necesitatea de specializare a operatorului. Cu posibilitatea de înregistrare și raportare, transmisie a datelor printr-o interfață RS232, MNI-MAX oferă o soluție ușor de utilizat și de încredere pentru măsurarea tensiunii în bolțuri.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "aparate-ultrasonice-teletest-focus",
+    "aparat-de-masurat-grosimi-sonatest-b-gage",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max.html"
+}

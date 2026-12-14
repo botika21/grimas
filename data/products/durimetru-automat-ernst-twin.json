@@ -1,0 +1,59 @@
+{
+  "id": "durimetru-automat-ernst-twin",
+  "order": 820,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru automat ERNST TWIN",
+    "hu": "ERNST TWIN automata keménységmérő",
+    "en": "ERNST TWIN automatic hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-automat-ernst-twin",
+    "hu": "ernst-twin-automata-kemenysegmero",
+    "en": "ernst-twin-automatic-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-automat-ernst-twin-1.jpg",
+    "products/durimetru-automat-ernst-twin-2.jpg",
+    "products/durimetru-automat-ernst-twin-3.jpg",
+    "products/durimetru-automat-ernst-twin-4.jpg"
+  ],
+  "short": {
+    "ro": "TWIN este un nou durimetru automat de banc, conform cu normele Rockwell și Super Rockwell cu sarcina de la 15 la 187,5 kp (147,1 - 1839 N).",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>TWIN este un nou durimetru automat de banc, conform cu normele Rockwell și Super Rockwell cu sarcina de la 15 la 187,5 kp (147,1 - 1839 N).</p><p>Acest durimetru a fost proiectat cu o multime de inovatii pentru a satisface toate cerintele de testare a durității.</p><p>Miscarea pe verticală a capului de testare , schimbarea sarcinii și aplicarea sarcinii sunt complet automate.</p><p>Caracteristici :</p><p>- PRINCIPIU ROCKWELL</p><p>- COMPLET AUTOMAT- MOTORIZAT</p><p>- CITIRE DIRECTA a durității ROCKWELL, SUPER ROCKWELL, BRINELL ȘI VICKERS, în alte scale LA CERERE</p><p>- Sarcina se modifică AUTOMAT</p><p>- ELECTRONICA CU posibilități largi de prelucrare a datelor</p><p>- Fără ansamblul bază și cu menghina \"V\" specială, este posibia testarea durității la arborii cotiti</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru Automat Ernst - TWIN 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-automat-ernst---twin.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-universal-kb-250-bvrz",
+    "durimetru-fix-de-banc-ernst-at250",
+    "durimetru-automat-ernst-eagle-3000",
+    "durimetru-universal-kb-3000"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-automat-ernst---twin.html"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "masina-de-debitat-servocut-402",
+  "order": 1470,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de debitat Servocut 402",
+    "hu": "Servocut 402 darabológép",
+    "en": "Servocut 402 cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-servocut-402",
+    "hu": "servocut-402-darabologep",
+    "en": "servocut-402-cut-off-machine"
+  },
+  "category": "sample-prep-cutting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-debitat-servocut-402-1.jpg",
+    "products/masina-de-debitat-servocut-402-2.jpg"
+  ],
+  "short": {
+    "ro": "Mașina programabilă cu un control cu ecran tactil HMI de 7\" cu unitate de control Siemens PLC, Dispune de o roata de acționare a tăierii manuală și de un sistem de alimentare automat al mesei pt tăiere, cu…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina programabilă cu un control cu ecran tactil HMI de 7\" cu unitate de control Siemens PLC, Dispune de o roata de acționare a tăierii manuală și de un sistem de alimentare automat al mesei pt tăiere, cu diverse metode de tăiere, programabil cu afișaj LCD color al parametrilor de tăiere, poziționare precisă și motorizată a specimenului în axele X - Y și Z (axa X pentru tăierea paralelă plană este opțională), joystick ergonomic cu reglaj control al vitezei, control integrat al traiectoriei de avans, reglabil în funcție de putere viteza de avans dependentă de putere, forță de tăiere variabilă, mod de tăiere prin impulsuri, afișaj de supraîncărcare cu grafic de bare, motor de tăiere puternic de 7,5 kW, cu sistem unic de protecție a curelei, cu viteză de tăiere variabilă 600-3200 rpm, cu sistem de frânare electronic, capacitate de tăiere până la 150/130 mm de material masiv, cu discuri de tăiere până la Ø400/350 mm, masă dublă cu caneluri în T (numai pe direcția Y) din oțel inoxidabil, partea inferioară ca bază de turnare robustă din aliaj, acces extraordinar pentru o manipulare ușoarăncu ușă glisantă și deschideri laterale, cu metode de tăiere extra avansate: \"Rapid Pulse Cutting\", \"Table Oscillation Cutting\", \"Instafeed Cutting\", Tăiere automată prin tăiere, Tăiere automată cu alimentare la masă, Tăiere cu joystick\".</p><p>Gata de funcționare.</p><p>Fără dispozitive de prindere, fără rezervor de răcire cu recirculare.</p><p>Include un set standard de consumabile de tăiere compus din;</p><p>*Un sortiment de 20 de discuri de debitat cu diametrul de 400 mm.<br> *5 l de lichid de răcire Metcool.</p><p>400 V, 3 faze, 50/60 Hz.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de debitat Servocut 402 1",
+      "url": "https://www.grimascontrol.ro/fisiere/servocut-402%20(1)-1690969475.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-servocut-602",
+    "masina-de-debitat-servocut-502",
+    "masina-de-debitat-servocut-302",
+    "masina-de-debitat-metacut-302"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-servocut-402.html"
+}

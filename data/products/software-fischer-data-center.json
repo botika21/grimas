@@ -1,0 +1,60 @@
+{
+  "id": "software-fischer-data-center",
+  "order": 2250,
+  "featured": false,
+  "name": {
+    "ro": "Software Fischer Data Center",
+    "hu": "Fischer DataCenter szoftver",
+    "en": "Fischer DataCenter software"
+  },
+  "slug": {
+    "ro": "software-fischer-data-center",
+    "hu": "fischer-datacenter-szoftver",
+    "en": "fischer-datacenter-software"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/software-fischer-data-center-1.jpg",
+    "products/software-fischer-data-center-2.jpg",
+    "products/software-fischer-data-center-3.jpg",
+    "products/software-fischer-data-center-4.jpg"
+  ],
+  "short": {
+    "ro": "Software FISCHER DataCenter Program pentru evaluare și arhivare a datelor de măsurare; FISCHER DataCenter IP (plan de control) Inspecția în Plan, program pentru Asigurarea Calității; \"DataCenter FISCHER\"…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Software FISCHER DataCenter</strong></p><p>Program pentru evaluare și arhivare a datelor de măsurare;</p><p><strong>FISCHER DataCenter IP</strong> (plan de control)</p><p>Inspecția în Plan, program pentru Asigurarea Calității;</p><p>\"DataCenter FISCHER\" extinde în mod semnificativ funcționalitatea instrumentelor de FISCHER. Rapid și ușor, datele măsurate pot fi transferate pe PC și pot fi create și tipărite rapoarte de inspecție. În plus față de diferitele opțiuni de evaluare, \"Fabrica de Diagnostic și Diagrame (FDD) oferă un instrument ușor de utilizat pentru monitorizarea procesulor. Cu versiunea DataCenter IP (Planul de inspecție), planurile de inspecție pot fi create pe PC și transferate la instrumentele \"inteligente\" FMP100 și FMP150.</p><p><strong>Caracteristici :</strong></p><ul><li>Transfer ușor de date de măsurare de la instrumente la PC;</li><li>Evaluarea imediată a rezultatelor de măsurare: histograme, grafic de sumă a frecvenței, grafic de control al procesului statistic;</li><li>Vizualizarea statistică cu \"Fabrica de Diagnostic Diagrame\" FDD® - aplicabil fără cunoștințe de statistică;</li><li>Generare ușoară și automată a rapoartelor de inspecție. Rapoartele se bazează pe modele create la comandă;</li><li>Arhiveaza și imprima datele de măsurare și rapoartele de inspecție;</li></ul><p><strong>Caracteristici suplimentare FISCHER DataCenter IP</strong></p><ul><li>Pentru DUALSCOPE® FMP100 și FMP150;</li><li>Strategiile de inspecție pot fi puse în aplicare în planurile de inspecție;</li><li>Planurile de inspecție sunt generate pe calculator și încărcate în instrument;</li><li>Indicatiile Pas-cu-pas pe ecran conduc operatorul prin procedura de achiziție și măsurare;</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Software Fischer Data Center 1",
+      "url": "https://www.grimascontrol.ro/fisiere/software-fischer-data-center.pdf"
+    }
+  ],
+  "related": [
+    "masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30",
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+    "masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex",
+    "sonde-pentru-instrumentele-fischer"
+  ],
+  "source": "https://www.grimascontrol.ro/software-fischer-data-center.html"
+}

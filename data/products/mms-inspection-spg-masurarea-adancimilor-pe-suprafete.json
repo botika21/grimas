@@ -1,0 +1,54 @@
+{
+  "id": "mms-inspection-spg-masurarea-adancimilor-pe-suprafete",
+  "order": 2020,
+  "featured": false,
+  "name": {
+    "ro": "MMS Inspection SPG – măsurarea profilului de rugozitate",
+    "hu": "MMS Inspection SPG – felületi profilmélység mérése",
+    "en": "MMS Inspection SPG – surface profile depth gauge"
+  },
+  "slug": {
+    "ro": "mms-inspection-spg-masurarea-profilului-de-rugozitate",
+    "hu": "mms-inspection-spg-feluleti-profilmelyseg-merese",
+    "en": "mms-inspection-spg-surface-profile-depth-gauge"
+  },
+  "category": "coating-mms",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance"
+  ],
+  "images": [
+    "products/mms-inspection-spg-masurarea-adancimilor-pe-suprafete-1.jpg"
+  ],
+  "short": {
+    "ro": "Tipurile de instrumente MMS Inspection SPG măsoară adâncimea imperfecțiunilor de suprafață , rapid, nedistructiv și cu precizia tipică pentru toate instrumentele Fischer.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Tipurile de instrumente MMS Inspection SPG măsoară adâncimea imperfecțiunilor de suprafață , rapid, nedistructiv și cu precizia tipică pentru toate instrumentele Fischer. Instrumentele SPG<br> măsoară distanțele de la vârfuri pina în adâncime în conformitate cu ASTM D4417, metoda B. Prin urmare, măsurătorile adâncimilor profilelor de suprafață prin utilizarea SPG sunt conforme cu multe<br> standarde și instructii, ca de exemplu, SSPC-PA17.<br> • Ideal pentru aplicații la fața locului (exterior și interior), datorită dimensiunilor compacte și design-ului durabil al instrumentului;<br> • Sondă integrată în dispozitiv pentru utilizare facila cu o singură mână;<br> • IP65, rezistent la praf și la apă ;<br> • O suprafața mare de contact asigură o poziționare sigură pe suprafață de măsurat;<br> • Funcționare intuitivă a navigării prin meniu și afișarea grafică;<br> • Afișarea măsurătorilor se întoarce automat și permite citirea optimă în diferite pozitii de măsurare;<br> • Selectarea diferitelor limbi;<br> • Măsurători conform ASTM D4417, Metoda B;</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "MMS Inspection SPG - masurarea adancimilor pe suprafete 1",
+      "url": "https://www.grimascontrol.ro/fisiere/mms1.pdf"
+    }
+  ],
+  "related": [
+    "mms-inspection-dpm-monitorizarea-condi",
+    "mms-inspection-dft-masurarea-grosimii-de-strat-anticoroziune",
+    "kit-bresle-de-testare-salina-a-suprafetelor"
+  ],
+  "source": "https://www.grimascontrol.ro/mms-inspection-spg---masurarea-adancimilor-pe-suprafete.html"
+}

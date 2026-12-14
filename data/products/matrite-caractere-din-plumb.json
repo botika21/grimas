@@ -1,0 +1,52 @@
+{
+  "id": "matrite-caractere-din-plumb",
+  "order": 1860,
+  "featured": false,
+  "name": {
+    "ro": "Matrițe caractere din plumb",
+    "hu": "Ólom betűk és számok",
+    "en": "Lead letters and numbers"
+  },
+  "slug": {
+    "ro": "matrite-caractere-din-plumb",
+    "hu": "olom-betuk-es-szamok",
+    "en": "lead-letters-and-numbers"
+  },
+  "category": "rt-accessories",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/matrite-caractere-din-plumb-1.jpg"
+  ],
+  "short": {
+    "ro": "Caractere din plumb profil conic pentru radiografie : - Cifre din plumb 0-9 (înălțimea caracterelor 6 -10 - 15 mm). - Litere din plumb A-Z (înălțimea caracterelor 6 -10 - 15 mm).",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Caractere din plumb profil conic pentru radiografie :</p><p>- Cifre din plumb 0-9 (înălțimea caracterelor 6 -10 - 15 mm).<br>- Litere din plumb A-Z (înălțimea caracterelor 6 -10 - 15 mm).</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "rame-de-developare-kowotest",
+    "indicatori-de-calitate-imagine-cu-fire-duplex-conform-en-462-5",
+    "trusa-operator-gamma-cu-cifre-si-litere-de-pb",
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1"
+  ],
+  "source": "https://www.grimascontrol.ro/matrite-caractere-din-plumb-.html"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "generator-portabil-mhf-plus",
+  "order": 1140,
+  "featured": false,
+  "name": {
+    "ro": "Generator portabil MHF PLUS",
+    "hu": "MHF PLUS hordozható röntgengenerátor",
+    "en": "MHF PLUS portable X-ray generator"
+  },
+  "slug": {
+    "ro": "generator-portabil-mhf-plus",
+    "hu": "mhf-plus-hordozhato-rontgengenerator",
+    "en": "mhf-plus-portable-x-ray-generator"
+  },
+  "category": "rt-generators",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/generator-portabil-mhf-plus-1.jpg"
+  ],
+  "short": {
+    "ro": "MHF PLUS este noua unitate portabilă cu raze X de înaltă frecvență care sporește siguranța muncii.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>MHF PLUS este noua unitate portabilă cu raze X de înaltă frecvență care sporește siguranța muncii.<br> Designul unității și controlul au fost revizuite și îmbunătățite în continuare, făcând produsul mai ușor de manevrat și repoziționat. Sistemul robust și fiabil permite un ciclu de funcționare de 100%. Interfața unității de control este ușor de utilizat. De asemenea, este posibilă interfațarea unității de control cu monoblocurile Gilardoni din gama anterioară MHF.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Generator portabil MHF PLUS 1",
+      "url": "https://www.grimascontrol.ro/fisiere/MHF-PLUS-Portable-X-ray-Units-ENG-Cod.-64860502-REV-1%20(1)-1720169338.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/generator-portabil-mhf-plus.html"
+}

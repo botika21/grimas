@@ -1,0 +1,61 @@
+{
+  "id": "durimetru-portabil-ernst-ste-poldi",
+  "order": 990,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru portabil Ernst STE (POLDI)",
+    "hu": "Ernst STE (POLDI) hordozható keménységmérő",
+    "en": "Ernst STE (POLDI) portable hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-portabil-ernst-ste-poldi",
+    "hu": "ernst-ste-poldi-hordozhato-kemenysegmero",
+    "en": "ernst-ste-poldi-portable-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-portabil-ernst-ste-poldi-1.jpg",
+    "products/durimetru-portabil-ernst-ste-poldi-2.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru STE Capabilitățile unice ale durimetrului STE portabil, îl face un \"must-have\" pentru orice companie care execută testări ale durității pe scala Brinell.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Durimetru STE</h3><p>Capabilitățile unice ale durimetrului STE portabil, îl face un \"must-have\" pentru orice companie care execută testări ale durității pe scala Brinell. STE pot fi utilizate pe o mare gamă de piese incomode (minim 5 mm grosime), și în zone greu accesibile.</p><p>Acuratețea și consistența durimetrului STE se datorează principiului inițial și al sistemului de încărcare.</p><p>Forța aplicată determină penetrarea indenterului în suprafața testată cu o sarcină determinată de un știft calibrat consumabil care se va rupe la 1580 kp.</p><p>Diametrul rezultat al indentării este măsurat cu ajutorul unei lupe gradate sau al unui microscop convențional Brinell.</p><ul><li><p>Principiul de funcționare: metoda cu știfturi calibrate</p></li><li><p>Sarcină 1580 N (158 KP)</p></li><li><p>Testarea în scala Brinell</p></li><li><p>Se pot testa piese de diferite forme și dimensiuni,</p></li><li><p>Rezultatul se va obține în urma citirii diametrului indentării și compararea sa cu datele din tabelul de durități Brinell.</p></li></ul><p>Pachete de 250 de știfturi calibrate fiecare, cu tabelul de durităț Brinell. Știfturile sunt împărțite pe clase diferite CU CERTIFICATE DE CONTROL.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru portabil Ernst STE (POLDI) 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-portabil-ernst---ste-poldi.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-digital-portabil-ernst-esatest-handy",
+    "durimetru-portabil-dinamic-tip-th-110",
+    "durimetru-portabil-brinell-king-3000-kg",
+    "durimetru-digital-portabil-th-1100"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-portabil-ernst-ste-poldi.html"
+}

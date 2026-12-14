@@ -1,0 +1,46 @@
+{
+  "id": "microscoape-stereo",
+  "order": 1920,
+  "featured": false,
+  "name": {
+    "ro": "Microscoape stereo",
+    "hu": "Sztereomikroszkópok",
+    "en": "Stereo microscopes"
+  },
+  "slug": {
+    "ro": "microscoape-stereo",
+    "hu": "sztereomikroszkopok",
+    "en": "stereo-microscopes"
+  },
+  "category": "microscopes-industrial",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/microscoape-stereo-1.jpg",
+    "products/microscoape-stereo-2.jpg"
+  ],
+  "short": {
+    "ro": "Microscop stereo zoom - optica de înaltă calitate - ocular 10X - suport cu reglaj fin - alimentare 230/50 Hz",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Microscop stereo zoom<br> - optica de înaltă calitate</p><p>- ocular 10X</p><p>- suport cu reglaj fin</p><p>- alimentare 230/50 Hz</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Microscoape stereo 1",
+      "url": "https://www.grimascontrol.ro/fisiere/microscoape-stereo.pdf"
+    }
+  ],
+  "related": [
+    "microscop-stereo-serie-mts-0124",
+    "microscop-stereo-serie-mzps-0850"
+  ],
+  "source": "https://www.grimascontrol.ro/microscoape-stereo.html"
+}

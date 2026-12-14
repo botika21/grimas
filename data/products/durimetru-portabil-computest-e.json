@@ -1,0 +1,63 @@
+{
+  "id": "durimetru-portabil-computest-e",
+  "order": 960,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru portabil Computest E",
+    "hu": "Computest E hordozható keménységmérő",
+    "en": "Computest E portable hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-portabil-computest-e",
+    "hu": "computest-e-hordozhato-kemenysegmero",
+    "en": "computest-e-portable-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-portabil-computest-e-1.jpg",
+    "products/durimetru-portabil-computest-e-2.jpg",
+    "products/durimetru-portabil-computest-e-3.jpg",
+    "products/durimetru-portabil-computest-e-4.jpg"
+  ],
+  "short": {
+    "ro": "e-Computest este un durimetru portabil cu “sarcina ușoară” (5kgf) Date tehnice Principiul de funcționare: Rockwell Preîncărcare: 1,2kgf (11,8N), Încărcare: 5kgf (49N) Timpul de încărcare: selectabil între 1-60…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>e-Computest este un durimetru portabil cu “sarcina ușoară” (5kgf)</p><p><strong>Date tehnice</strong></p><ul><li><p>Principiul de funcționare: Rockwell</p></li><li><p>Preîncărcare: 1,2kgf (11,8N), Încărcare: 5kgf (49N)</p></li><li><p>Timpul de încărcare: selectabil între 1-60 sec.</p></li><li><p>Durități: HRC (0-70) - HRB (0-120) - HB30 (80-700) - N/mm² (260-2300) - kg/mm² (27-235) - HV (35-1080) - DPTH (0-100)</p></li><li><p>Diametru minim măsurat: 2 mm cu stand N – 3mm cu stand T – 35 mm manual</p></li><li><p>Afișaj pe tabletă 5.9\", stocare date 16 GB. Tabletă cu micro USB – micro TF slot. Output: wifi - bluetooth - gps</p></li><li><p>DIN 50157 (ASTM E-18 ISO 6507 ISO 6508 ISO 6506 metodă indirectă)</p></li></ul><p><strong>Principiul de funcționare și utilizarea</strong></p><ul><li>e-computest poate fi folosit pentru a testa întreaga gamă de metale, fără a schimba indentorul. Trebuie doar să selectați scara dorită, să așezați testerul pe partea de testare, să apăsați în jos capul de testare și să citiți rezultatul. Datorită sistemului său unic de încărcare, testerul poate transmite numai încărcătura specificată (5 kgf), indiferent de puterea operatorului. Rezultatul este afișat imediat.</li><li>Instrumentul este echipat cu un indentor cu diamant (design ERNST)</li><li>e-computest poate lucra în poziții diferite și este prevăzut cu suporturi diferite, ușor de schimbat și adaptabil la diferite situații de testare.</li><li>e-computest este livrat cu o tabletă Android de 6, aplicația permite gestionarea rapidă a datelor, partajarea, arhivarea și imprimarea.</li><li>e-computest poate fi folosit cu un stand specific pentru a permite testarea pieselor mici.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru portabil Computest E 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-portabil-computest-e.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-portabil-dynatest-e",
+    "durimetru-portabil-ernst-ste-poldi",
+    "durimetru-digital-portabil-ernst-computest-scx",
+    "durimetru-portabil-dinamic-tip-th-110"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-portabil-computest-e.html"
+}

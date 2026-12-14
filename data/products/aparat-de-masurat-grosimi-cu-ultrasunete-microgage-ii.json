@@ -1,0 +1,55 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-microgage-ii",
+  "order": 130,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete MicroGage II",
+    "hu": "MicroGage II ultrahangos falvastagságmérő",
+    "en": "MicroGage II ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-microgage-ii",
+    "hu": "microgage-ii-ultrahangos-falvastagsagmero",
+    "en": "microgage-ii-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-microgage-ii-1.jpg"
+  ],
+  "short": {
+    "ro": "MICROGAGE II Marea varietate de caracteristici oferite de seria MICROGAGE II permite utilizatorului să aleaga un instrument de calitate care va depăși cu mult necesitățile sale.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>MICROGAGE II<br> Marea varietate de caracteristici oferite de seria MICROGAGE II permite utilizatorului să aleaga un instrument de calitate care va depăși cu mult necesitățile sale.</p><p>Capacitatea Echo-to-Echo permite măsurarea grosimii materialelor fără îndepărtarea vopselelor sau acoperiri.</p><p>Optiunea pentru plastic, din aparatul Microgage II P, il face aparatul ideal pentru producatorii de obiecte din plastic.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete MicroGage II 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-cu-ultrasunete-microgage-ii-vx-.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-microgage-ii.html"
+}

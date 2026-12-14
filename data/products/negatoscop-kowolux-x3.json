@@ -1,0 +1,56 @@
+{
+  "id": "negatoscop-kowolux-x3",
+  "order": 2080,
+  "featured": false,
+  "name": {
+    "ro": "Negatoscop Kowolux X3",
+    "hu": "Kowolux X3 negatoszkóp",
+    "en": "Kowolux X3 film viewer"
+  },
+  "slug": {
+    "ro": "negatoscop-kowolux-x3",
+    "hu": "kowolux-x3-negatoszkop",
+    "en": "kowolux-x3-film-viewer"
+  },
+  "category": "rt-viewers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-kowolux-x3-1.jpg"
+  ],
+  "short": {
+    "ro": "Negatoscop Kowolux 3 pentru observarea filmelor radiografice industriale până la dimensiunea de 10X48 cm Date Tehnice : - Iluminare, max: 155,000 cd.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Negatoscop Kowolux 3 pentru observarea filmelor radiografice industriale până la dimensiunea de 10X48 cm<br>Date Tehnice :<br>- Iluminare, max: 155,000 cd. / M<sup>2</sup><br> - Densitate film, max: 4,2 DIN 54116<br> - Vizualizare ecran: 450x80mm pt. filme de 10x48 cm<br> - Alimentare: 230 V AC / 50 Hz<br> - Putere : 2 x 1500 W Halogen<br> - Dimensiuni: 520 x 260 x 150 mm (LxAxÎ)<br> - Greutate: 9.0 kg.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Negatoscop Kowolux X3 1",
+      "url": "https://www.grimascontrol.ro/fisiere/p16qg6el4v1po0kvk167p11clfdi3.pdf"
+    }
+  ],
+  "related": [
+    "negatoscop-kowolux-4-s",
+    "negatoscop-kowolux-x3-power-led",
+    "negatoscop-kowolux-x4-eco-power-led",
+    "negatoscop-kowolux-4"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-kowolux-x3-.html"
+}

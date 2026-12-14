@@ -1,0 +1,138 @@
+{
+  "id": "terascope",
+  "order": 2480,
+  "featured": true,
+  "name": {
+    "ro": "TERASCOPE®",
+    "hu": "TERASCOPE®",
+    "en": "TERASCOPE®"
+  },
+  "slug": {
+    "ro": "terascope",
+    "hu": "terascope",
+    "en": "terascope"
+  },
+  "category": "coating-terahertz",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "metrology"
+  ],
+  "images": [
+    "products/terascope-1.jpg",
+    "products/terascope-2.jpg",
+    "products/terascope-3.jpg",
+    "products/terascope-4.jpg"
+  ],
+  "short": {
+    "ro": "Soluție terahertz automatizată pentru măsurarea fără contact a grosimii acoperirilor organice monostrat și multistrat – pe robot sau în linia de producție.",
+    "hu": "Automatizált terahertz megoldás egy- és többrétegű szerves bevonatok érintésmentes vastagságméréséhez – robotra szerelve vagy gyártósorba integrálva.",
+    "en": "Automated terahertz solution for non-contact thickness measurement of single and multilayer organic coatings – on a robot or in the production line."
+  },
+  "description": {
+    "ro": "<p><strong>Avantaje</strong></p><p>Performanță de măsurare de top pe piață: Lățime de bandă de 6 THz de neegalat pentru cea mai mare precizie și repetabilitate<br> Compensarea vibrațiilor: Rata de eșantionare ridicată unică de 1,6 KHz compensează în mod intrinsec toate vibrațiile nedorite<br> Tehnologie patentată Clean-Trace: Alimentarea cu aer uscat pentru cea mai bună performanță de măsurare și rezultate nealterate<br> Scaner 3D integrat: Senzori de poziționare de înaltă precizie și măsurare a distanței pe diverse geometrii, chiar și pentru suprafețe rotunde și forme complexe de componente<br> Măsurare electro-optică: Lipsa pieselor mecanice în mișcare garantează un timp de funcționare maxim<br> Integrare ușoară: Hardware și software concepute pentru a fi utilizate atât pe robot, cât și în sistemele de control<br> Fiabilitate ridicată: Robustă, cu întreținere redusă și concepută pentru o utilizare neîntreruptă 24/7</p><p><strong>Caracteristici</strong></p><p>Dimensiunea petelor: Ø 1 mm<br> Lățimea de bandă: 0,1 - 6 THz<br> Viteza de achiziție (THz-Tracerat): 1,6 KHz<br> Timpul de măsurare: 3 - 5 s<br> Timp de poziționare: &lt; 1 - 3 s, în funcție de aplicație, cu o precizie de &lt; 0,05 µm<br> Domeniu de măsurare: 10 μm până la mai mulți milimetri<br> Număr de straturi: Până la 7<br> Distanța de măsurare: 7 cm<br> Precizie: &lt; 1 μm sau 1 % din grosimea stratului, în funcție de aplicație<br> Repetabilitate: &lt; 0,1 μm, în funcție de aplicație</p><p><strong>Aplicații</strong></p><p>Tehnologia terahertz deschide un domeniu larg de aplicații în tehnologia de măsurare industrială. Ce o face atât de versatilă? Undele terahertziene sunt capabile să traverseze toate materialele organice, cum ar fi plasticul, lemnul, ceramica, vopselele și multe altele, indiferent de materialul de bază - și fac acest lucru într-un mod nedistructiv și fără contact. Prin urmare, tehnologia terahertz poate fi utilizată pentru a măsura sisteme cu un singur strat și cu mai multe straturi pentru o mare varietate de aplicații în diverse industrii. De la măsurarea grosimii stratului de acoperire până la analiza materialelor - avem soluția pentru sarcina dumneavoastră de măsurare.</p><p><strong>1. Automotive</strong></p><ul><li>Măsurarea grosimii stratului de acoperire a sistemelor cu unul sau mai multe straturi</li><li>Vopsea și lac pe orice substrat, cum ar fi metal, plastic, carbon etc., piese exterioare, cum ar fi spoilere și bare de protecție, cu substrat din plastic/carbon, piese interioare, cum ar fi airbag-uri, piese compozite din plastic, straturi de suspensie, țesături/organice pe piese compozite din plastic, piese accesorii, de ex. folii de baterii, plăci bipolare ale pilelor de combustie și altele</li><li>Măsurarea grosimii stratului de acoperire, inclusiv transmisie și reflexie radar</li><li>Piese exterioare din plastic, de exemplu, bare de protecție</li></ul><p><strong>2. Industria aerospațială</strong></p><ul><li>Măsurarea grosimii stratului de acoperire a sistemelor cu un singur strat sau cu mai multe straturi</li><li>Acoperiri pe orice substrat pe o mare varietate de piese de aeronave</li><li>Detectarea defectelor invizibile și a coroziunii ascunse</li><li>Materiale compozite, diverse piese metalice și componente critice, aripi, fuselaj pe materiale compozite din fibră de carbon, acoperiri de barieră termică în paletele de turbină și altele</li></ul><p><strong>3. Semiconductori</strong></p><ul><li>Testarea proprietăților materialelor și controlul calității</li><li>Conductibilitatea plăcii, rezistența foii, mobilitatea purtătorilor de sarcină liberi (2DEG), densitatea purtătorilor de sarcină, indicele de refracție, parametrii dielectrici, ε' ș i ε'', puterea absorbită, caracteristicile de frecvență unică.</li></ul><p><strong>4. Polimeri și extrudare de mase plastice</strong></p><ul><li>Măsurarea acoperirilor în sisteme cu straturi simple sau multiple</li><li>Folii pentru baterii, ambalaje, straturi funcționale, cum ar fi EVOH, coextruziune, de exemplu, pardoseli și filme, plăci bipolare ale pilelor de combustie și altele.</li><li>Depistarea defectelor invizibile ca parte a măsurilor de control al calității</li><li>Piese din plastic, polimeri și materiale compozite pentru componente critice din punct de vedere funcțional și al siguranței în toate industriile</li></ul><p><strong>5. Mediu</strong></p><ul><li>Măsurarea grosimii stratului de acoperire a sistemelor cu un singur strat sau cu mai multe straturi</li><li>Plăci bipolare ale pilelor de combustie, foliilor de baterii, fotovoltaice, ambalaje și altele</li><li>Identificarea defectelor ascunse și verificarea calității</li><li>Turbine eoliene, energie fotovoltaică și altele</li></ul><p><strong>6. Material</strong></p><ul><li>Măsurarea grosimii atât pentru acoperiri cu un singur strat, cât și pentru acoperiri multistrat</li><li>Protecții diamantate ca și carbon (DLC) împotriva uzurii , ambalaje, cerneală specială pe hârtie, de exemplu pentru tipărirea banilor, cerneluri și lacuri pe hârtie și pe tablă și altele.</li><li>Inspecția trăsăturilor materialelor și monitorizarea calității</li><li>Conductanța plăcii, rezistența foii, mobilitatea purtătorilor de sarcină liberi (2DEG), densitatea purtătorilor de sarcină, indicele de refracție, parametrii dielectrici, ε' și ε'', puterea absorbită, caracteristici de frecvență unică pentru aplicații precum materialele 2D, de ex. semiconductori, grafene, fotovoltaice, cerneală specială pe hârtie, vopsele și lacuri pe hârtie și pe tablă și altele</li></ul><p><strong>7. Ceramice</strong></p><ul><li>Măsurarea acoperirilor în sisteme cu straturi simple sau multiple</li><li>Ceramică pe ceramică, de exemplu, smalț în sectorul sanitar, ceramică pe metal, de exemplu, acoperiri de barieră termică în paletele turbinelor</li><li>Detectarea defectelor invizibile și controlul calității</li><li>Ceramică pe ceramică, de exemplu, email în sectorul sanitar, ceramică pe metal, de exemplu, acoperiri de barieră termică în paletele turbinelor</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Lățime de bandă de 6 THz",
+      "Rată de eșantionare de 1,6 kHz – compensează vibrațiile",
+      "Tehnologie patentată Clean-Trace (aer uscat)",
+      "Scaner 3D integrat pentru geometrii complexe",
+      "Funcționare 24/7, fără piese mecanice în mișcare"
+    ],
+    "hu": [
+      "6 THz sávszélesség",
+      "1,6 kHz mintavétel – kompenzálja a rezgéseket",
+      "Szabadalmaztatott Clean-Trace technológia (száraz levegő)",
+      "Integrált 3D szkenner összetett geometriákhoz",
+      "24/7 üzem, mozgó mechanikus alkatrészek nélkül"
+    ],
+    "en": [
+      "6 THz bandwidth",
+      "1.6 kHz sampling rate – compensates vibration",
+      "Patented Clean-Trace technology (dry air)",
+      "Integrated 3D scanner for complex geometries",
+      "24/7 operation with no moving mechanical parts"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Industria auto – sisteme de vopsea",
+      "Materiale plastice, lemn, ceramică",
+      "Analiza materialelor"
+    ],
+    "hu": [
+      "Autóipar – festékrendszerek",
+      "Műanyag, fa, kerámia",
+      "Anyagelemzés"
+    ],
+    "en": [
+      "Automotive paint systems",
+      "Plastics, wood, ceramics",
+      "Material analysis"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Dimensiune spot",
+        "hu": "Mérőfolt",
+        "en": "Spot size"
+      },
+      "value": {
+        "ro": "Ø 1 mm"
+      }
+    },
+    {
+      "label": {
+        "ro": "Lățime de bandă",
+        "hu": "Sávszélesség",
+        "en": "Bandwidth"
+      },
+      "value": {
+        "ro": "0,1 – 6 THz"
+      }
+    },
+    {
+      "label": {
+        "ro": "Rată de achiziție",
+        "hu": "Mintavételi sebesség",
+        "en": "Acquisition rate"
+      },
+      "value": {
+        "ro": "1,6 kHz"
+      }
+    },
+    {
+      "label": {
+        "ro": "Timp de măsurare",
+        "hu": "Mérési idő",
+        "en": "Measuring time"
+      },
+      "value": {
+        "ro": "3 – 5 s"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "TERASCOPE® 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Brochure_Terascope_922-050_en_PRINT-1705485659.pdf"
+    },
+    {
+      "title": "TERASCOPE® 2",
+      "url": "https://www.grimascontrol.ro/fisiere/Exhibition-Wall_Terascope-288cmx250cm-en-1705485710.pdf"
+    }
+  ],
+  "related": [
+    "tera-suite"
+  ],
+  "source": "https://www.grimascontrol.ro/terascope%C2%AE.html"
+}

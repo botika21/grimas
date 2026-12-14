@@ -1,0 +1,55 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv",
+  "order": 200,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete Sonagage IV",
+    "hu": "Sonagage IV ultrahangos falvastagságmérő",
+    "en": "Sonagage IV ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv",
+    "hu": "sonagage-iv-ultrahangos-falvastagsagmero",
+    "en": "sonagage-iv-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv-1.jpg"
+  ],
+  "short": {
+    "ro": "Sonagage IV este ideal pentru operatorul care testează câteva materiale diferite în mod regulat și conține 8 viteze de materiale comune și două viteze, pe care utilizatorul le poate seta cu ajutorul unui…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Sonagage IV</strong> este ideal pentru operatorul care testează câteva materiale diferite în mod regulat și conține 8 viteze de materiale comune și două viteze, pe care utilizatorul le poate seta cu ajutorul unui program simplu.</p><p><strong>Sonagage IV specificații</strong></p><ul><li>Greutate: 230 g cu baterii</li><li>Dimensiune: 50w x 127 hx 31.8d mm</li><li>Temperatura de operare: -20 °C la 50 °C</li><li>Temperatura suprafața: -20 °C până la 537 °C</li><li>Tip baterie: 2 x AA alcaline</li><li>Baterie: Funcționare 200 ore (40 ore cu lumină de fundal)</li><li>Afișare: 128 x 64 LCD monocrom</li></ul><p><strong>Domeniu de măsura</strong></p><p>Gama de ansamblu: Măsuri de la 0.20 la 508 mm .</p><p>În funcție de material, temperatura și selecție traductor.</p><p>Rezoluție: 0,01 mm (0,001 inch)</p><p>Lățime de bandă: 0.5 - 20 MHz</p><p>Rata de măsurare: 4/sec</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete Sonagage IV 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-microgage-iii",
+    "aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max",
+    "aparate-ultrasonice-teletest-focus",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv.html"
+}

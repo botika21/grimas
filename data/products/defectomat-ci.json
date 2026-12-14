@@ -1,0 +1,45 @@
+{
+  "id": "defectomat-ci",
+  "order": 670,
+  "featured": false,
+  "name": {
+    "ro": "DEFECTOMAT CI",
+    "hu": "DEFECTOMAT CI",
+    "en": "DEFECTOMAT CI"
+  },
+  "slug": {
+    "ro": "defectomat-ci",
+    "hu": "defectomat-ci",
+    "en": "defectomat-ci"
+  },
+  "category": "et-defectomat",
+  "brand": "foerster",
+  "industries": [],
+  "images": [
+    "products/defectomat-ci-1.jpg"
+  ],
+  "short": {
+    "ro": "Unul dintre cele mai populare instrumente de testare a curenților turbionari din lume, cu un design compact de neegalat.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Unul dintre cele mai populare instrumente de testare a curenților turbionari din lume, cu un design compact de neegalat. DEFECTOMAT CI dispune de o unitate de operare, precum și de o operare ușoară „Turn and Push”. Echipamentul electronic de evaluare vine, de asemenea, cu două canale de măsurare opționale, complet operaționale. De asemenea, are o setare de urmărire a filtrului, frecvențe de excitare de la 1 la 1.000 kHz și o funcție de analiză a semnalului sectorial.</p><p>Analiză completă opțională pe 2 canale, Diff/Abs, Diff/Diff, Diff/Ferromat<br> 12 frecvențe de excitare de la 1 la 1.000 kHz<br> Urmărirea filtrului în funcție de viteza de testare<br> Marcaj de precizie în locația exactă<br> Analiza semnalului sectorial cu 2 niveluri de declanșare<br> Ieșire analogică<br> Tehnologie informatică de ultimă generație<br> Integrare completă în rețea<br> Rapid și ușor cu „Turn and Push”<br> Nivel de operare protejat prin parolă<br> Afișaj color clar<br> Vizualizarea procesului de testare<br> Afișarea continuă a parametrilor cheie de testare</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "DEFECTOMAT CI 1",
+      "url": "https://www.grimascontrol.ro/fisiere/FOERSTER_DEFECTOMAT_CI_EN_2018-1727083257.pdf"
+    }
+  ],
+  "related": [
+    "defectomat-di",
+    "defectomat-da"
+  ],
+  "source": "https://www.grimascontrol.ro/defectomat-ci.html"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+  "order": 1780,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea grosimii de strat cu Fischer MP0R-Series",
+    "hu": "Fischer MP0R-Series rétegvastagság-mérő",
+    "en": "Fischer MP0R-Series coating thickness gauge"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+    "hu": "fischer-mp0r-series-retegvastagsag-mero",
+    "en": "fischer-mp0r-series-coating-thickness-gauge"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-series-1.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-series-2.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-series-3.jpg",
+    "products/masurarea-grosimii-de-strat-cu-fischer-mp0r-series-4.jpg"
+  ],
+  "short": {
+    "ro": "Fischer MP0R-Series Instrument compact pentru măsurarea grosimii de strat acoperitor cu interfață PC, simplu, rapid și nedistructive pe aproape toate suprafetele metalice.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><em><strong>Fischer MP0R-Series </strong></em></p><p>Instrument compact pentru măsurarea grosimii de strat acoperitor cu interfață PC, simplu, rapid și nedistructive pe aproape toate suprafetele metalice.<ul><li>Tipuri constructive :</li></ul><strong>PERMASCOPE® MP0R</strong></p><p>Pentru măsurarea acoperirilor metalice, non-feromagnetice ca de exemplu : crom, cupru, zinc, precum și vopsea, lac, email sau material plastic pe oțel și fier. (Măsurare prin metoda magneto-inductiva în conformitate cu ISO 2178, ASTM D709). Acest instrument este deosebit de potrivit pentru măsurători de acoperiri foarte subțiri, extrem de precise.</p><p><strong>ISOSCOPE® MP0R</strong></p><p>Pentru măsurarea acoperirilor de vopsea, lac sau plastic pe metale non-feromagnetice și acoperiri anodice pe aluminiu. (Măsurarea prin metoda eddy-curent (curenți turbionari) în conformitate cu ISO 2360, ASTM D7091). Acest instrument este deosebit de potrivit pentru măsurători extrem de precise pe acoperiri foarte subțiri.</p><p><strong>DUALSCOPE® MP0R</strong></p>Bazat pe recunoașterea automată a materialului din substrat și combinarea celor două metode de măsurare (magneto-inductiva și curenți turbionari în conformitate cu ISO 2178, ASTM D7091 și ISO 2360), acest instrument universal poate fi folosit pentru a măsura numeroase acoperiri atât pe oțel/fier, metale non-feromagnetice cat și pe suport non-conductor.<br><strong>Caracteristici :</strong><br><ul><li>Operațiune rapidă cu o singură mână: Pur și simplu pune instrumentul și se citeste valoarea măsurată;</li><li>Ecran de afișare cu navigarea prin meniuri și rotire automat, indiferent de poziția dumneavoastră;</li><li>Instrument cu sondă integrată pentru o manevrare ușoară;</li><li>Precizie și repetabilitate excelenta;</li><li>Semnal acustic și optic a unei capturi de măsurare;</li><li>Evaluarea statistică la simplă apăsare a unui buton: valoarea medie aritmetică; deviația standard a valorilor măsurate, valorile min. și max. ale unei serii de măsurari;</li><li>Limite de toleranță pentru valori superioare și inferioare, memorie pentru max. 10.000 de citiri</li><li>Livrare cu software-ul PC FISCHER DataCenter cu următoarele funcționalități: Transferul și arhivarea datelor măsurate, evaluări statistice și grafice complete, crearea și imprimarea rapoartelor de inspecție;</li><li>Măsurare mod acc. standard IMO PSPC , \"Performance Standard for Protective Coatings\" ,a \"Organizației Maritime Internaționale\" , conf. standardelor SSPC-PA2 a \"Society for Protective Coatings\".</li></ul><strong>Domenii tipice de aplicare :</strong><ul><li>Acoperiri de protectie,</li><li>Productia de vopseluri,</li><li>Industria navală,</li><li>Întreținerea clădirilor și posurilor.</li><li>Vopsitorii</li><li>Galvanizare</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masurarea grosimii de strat cu Fischer MP0R-Series 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-pentru-masurarea-grosimii-de-strat-fischer-mp0r-series-.pdf"
+    }
+  ],
+  "related": [
+    "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350",
+    "masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold",
+    "aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2",
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-cu-fischer-mp0r-series-.html"
+}

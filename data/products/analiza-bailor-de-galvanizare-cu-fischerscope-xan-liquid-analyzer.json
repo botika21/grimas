@@ -1,0 +1,116 @@
+{
+  "id": "analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer",
+  "order": 50,
+  "featured": true,
+  "name": {
+    "ro": "FISCHERSCOPE® XAN® LIQUID ANALYZER – analiza băilor de galvanizare",
+    "hu": "FISCHERSCOPE® XAN® LIQUID ANALYZER – galvánfürdők elemzése",
+    "en": "FISCHERSCOPE® XAN® LIQUID ANALYZER – electroplating bath analysis"
+  },
+  "slug": {
+    "ro": "fischerscope-xan-liquid-analyzer-analiza-bailor-de-galvanizare",
+    "hu": "fischerscope-xan-liquid-analyzer-galvanfurdok-elemzese",
+    "en": "fischerscope-xan-liquid-analyzer-electroplating-bath-analysis"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis"
+  ],
+  "images": [
+    "products/analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer-1.jpg"
+  ],
+  "short": {
+    "ro": "Analizor XRF în linie, complet automat, pentru monitorizarea continuă a concentrației de metale în până la patru băi de galvanizare.",
+    "hu": "Teljesen automatikus, in-line XRF analizátor akár négy galvánfürdő fémkoncentrációjának folyamatos felügyeletére.",
+    "en": "Fully automatic in-line XRF analyser for continuous monitoring of metal concentration in up to four electroplating baths."
+  },
+  "description": {
+    "ro": "<p><strong>FISCHERSCOPE® XAN® LIQUID ANALYZER</strong></p><p><strong>Analiza inovatoare XRF în linie a soluției pentru concentrația de metale în băile de galvanizare</strong></p><p>Cu cea mai recentă inovație în materie de instrumente, FISCHERSCOPE® XAN® LIQUID ANALYZER, Helmut Fischer Group stabilește un nou standard în analiza concentrațiilor de metale în băile de galvanizare.</p><p>Băile de galvanizare sunt supuse fluctuațiilor de proces care au o influență considerabilă asupra comportamentului de depunere și a grosimii stratului de acoperire rezultat. Tocmai aici intervine expertul în tehnologie de măsurare Helmut Fischer. Noul dispozitiv de măsurare în linie se bazează pe metoda fluorescenței cu raze X (XRF) și permite analiza complet automată și continuă a concentrației de metale din până la patru băi de galvanizare, cu cea mai mare precizie de măsurare unică pe piață.</p><p>Inima analizorului FISCHERSCOPE® XAN® LIQUID ANALYZER este celula de măsurare a fluxului extrem de dezvoltată. Datorită designului său inovator și a materialelor durabile, aceasta necesită o întreținere deosebit de redusă. Datorită proceselor complet automate de clătire preventivă, curățare și calibrare, nu trebuie să fie înlocuită*, ceea ce reprezintă un avantaj clar față de alte sisteme și metode de măsurare. Celula de măsurare atinge o durată de viață remarcabilă de până la un an*, cu intrări și ieșiri separate, simplificând considerabil alimentarea băii și prevenind contaminarea încrucișată.</p><p><em> \"Cu FISCHERSCOPE® XAN® LIQUID ANALYZER, stabilim noi standarde în controlul proceselor bazate pe XRF pentru industria de galvanizare. Clienții pot acum să își monitorizeze și să își optimizeze băile în mod continuu și fiabil, fără a mai fi nevoiți să se bazeze pe analize chimice umede sau pe verificări manuale prin sondaj. Acest lucru nu numai că economisește timp și bani, dar contribuie, de asemenea, la utilizarea durabilă a consumabilelor - și crește semnificativ calitatea și siguranța acoperirilor\"</em>, explică Dr. Martin Leibfritz, CEO al Helmut Fischer Group.</p><p>Nu contează dacă este vorba de zinc, nichel, zinc/nichel, aur, crom, paladiu, rodiu sau alte soluții. Rezultatele măsurătorilor sunt furnizate și documentate în timp real, astfel încât să poată fi utilizate pentru controlul băii fără ocolișuri.</p><p>Noul dispozitiv cu un afișaj tactil intuitiv poate fi utilizat atât ca un simplu dispozitiv de măsurare în linie, cât și ca un sistem complex de măsurare în linie cu mai multe canale, cu integrare completă într-un sistem local de control al producției (MES). Acesta are o interfață fieldbus care permite conectarea la sisteme de control de nivel superior. Toate acestea și multe alte caracteristici inteligente asigură de acum înainte o fiabilitate mai mare a procesului, o calitate mai bună a acoperirii și costuri reduse în industrie. Astfel, noul FISCHERSCOPE® XAN® LIQUID ANALYZER este completarea perfectă pentru instrumentele de bancă FISCHERSCOPE® X-RAY de top, cu care se pot măsura cu mare precizie straturile de componente după acoperirea în baie.</p><p>Pentru mai multe informații, vă rugăm să descarcati Fisa tehnica a echipamentului <strong>FISCHERSCOPE® XAN® LIQUID ANALYZER</strong></p><p>* În cadrul unui test efectuat în condiții controlate de laborator cu o soluție tipică de zinc-nichel, s-a obținut o durată de viață a celulei de măsurare de peste un an. Durata de viață poate varia și depinde în mod individual de frecvența ciclurilor de clătire și curățare, de compoziția băilor de acoperire și de temperaturile acestora, precum și de condițiile ambientale.</p><p>Pentru mai multe informații, vă rugăm să vizitați: <strong>FISCHERSCOPE® XAN® LIQUID ANALYZER</strong></p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Celulă de măsurare a fluxului cu întreținere redusă",
+      "Clătire, curățare și calibrare complet automate",
+      "Durată de viață a celulei de până la un an*",
+      "Intrări și ieșiri separate – fără contaminare încrucișată"
+    ],
+    "hu": [
+      "Alacsony karbantartásigényű átfolyó mérőcella",
+      "Teljesen automatikus öblítés, tisztítás és kalibrálás",
+      "Akár egyéves cella-élettartam*",
+      "Külön be- és kimenetek – nincs keresztszennyeződés"
+    ],
+    "en": [
+      "Low-maintenance flow measuring cell",
+      "Fully automatic rinsing, cleaning and calibration",
+      "Cell service life of up to one year*",
+      "Separate inlets and outlets – no cross-contamination"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Industria de galvanizare",
+      "Controlul proceselor"
+    ],
+    "hu": [
+      "Galvanizálóipar",
+      "Folyamatszabályozás"
+    ],
+    "en": [
+      "Electroplating industry",
+      "Process control"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Număr de băi",
+        "hu": "Fürdők száma",
+        "en": "Baths"
+      },
+      "value": {
+        "ro": "până la 4",
+        "hu": "legfeljebb 4",
+        "en": "up to 4"
+      }
+    },
+    {
+      "label": {
+        "ro": "Metodă",
+        "hu": "Módszer",
+        "en": "Method"
+      },
+      "value": {
+        "ro": "XRF"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Analiza bailor de galvanizare cu FISCHERSCOPE® XAN® LIQUID ANALYZER 1",
+      "url": "https://www.grimascontrol.ro/fisiere/automated-measurement-solutions-brochure-product-overview-1713868660.pdf"
+    },
+    {
+      "title": "Analiza bailor de galvanizare cu FISCHERSCOPE® XAN® LIQUID ANALYZER 2",
+      "url": "https://www.grimascontrol.ro/fisiere/an42-analysis-of-metallic-content-of-plating-solutions-1713868690.pdf"
+    },
+    {
+      "title": "Analiza bailor de galvanizare cu FISCHERSCOPE® XAN® LIQUID ANALYZER 3",
+      "url": "https://www.grimascontrol.ro/fisiere/an104-xrf-inline-solution-analysis-zinc-nickel-concentration-galvanic-baths-1713868714.pdf"
+    },
+    {
+      "title": "Analiza bailor de galvanizare cu FISCHERSCOPE® XAN® LIQUID ANALYZER 4",
+      "url": "https://www.grimascontrol.ro/fisiere/TDS_XAN-LIQUID-ANALYZER_1010394_en-1764849207.pdf"
+    }
+  ],
+  "related": [
+    "analiza-metalelor-pretioase-cu-fischerscope-xan-220",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-xdv-sdd",
+    "analiza-metalelor-pretioase-cu-fischerscope-xan250",
+    "instrument-pentru-masura-si-analiza-fischerscope-xdal"
+  ],
+  "source": "https://www.grimascontrol.ro/analiza-bailor-de-galvanizare-cu-fischerscope%C2%AE-xan%C2%AE-liquid-analyzer-.html"
+}

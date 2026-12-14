@@ -1,0 +1,48 @@
+{
+  "id": "microscop-digital-weldinspect-4k-inverted",
+  "order": 1940,
+  "featured": false,
+  "name": {
+    "ro": "Microscop digital WELDinspect 4K Inverted",
+    "hu": "WELDinspect 4K Inverted digitális mikroszkóp",
+    "en": "WELDinspect 4K Inverted digital microscope"
+  },
+  "slug": {
+    "ro": "microscop-digital-weldinspect-4k-inverted",
+    "hu": "weldinspect-4k-inverted-digitalis-mikroszkop",
+    "en": "weldinspect-4k-inverted-digital-microscope"
+  },
+  "category": "microscopes-inspectis",
+  "brand": "inspectis",
+  "industries": [
+    "materials-analysis",
+    "research-development"
+  ],
+  "images": [
+    "products/microscop-digital-weldinspect-4k-inverted-1.jpg"
+  ],
+  "short": {
+    "ro": "WELDinspect, 4K Digital Inverted Microscope System Sistem optic 4K de înaltă rezoluție WELDinspect este un sistem optic 4K inversat, ergonomic, echipat cu zoom motorizat 26:1 și funcție de autofocus precis…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>WELDinspect, 4K Digital Inverted Microscope System</h3><p>Sistem optic 4K de înaltă rezoluție</p><p>WELDinspect este un sistem optic 4K inversat, ergonomic, echipat cu zoom motorizat 26:1 și funcție de autofocus precis, conceput pentru analiza, măsurarea și documentarea exactă a cordoanelor de sudură, cu un efort minim din partea operatorului.</p><p>Conceput pentru utilizare simplă și eficientă</p><p>Porniți sistemul WELDinspect, deschideți software-ul INSPECTIS© sau Nikon Metrology NIS-Elements și poziționați proba pregătită pe dispozitiv. Microscopul inversat, precalibrat din fabrică, asigură o imagine clară și uniform iluminată, pregătită pentru analiză și efectuarea imediată a măsurătorilor.</p><p>Software dedicat pentru măsurarea cordoanelor de sudură</p><p>Sistemul este disponibil împreună cu puternicul și flexibilul software Nikon Metrology NIS-Elements, care oferă un proces de măsurare intuitiv și eficient. Acesta include măsurători secvențiale, șabloane predefinite pentru diferite tipuri de cordoane de sudură și instrucțiuni pas cu pas, facilitând analiza standardizată și documentarea rezultatelor.</p><p>Detalii sistem</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Microscop Digital WELDinspect 4K Inverted 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Inverted%20Microscope%20for%20Weld%20Analysis-1789985645.pdf"
+    }
+  ],
+  "related": [
+    "microscop-digital-u50s-4k-60fps",
+    "microscop-premium-bga-solder-joints-inspection"
+  ],
+  "source": "https://www.grimascontrol.ro/microscop-digital-weldinspect-4k-inverted-.html"
+}

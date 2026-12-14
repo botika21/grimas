@@ -1,0 +1,48 @@
+{
+  "id": "microscop-premium-bga-solder-joints-inspection",
+  "order": 1970,
+  "featured": false,
+  "name": {
+    "ro": "Microscop Premium BGA Solder Joints Inspection",
+    "hu": "Prémium mikroszkóp BGA forrasztási kötések vizsgálatához",
+    "en": "Premium microscope for BGA solder joint inspection"
+  },
+  "slug": {
+    "ro": "microscop-premium-bga-solder-joints-inspection",
+    "hu": "premium-mikroszkop-bga-forrasztasi-kotesek-vizsgalatahoz",
+    "en": "premium-microscope-for-bga-solder-joint-inspection"
+  },
+  "category": "microscopes-inspectis",
+  "brand": "inspectis",
+  "industries": [
+    "materials-analysis",
+    "research-development"
+  ],
+  "images": [
+    "products/microscop-premium-bga-solder-joints-inspection-1.jpg"
+  ],
+  "short": {
+    "ro": "Premium BGA Solder Joints Inspection Sistem optic 4K de înaltă rezoluție WELDinspect este un sistem optic 4K inversat, ergonomic, echipat cu zoom motorizat 26:1 și funcție de autofocus precis, conceput pentru…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Premium BGA Solder Joints Inspection</h3><p>Sistem optic 4K de înaltă rezoluție</p><p>WELDinspect este un sistem optic 4K inversat, ergonomic, echipat cu zoom motorizat 26:1 și funcție de autofocus precis, conceput pentru analiza, măsurarea și documentarea exactă a cordoanelor de sudură, cu un efort minim din partea operatorului.</p><p>Conceput pentru utilizare simplă și eficientă</p><p>Porniți sistemul WELDinspect, deschideți software-ul INSPECTIS© sau Nikon Metrology NIS-Elements și poziționați proba pregătită pe dispozitiv. Microscopul inversat, precalibrat din fabrică, asigură o imagine clară și uniform iluminată, pregătită pentru analiză și efectuarea imediată a măsurătorilor.</p><p>Software dedicat pentru măsurarea cordoanelor de sudură</p><p>Sistemul este disponibil împreună cu puternicul și flexibilul software Nikon Metrology NIS-Elements, care oferă un proces de măsurare intuitiv și eficient. Acesta include măsurători secvențiale, șabloane predefinite pentru diferite tipuri de cordoane de sudură și instrucțiuni pas cu pas, facilitând analiza standardizată și documentarea rezultatelor.</p><p>Detalii sistem</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Microscop Premium BGA Solder Joints Inspection 1",
+      "url": "https://www.grimascontrol.ro/fisiere/BGA%20Solder%20Joints%20Inspection-1789985533.pdf"
+    }
+  ],
+  "related": [
+    "microscop-digital-weldinspect-4k-inverted",
+    "microscop-digital-u50s-4k-60fps"
+  ],
+  "source": "https://www.grimascontrol.ro/microscop-premium-bga-solder-joints-inspection.html"
+}

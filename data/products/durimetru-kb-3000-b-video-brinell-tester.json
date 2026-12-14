@@ -1,0 +1,56 @@
+{
+  "id": "durimetru-kb-3000-b-video-brinell-tester",
+  "order": 920,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru Brinell cu sistem video KB 3000 B",
+    "hu": "KB 3000 B videós Brinell-keménységmérő",
+    "en": "KB 3000 B video Brinell hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-brinell-cu-sistem-video-kb-3000-b",
+    "hu": "kb-3000-b-videos-brinell-kemenysegmero",
+    "en": "kb-3000-b-video-brinell-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "kb",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-kb-3000-b-video-brinell-tester-1.jpg"
+  ],
+  "short": {
+    "ro": "Durimetrele Brinell și Vickers sunt concepute pentru a îndeplini toate standardele internaționale. Sarcina de încercare variază de la 5 până la 3000 kg.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Durimetrele Brinell și Vickers sunt concepute pentru a îndeplini toate standardele internaționale. Sarcina de încercare variază de la 5 până la 3000 kg.</p><ul><li>Brinell și Vickers conform conform DIN EN ISO, ASTM și colab.</li><li>Evaluare optică automată</li><li>Încărcare automată, motorizată</li><li>Obiective 4x:<br> - obiectiv fix 1:1: rezoluție 2,8μm<br> - zoom digital 1:2: rezoluție 1,4μm<br> - zoom digital 1:4: rezoluție 0,7μm</li><li>Dimensiuni:<br> Grosime: 250 mm<br> Înălțime testare maximă: 350 mm <br> Greutate netă: 418 kg<br> Dimensiuni H x W x D: 1290 x 900 x 921 mm<br> Sursă de alimentare: 230 VAC, 3A</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru KB 3000 B Video Brinell Tester 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-kb-3000-b-video-brinell-tester.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-fix-de-banc-ernst-nr3d",
+    "durimetru-automat-ernst-eagle-3000",
+    "durimetru-fix-de-banc-ernst-at130-d",
+    "durimetru-automat-ernst-twin"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-kb-3000-b-video-brinell-tester.html"
+}

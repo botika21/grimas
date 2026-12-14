@@ -1,0 +1,60 @@
+{
+  "id": "masina-de-slefuit-si-polisat-automata-accura-102",
+  "order": 1680,
+  "featured": false,
+  "name": {
+    "ro": "Mașină automată de șlefuit și lustruit ACCURA 102",
+    "hu": "ACCURA 102 automata csiszoló-polírozó gép",
+    "en": "ACCURA 102 automatic grinding & polishing machine"
+  },
+  "slug": {
+    "ro": "masina-automata-de-slefuit-si-lustruit-accura-102",
+    "hu": "accura-102-automata-csiszolo-polirozo-gep",
+    "en": "accura-102-automatic-grinding-and-polishing-machine"
+  },
+  "category": "sample-prep-grinding",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "mineralogy",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-slefuit-si-polisat-automata-accura-102-1.jpg",
+    "products/masina-de-slefuit-si-polisat-automata-accura-102-2.jpg",
+    "products/masina-de-slefuit-si-polisat-automata-accura-102-3.jpg"
+  ],
+  "short": {
+    "ro": "Sistem de pregătire a probei ce prezintă o structura solida pe două coloane, pentru obținerea unor suprafețe superioare, ce poate fi integrate într-o varietate foarte mare de aplicații, atât de șlefuire…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Sistem de pregătire a probei ce prezintă o structura solida pe două coloane, pentru obținerea unor suprafețe superioare, ce poate fi integrate într-o varietate foarte mare de aplicații, atât de șlefuire grosiera, dar și de polisare finala. Discurile de șlefuire/polisare ce pot fi utilizate pe echipament sunt de diametru 250/300mm. Accura 102 este un echipament complet automat, ce poate fi programat cu ajutorul unui ecran tactil HMI cu diagonala de 7”, cu o unitate de control PLC Siemens. Echipat cu un motor de 1.5HP, cu protectie la supraincarcare, platanul are o viteza variabilă de la 50 până la 750 rpm. Datorita structurii sale robuste, motorizarii pe axele Z și X și a sistemului pneumatic de prindere a probelor nu există vibrații în timpul slefuirii/polisarii ceea ce duce la o suprafața finala superioară. Accura 102 are o funcție de curatare și uscare automată a discului, iluminare LED, semnal audio de atentionare și un sistem de schimbare rapidă a probelor indiferent de tipul de forta aplicata pe probe(centrala/individuala).</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de slefuit si polisat automata ACCURA 102 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-slefuit-si-polisat-automata-accura-102.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-polizare-spectral-350",
+    "masina-de-slefuit-forcipol-102-202",
+    "masina-de-slefuit-eloprep-102",
+    "masina-de-polizare-spectral-250"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-slefuit-si-polisat-automata-accura-102.html"
+}

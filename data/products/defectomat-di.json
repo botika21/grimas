@@ -1,0 +1,45 @@
+{
+  "id": "defectomat-di",
+  "order": 690,
+  "featured": false,
+  "name": {
+    "ro": "DEFECTOMAT DI",
+    "hu": "DEFECTOMAT DI",
+    "en": "DEFECTOMAT DI"
+  },
+  "slug": {
+    "ro": "defectomat-di",
+    "hu": "defectomat-di",
+    "en": "defectomat-di"
+  },
+  "category": "et-defectomat",
+  "brand": "foerster",
+  "industries": [],
+  "images": [
+    "products/defectomat-di-1.jpg"
+  ],
+  "short": {
+    "ro": "DEFECTOMAT DI are aceleași caracteristici complete ca DEFECTOMAT CI mai puțin unitatea de operare integrată.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>DEFECTOMAT DI are aceleași caracteristici complete ca DEFECTOMAT CI mai puțin unitatea de operare integrată. Un computer extern conectat prin Ethernet efectuează toate sarcinile de operare, administrare și arhivare. Designul înșelător de simplu al modulului ascunde o multitudine de funcții care facilitează utilizarea sistemului electronic în aproape orice mediu de producție.</p><p><strong>Avantaje:</strong><br> Analiză completă opțională pe 2 canale, Diff/Abs, Diff/Diff, Diff/Ferromat<br> 12 frecvențe de la 1 la 1.000 kHz<br> Marcaj de precizie în locația exactă<br> Analiza semnalului sectorial cu 2 niveluri de declanșare<br> Tehnologie informatică de ultimă generație<br> Integrare completă în rețea<br> Setări controlate de la distanță</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "DEFECTOMAT DI 1",
+      "url": "https://www.grimascontrol.ro/fisiere/FOERSTER_DEFECTOMAT_DI_EN-1726829420.pdf"
+    }
+  ],
+  "related": [
+    "defectomat-ci",
+    "defectomat-da"
+  ],
+  "source": "https://www.grimascontrol.ro/defectomat-di.html"
+}

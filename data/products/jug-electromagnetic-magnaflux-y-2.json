@@ -1,0 +1,57 @@
+{
+  "id": "jug-electromagnetic-magnaflux-y-2",
+  "order": 1240,
+  "featured": false,
+  "name": {
+    "ro": "Jug electromagnetic Magnaflux Y-2",
+    "hu": "Magnaflux Y-2 elektromágneses járom",
+    "en": "Magnaflux Y-2 electromagnetic yoke"
+  },
+  "slug": {
+    "ro": "jug-electromagnetic-magnaflux-y-2",
+    "hu": "magnaflux-y-2-elektromagneses-jarom",
+    "en": "magnaflux-y-2-electromagnetic-yoke"
+  },
+  "category": "mt-yokes",
+  "brand": "magnaflux",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "aerospace",
+    "goods-inspection",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/jug-electromagnetic-magnaflux-y-2-1.jpg",
+    "products/jug-electromagnetic-magnaflux-y-2-2.jpg",
+    "products/jug-electromagnetic-magnaflux-y-2-3.jpg",
+    "products/jug-electromagnetic-magnaflux-y-2-4.jpg"
+  ],
+  "short": {
+    "ro": "Y-2 este un jug electromagnetic cu curent alternativ, proiectat ergonomic pentru a îmbunătăți productivitatea și a reduce oboseala operatorului Este un produs brevetat recent (în 2019) conform…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Y-2 este un jug electromagnetic cu curent alternativ, proiectat ergonomic pentru a îmbunătăți productivitatea și a reduce oboseala operatorului</p><p>Este un produs brevetat recent (în 2019) conform “feedback”-urilor primite de la utiliztori.</p><p><strong>Date Tehnice:</strong></p><p>Cerințe electrice: 220-230V, 50/60 Hz: 2.6 A max (Type F plug with Type G adapter)</p><p>Forma de unda: Curent Alternativ (AC )</p><p>Campul magnetic tangential: &gt; 2kA/m la mijlocul dintre poli</p><p>Forta de ridicare: 4.5 kg (44 N)</p><p>Ciclul de funcționare: 50%, timpul maximde funcționare 90 secunde</p><p>Clasa de protectie (IEC 60259): IP54</p><p>EN/EC: CE / WEEE / RoHS</p><p>Greutate: 2.2 kg (Jugul) 2.8 kg (complet cu cablu de 3,6 m)</p><p>Poli rabatabili cu distanța reglabilă: 6.4 - 27 cm</p><p>Secțiune poli: 25 x 19 mm</p><p>Lungime cablu de alimentare: 3.6 m (detașabil)</p><p>În conformitate cu standardele : • ASME BPVC; • ASTM E709; • ASTM E1444; • ASTM E3024; • ISO 9934; • API 6A; • AWS D1.1</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "JUG ELECTROMAGNETIC MAGNAFLUX Y-2 1",
+      "url": "https://www.grimascontrol.ro/fisiere/jug-electromagnetic-magnaflux-y-2.pdf"
+    },
+    {
+      "title": "JUG ELECTROMAGNETIC MAGNAFLUX Y-2 2",
+      "url": "https://www.grimascontrol.ro/fisiere/jug-electromagnetic-magnaflux-y-21.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/jug-electromagnetic-magnaflux-y-2.html"
+}

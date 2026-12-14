@@ -1,0 +1,46 @@
+{
+  "id": "tera-suite",
+  "order": 2470,
+  "featured": false,
+  "name": {
+    "ro": "Tera Suite®",
+    "hu": "Tera Suite®",
+    "en": "Tera Suite®"
+  },
+  "slug": {
+    "ro": "tera-suite",
+    "hu": "tera-suite",
+    "en": "tera-suite"
+  },
+  "category": "coating-terahertz",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis"
+  ],
+  "images": [
+    "products/tera-suite-1.jpg"
+  ],
+  "short": {
+    "ro": "Nucleul algoritmic al TERASCOPE®. Cu Tera Suite® obțineți o soluție software* eficientă și orientată către utilizator pentru sistemul TERASCOPE® pentru măsurarea grosimii stratului de acoperire și analiza…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Nucleul algoritmic al <strong>TERASCOPE®.</strong></p><p>Cu <strong>Tera Suite®</strong> obțineți o soluție software* eficientă și orientată către utilizator pentru sistemul <strong>TERASCOPE®</strong> pentru măsurarea grosimii stratului de acoperire și analiza materialelor cu ajutorul undelor terahertziene.</p><p>Adaptat la nevoile dumneavoastră, <strong>Tera Suite® </strong>este conceput pentru o manipulare convenabilă a datelor, procese de măsurare automatizate și control complet al datelor.</p><p>De la configurarea unui plan de măsurare individual, adaptat la planul dumneavoastră de tură și monitorizarea măsurătorilor, până la evaluarea și exportul rezultatelor măsurătorilor dumneavoastră - <strong>Tera Suite®</strong> vă garantează întotdeauna, în calitate de utilizator, un sprijin optim.</p><ul><li><strong>Puternic și fiabil.</strong> Efectuează în mod eficient toate calculele în fundal.</li><li><strong>Intuitiv.</strong> Interfața prietenoasă permite un control ușor al întregului sistem de măsurare.</li><li><strong>Gestionarea energiei cu economie de resurse.</strong> Definirea orelor de funcționare și a timpilor de oprire a sistemului de măsurare prin intermediul modului de planificare.</li><li><strong>Afișarea grafică a valorilor măsurate.</strong> Vizualizare detaliată a rezultatelor măsurătorilor și a fiecărui strat în parte</li><li><strong>Manipulare convenabilă a datelor</strong>. Exportul măsurătorilor rezultatelor în toate programele uzuale de evaluare a datelor, statistică și raportare.</li><li><strong>Integrare ușoară</strong>. Compatibil cu TCP/IP sau PROFINET, control de la distanță prin intermediul sistemului dvs. de control al procesului.</li><li><strong>Control complet al datelor.</strong> Toate datele de măsurare procesate sau ca un flux complet de date brute</li><li><strong>Actualizare opțională</strong>. Funcția de determinare a transmisiei și reflexiei radar poate fi achiziționată ca pachet software suplimentar.</li></ul><p><strong>Semnal neprelucrat în timp real :</strong><br> Software-ul afișează în timp real semnalele terahertziene reflectate de fiecare strat în parte. Dacă este necesar, puteți afișa, de asemenea, intensitatea maximă a semnalelor ca referință.</p><p><strong>Spectrul de frecvență detaliat :</strong></p><p>Din semnalul brut, software-ul determină un spectru de frecvență de înaltă rezoluție, din care calculează grosimea stratului sistemului dvs. multistrat în mod fiabil și cu mare precizie.</p><p><strong>Rezultatele măsurătorilor dintr-o singură privire :</strong><br> Valorile măsurate ale grosimii stratului de acoperire pot fi afișate atât individual, cât și sub formă de tabel pentru mai multe puncte de măsurare. În plus, limitele de toleranță pot fi definite în culori. Astfel, aveți întotdeauna o imagine de ansamblu.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Tera Suite® 1",
+      "url": "https://www.grimascontrol.ro/fisiere/terascope-product-brochure-1713785932.pdf"
+    }
+  ],
+  "related": [
+    "terascope"
+  ],
+  "source": "https://www.grimascontrol.ro/tera-suite%C2%AE.html"
+}

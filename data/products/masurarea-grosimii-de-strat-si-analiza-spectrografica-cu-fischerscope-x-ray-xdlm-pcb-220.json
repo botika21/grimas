@@ -1,0 +1,51 @@
+{
+  "id": "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-220",
+  "order": 1820,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea grosimii de strat și analiza spectrografică cu FISCHERSCOPE X-RAY XDLM-PCB 220",
+    "hu": "FISCHERSCOPE X-RAY XDLM-PCB 220 XRF rétegvastagság-mérő és anyagelemző",
+    "en": "FISCHERSCOPE X-RAY XDLM-PCB 220 XRF coating thickness & material analyser"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-220",
+    "hu": "fischerscope-x-ray-xdlm-pcb-220-xrf-retegvastagsag-mero-es-anyagelemzo",
+    "en": "fischerscope-x-ray-xdlm-pcb-220-xrf-coating-thickness-and-material-analyser"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-220-1.jpg"
+  ],
+  "short": {
+    "ro": "Spectrometru cu raze X pentru măsurare și analiza a materialelor: FISCHERSCOPE X-RAY XDLM-PCB 220 Instrument aplicabil universal datorită diafragmelor interschimbabile și a filtrelor primare; Tub de raze X…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Spectrometru cu raze X pentru măsurare și analiza a materialelor: <strong>FISCHERSCOPE X-RAY XDLM-PCB 220</strong></p><p>Instrument aplicabil universal datorită diafragmelor interschimbabile și a filtrelor primare;<br> Tub de raze X Micro-focus și tub proporțional detector de raze X;<br> Masă deplasabilă în axele X/Y programabilă motorizată, deplasare maximă 450 x 300 mm (17,7 x 11,8 în)</p><p><strong>Domenii tipice de aplicare:</strong></p><p>Măsurătorile de acoperiri funcționale în electronică și industria semiconductoare<br> Determinarea compoziției din băi de galvanizare<br> Măsurători automate, de exemplu, în controlul calității</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul",
+    "analiza-metalelor-pretioase-cu-fischerscope-xan250",
+    "spectrometru-pentru-masurare-si-analiza-fischerscope-x-ray-xulm-pcb",
+    "analiza-metalelor-pretioase-cu-fischerscope-xan-220"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-220.html"
+}

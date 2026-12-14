@@ -1,0 +1,43 @@
+{
+  "id": "micrometru-analogic-0-25-mm-set",
+  "order": 1900,
+  "featured": false,
+  "name": {
+    "ro": "Micrometru analogic 0–25 mm (set)",
+    "hu": "Analóg mikrométer, 0–25 mm (készlet)",
+    "en": "Analogue micrometer, 0–25 mm (set)"
+  },
+  "slug": {
+    "ro": "micrometru-analogic-0-25-mm-set",
+    "hu": "analog-mikrometer-0-25-mm-keszlet",
+    "en": "analogue-micrometer-0-25-mm-set"
+  },
+  "category": "micrometers-analog",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/micrometru-analogic-0-25-mm-set-1.jpg",
+    "products/micrometru-analogic-0-25-mm-set-2.jpg"
+  ],
+  "short": {
+    "ro": "Micrometru analogic 0-25 mm se poate comanda și sub forma de set pentru extinderea domeniului de măsura !",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Micrometru analogic 0-25 mm se poate comanda și sub forma de set pentru extinderea domeniului de măsura !</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Micrometru analogic 0-25 mm (set) 1",
+      "url": "https://www.grimascontrol.ro/fisiere/micrometru-analogic-0-25-mm-set.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/micrometru-analogic-0-25-mm-set.html"
+}

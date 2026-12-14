@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import ProductCard from '../components/ProductCard.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { caseStudies, getIndustry, getProduct, tx, type Product } from '../lib/data';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import { caseUrl, type Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const cs = caseStudies.find((c) => c.id === route.id)!;
+const title = tx(cs.title, lang);
+const prods = (cs.products as string[]).map(getProduct).filter(Boolean) as Product[];
+const crumbs = [
+  { name: ui.breadcrumbHome, href: home(lang) },
+  { name: ui.nav.references, href: page(lang, 'references') },
+  { name: title, href: caseUrl(lang, cs) },
+];
+const icons = { problem: 'info', solution: 'wrench', result: 'award' } as const;
+---
+<Base lang={lang} title={title} description={`${ui.references.problem} – ${ui.references.solution} – ${ui.references.result}: ${title}`} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={title} breadcrumbs={crumbs} eyebrow={tx(getIndustry(cs.industry)?.name, lang)}>
+    {cs.placeholder && <p class="mt-4 inline-flex items-center gap-2 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-900 ring-1 ring-amber-200"><span class="badge-todo">TODO</span>{ui.references.template}</p>}
+  </PageHero>
+  <div class="container-page grid grid-cols-1 gap-10 py-12 lg:grid-cols-[1fr_18rem]">
+    <div class="space-y-8">
+      {(['problem', 'solution', 'result'] as const).map((k, i) => (
+        <section class="flex gap-5" aria-labelledby={`cs-${k}`}>
+          <span class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-brand-500"><Icon name={icons[k]} class="size-6" /></span>
+          <div>
+            <p class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">{i + 1} / 3</p>
+            <h2 id={`cs-${k}`} class="text-2xl font-bold">{ui.references[k]}</h2>
+            <p class="mt-2 text-zinc-700">{tx(cs[k], lang)}</p>
+          </div>
+        </section>
+      ))}
+    </div>
+    <aside class="card self-start p-6">
+      <dl class="space-y-4 text-sm">
+        <div><dt class="font-semibold text-ink-900">{ui.references.client}</dt><dd class="mt-1 text-zinc-700">{cs.client}</dd></div>
+        <div><dt class="font-semibold text-ink-900">{ui.references.industry}</dt><dd class="mt-1 text-zinc-700">{tx(getIndustry(cs.industry)?.name, lang)}</dd></div>
+        <div><dt class="font-semibold text-ink-900">{ui.references.logo}</dt><dd class="mt-2 flex h-16 items-center justify-center rounded-lg border-2 border-dashed border-zinc-300 text-xs text-zinc-500">TODO</dd></div>
+      </dl>
+    </aside>
+  </div>
+  {prods.length > 0 && (
+    <section class="container-page border-t border-zinc-200 py-12" aria-labelledby="cs-products">
+      <h2 id="cs-products" class="text-2xl font-bold">{ui.references.products}</h2>
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">{prods.map((p) => <ProductCard p={p} lang={lang} />)}</div>
+    </section>
+  )}
+  <CtaBand lang={lang} />
+</Base>

@@ -1,0 +1,59 @@
+{
+  "id": "consumabile-akasel",
+  "order": 600,
+  "featured": false,
+  "name": {
+    "ro": "Consumabile Akasel",
+    "hu": "Akasel fogyóanyagok",
+    "en": "Akasel consumables"
+  },
+  "slug": {
+    "ro": "consumabile-akasel",
+    "hu": "akasel-fogyoanyagok",
+    "en": "akasel-consumables"
+  },
+  "category": "metallography-consumables",
+  "brand": "akasel",
+  "industries": [
+    "materials-analysis",
+    "forensics",
+    "education",
+    "aerospace",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/consumabile-akasel-1.jpg",
+    "products/consumabile-akasel-2.jpg",
+    "products/consumabile-akasel-3.jpg",
+    "products/consumabile-akasel-4.jpg"
+  ],
+  "short": {
+    "ro": "Întreaga linie de consumabile marca Akasel produse în Danemarca , acoperă în totalitate necesitățile procesului de pregătire a probelor metalografice: debitare, înglobare, șlefuire ți polisare .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Întreaga linie de consumabile marca <strong>Akasel</strong> produse în <strong>Danemarca</strong>, acoperă în totalitate necesitățile procesului de pregătire a probelor metalografice: <strong>debitare, înglobare, șlefuire ți polisare</strong>. Aceste produse satisfac cele mai exigente cerințe și produc rezultate mai mult decât satisfăcătoare cu acuratețe și repetabilitate.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Consumabile Akasel 1",
+      "url": "https://www.grimascontrol.ro/fisiere/consumables-catalogue-2025-web-1737111856.pdf"
+    }
+  ],
+  "related": [
+    "consumabile-metkon"
+  ],
+  "source": "https://www.grimascontrol.ro/consumabile-akasel.html"
+}

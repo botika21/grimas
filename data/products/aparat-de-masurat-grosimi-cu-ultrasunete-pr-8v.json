@@ -1,0 +1,50 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v",
+  "order": 160,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete PR-8V",
+    "hu": "PR-8V ultrahangos falvastagságmérő",
+    "en": "PR-8V ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v",
+    "hu": "pr-8v-ultrahangos-falvastagsagmero",
+    "en": "pr-8v-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-dakota",
+  "brand": "dakota",
+  "industries": [
+    "materials-analysis",
+    "automotive"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v-1.jpg"
+  ],
+  "short": {
+    "ro": "Aparatul de măsurat grosimi cu ultrasunete DAKOTA PR-8V 2.0 este un aparat din gama „RACING” dedicat aplicațiilor industriale și este utilizat în mod obișnuit pentru a măsura grosimea pereților cilindrilor, a…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Aparatul de măsurat grosimi cu ultrasunete DAKOTA PR-8V 2.0 este un aparat din gama „RACING” dedicat aplicațiilor industriale și este utilizat în mod obișnuit pentru a măsura grosimea pereților cilindrilor, a puntilor, a tuburilor, a caroseriei și a parbrizelor.</p><p>Caracteristica pe baza a PR-8V v.20 este ca afișează în timp real în B - Scan o secțiune transversală a suprafeței opuse, oferind operatorilor capacitatea de a vedea conturul suprafeței din spate în cilindri în timpul scanarii.</p><p>Utilizand modul modul Echo-Echo pentru a măsura tuburi și țevi de sasiu cu sau fără vopsea sau alt strat acoperitor. Varietatea de opțiuni de calibrare este doar un exemplu de versatilitate al aparatului PR-8V. Acesta poate stoca până la 64 de setări personalizate,are funcția de scanare rapidă, respectiv alarma.</p><p>Data Logger-ul intern al aparatului PR-8V este de mare ajutor în a salva măsurătorile efectuate, respectiv pentru a trimite fisierele salvate pe calculator în caz de rapoarte.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete PR-8V 1",
+      "url": "https://www.grimascontrol.ro/fisiere/PR8VUweb-1610698360.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-mx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-9",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-px-7"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v.html"
+}

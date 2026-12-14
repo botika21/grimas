@@ -1,0 +1,52 @@
+{
+  "id": "rame-de-developare-kowotest",
+  "order": 2170,
+  "featured": false,
+  "name": {
+    "ro": "Rame de developare Kowotest",
+    "hu": "Kowotest előhívó keretek",
+    "en": "Kowotest processing hangers"
+  },
+  "slug": {
+    "ro": "rame-de-developare-kowotest",
+    "hu": "kowotest-elohivo-keretek",
+    "en": "kowotest-processing-hangers"
+  },
+  "category": "rt-accessories",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/rame-de-developare-kowotest-1.jpg"
+  ],
+  "short": {
+    "ro": "Din oțel inoxidabil, simple - 1 compartiment, cu bară de fixare cu lungimea standard de 46 cm.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Din oțel inoxidabil, simple - 1 compartiment, cu bară de fixare cu lungimea standard de 46 cm.<br> Pentru dimensiunea de film:<br>- 10 x 24 cm<br> - 10 x 48 cm<br>Din oțel inoxidabil, duble - 2 compartiment, cu bară de fixare cu lungimea standard de 46 cm.<br> Pentru dimensiunea de film:<br>- 10 x 24 cm<br> - 10 x 48 cm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "metre-rulete-radiografice-cu-cifre-din-plumb",
+    "indicatori-de-calitate-imagine-cu-fire-duplex-conform-en-462-5",
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1",
+    "casete-din-pvc-inchidere-cu-arici-pentru-filme-radiografice-nif"
+  ],
+  "source": "https://www.grimascontrol.ro/rame-de-developare-kowotest-.html"
+}

@@ -1,0 +1,167 @@
+{
+ "_note": "Course topics come from grimascontrol.ro/cursuri.html. Sessions (dates, location, duration, level, price) are PLACEHOLDERS – flagged with placeholder:true – and must be provided by GrimasControl.",
+ "intro": {
+  "ro": "Organizăm traininguri interne, seminarii și workshop-uri orientate spre practică în domeniul controlului calității.",
+  "hu": "Gyakorlatorientált belső tréningeket, szemináriumokat és workshopokat szervezünk a minőségellenőrzés területén.",
+  "en": "We organise practice-oriented in-house trainings, seminars and workshops in the field of quality control."
+ },
+ "courses": [
+  {
+   "id": "mechanical-testing",
+   "image": "courses/mechanical.jpg",
+   "name": {
+    "ro": "Curs de utilizare a echipamentelor de încercări mecanice",
+    "hu": "Mechanikai anyagvizsgáló berendezések használata",
+    "en": "Using mechanical testing equipment"
+   },
+   "description": {
+    "ro": "Cursul prezintă noțiuni teoretice și practice despre metodele și procedeele de încercare a materialelor și tehnicile de investigare, folosind aparatura și mașinile produse de Hegewald & Peschke. Participanții studiază proprietățile mecanice și comportarea materialelor la diferite solicitări: rezistență, elasticitate, plasticitate, tenacitate, fragilitate, fluaj, relaxare, rezistență la uzură, reziliență, duritate, rezistență la oboseală etc.",
+    "hu": "A képzés elméleti és gyakorlati ismereteket ad az anyagvizsgálati módszerekről és eljárásokról a Hegewald & Peschke berendezésein. A résztvevők megismerik az anyagok mechanikai tulajdonságait és viselkedését különböző igénybevételek mellett: szilárdság, rugalmasság, képlékenység, szívósság, ridegség, kúszás, relaxáció, kopásállóság, ütőmunka, keménység, kifáradás stb.",
+    "en": "The course covers theoretical and practical aspects of material testing methods and procedures using Hegewald & Peschke equipment. Participants study mechanical properties and material behaviour under different loads: strength, elasticity, plasticity, toughness, brittleness, creep, relaxation, wear resistance, impact strength, hardness, fatigue strength and more."
+   },
+   "brand": "hegewald-peschke",
+   "category": "mechanical",
+   "level": "intermediate"
+  },
+  {
+   "id": "xrf-coating",
+   "image": "courses/xrf.jpg",
+   "name": {
+    "ro": "Curs de măsurare a grosimii de strat, analize spectrale și analiza metalelor prețioase cu raze X",
+    "hu": "Rétegvastagság-mérés, spektrális elemzés és nemesfém-vizsgálat röntgenfluoreszcenciával",
+    "en": "Coating thickness measurement, spectral analysis and precious metal testing with X-ray"
+   },
+   "description": {
+    "ro": "TODO: descrierea detaliată a cursului (tematică, echipamente utilizate, cerințe). Pe site-ul original este listat doar titlul cursului.",
+    "hu": "TODO: a képzés részletes leírása (tematika, használt műszerek, előfeltételek). Az eredeti oldalon csak a képzés címe szerepel.",
+    "en": "TODO: detailed course description (syllabus, instruments used, prerequisites). Only the course title is listed on the original site."
+   },
+   "brand": "fischer",
+   "category": "coating",
+   "level": "beginner"
+  },
+  {
+   "id": "metallography",
+   "image": "courses/metallography.jpg",
+   "name": {
+    "ro": "Curs de metalografie",
+    "hu": "Metallográfiai képzés",
+    "en": "Metallography course"
+   },
+   "description": {
+    "ro": "Participanții studiază tehnicile de prelevare și pregătire a eșantioanelor – secționare, înglobare, șlefuire și lustruire – lucrând cu echipamente METKON: mașini de secționat, prese de înglobare, mașini automate de șlefuit/lustruit, precum și analiza la microscop a probelor. La final, participanții au o privire de ansamblu asupra echipamentelor și consumabilelor folosite în laboratoarele de metalografie din industrie.",
+    "hu": "A résztvevők megismerik a mintavétel és mintaelőkészítés technikáit – darabolás, beágyazás, csiszolás és polírozás – METKON berendezéseken (darabológépek, beágyazó prések, automata csiszoló-polírozó gépek), valamint a minták mikroszkópos vizsgálatát. A képzés végére átfogó képet kapnak az ipari metallográfiai laborok eszközeiről és fogyóanyagairól.",
+    "en": "Participants learn sampling and specimen preparation techniques – sectioning, mounting, grinding and polishing – using METKON equipment (cut-off machines, mounting presses, automatic grinding/polishing machines) and microscopic examination of the prepared samples. By the end they have an overview of the equipment and consumables used in industrial metallography labs."
+   },
+   "brand": "metkon",
+   "category": "metallography",
+   "level": "beginner"
+  }
+ ],
+ "sessions": [
+  {
+   "id": "s1",
+   "course": "metallography",
+   "date": "2027-02-17",
+   "endDate": "2027-02-18",
+   "location": {
+    "ro": "Sfântu Gheorghe (TODO)",
+    "hu": "Sepsiszentgyörgy (TODO)",
+    "en": "Sfântu Gheorghe (TODO)"
+   },
+   "duration": {
+    "ro": "2 zile (TODO)",
+    "hu": "2 nap (TODO)",
+    "en": "2 days (TODO)"
+   },
+   "level": "beginner",
+   "seats": "TODO",
+   "placeholder": true
+  },
+  {
+   "id": "s2",
+   "course": "xrf-coating",
+   "date": "2027-03-10",
+   "endDate": "2027-03-10",
+   "location": {
+    "ro": "Sfântu Gheorghe (TODO)",
+    "hu": "Sepsiszentgyörgy (TODO)",
+    "en": "Sfântu Gheorghe (TODO)"
+   },
+   "duration": {
+    "ro": "1 zi (TODO)",
+    "hu": "1 nap (TODO)",
+    "en": "1 day (TODO)"
+   },
+   "level": "beginner",
+   "seats": "TODO",
+   "placeholder": true
+  },
+  {
+   "id": "s3",
+   "course": "mechanical-testing",
+   "date": "2027-04-14",
+   "endDate": "2027-04-15",
+   "location": {
+    "ro": "La sediul clientului (TODO)",
+    "hu": "Az ügyfél telephelyén (TODO)",
+    "en": "At customer site (TODO)"
+   },
+   "duration": {
+    "ro": "2 zile (TODO)",
+    "hu": "2 nap (TODO)",
+    "en": "2 days (TODO)"
+   },
+   "level": "intermediate",
+   "seats": "TODO",
+   "placeholder": true
+  },
+  {
+   "id": "s4",
+   "course": "metallography",
+   "date": "2027-05-19",
+   "endDate": "2027-05-20",
+   "location": {
+    "ro": "Sfântu Gheorghe (TODO)",
+    "hu": "Sepsiszentgyörgy (TODO)",
+    "en": "Sfântu Gheorghe (TODO)"
+   },
+   "duration": {
+    "ro": "2 zile (TODO)",
+    "hu": "2 nap (TODO)",
+    "en": "2 days (TODO)"
+   },
+   "level": "intermediate",
+   "seats": "TODO",
+   "placeholder": true
+  },
+  {
+   "id": "s5",
+   "course": "xrf-coating",
+   "date": "2027-06-09",
+   "endDate": "2027-06-09",
+   "location": {
+    "ro": "Online (TODO)",
+    "hu": "Online (TODO)",
+    "en": "Online (TODO)"
+   },
+   "duration": {
+    "ro": "1 zi (TODO)",
+    "hu": "1 nap (TODO)",
+    "en": "1 day (TODO)"
+   },
+   "level": "advanced",
+   "seats": "TODO",
+   "placeholder": true
+  }
+ ],
+ "kits": {
+  "product": "kit-educational-sonaspection",
+  "image": "courses/kits.jpg",
+  "text": {
+   "ro": "Kituri educaționale Sonaspection pentru examinări cu ultrasunete, radiații penetrante, particule magnetice, lichide penetrante și examinări vizuale – plus un kit demonstrativ pentru toate metodele.",
+   "hu": "Sonaspection oktatási készletek ultrahangos, radiográfiai, mágneses, penetrációs és vizuális vizsgálatokhoz – valamint egy minden módszert bemutató demókészlet.",
+   "en": "Sonaspection educational kits for ultrasonic, radiographic, magnetic particle, penetrant and visual examinations – plus a demonstration kit covering all methods."
+  }
+ }
+}

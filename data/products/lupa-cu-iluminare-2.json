@@ -1,0 +1,47 @@
+{
+  "id": "lupa-cu-iluminare-2",
+  "order": 1330,
+  "featured": false,
+  "name": {
+    "ro": "Lupă cu iluminare (model 2)",
+    "hu": "Megvilágított nagyító (2. modell)",
+    "en": "Illuminated magnifier (model 2)"
+  },
+  "slug": {
+    "ro": "lupa-cu-iluminare-model-2",
+    "hu": "megvilagitott-nagyito-2-modell",
+    "en": "illuminated-magnifier-model-2"
+  },
+  "category": "magnifiers-classic",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/lupa-cu-iluminare-2-1.jpg"
+  ],
+  "short": {
+    "ro": "Lupa clasică cu iluminare - 65x65 mm - cu 6 Led-uri - 2 baterii AAA (nu sunt incluse)",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Lupa clasică cu iluminare</p><p>- 65x65 mm</p><p>- cu 6 Led-uri</p><p>- 2 baterii AAA (nu sunt incluse)</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Lupa cu iluminare 2 1",
+      "url": "https://www.grimascontrol.ro/fisiere/lupa-cu-iluminare-2.pdf"
+    }
+  ],
+  "related": [
+    "lupa-cu-iluminare-1",
+    "lupa-simpla-pentru-inspectie-sau-citit",
+    "lupa-de-precizie-cu-grila-de-masurare-2",
+    "lupa-de-precizie-cu-grila-de-masurare-1"
+  ],
+  "source": "https://www.grimascontrol.ro/lupa-cu-iluminare-2.html"
+}

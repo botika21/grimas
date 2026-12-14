@@ -1,0 +1,42 @@
+{
+  "id": "banc-de-magnetizare",
+  "order": 320,
+  "featured": false,
+  "name": {
+    "ro": "Banc de magnetizare",
+    "hu": "Mágnesező pad",
+    "en": "Magnetizing bench"
+  },
+  "slug": {
+    "ro": "banc-de-magnetizare",
+    "hu": "magnesezo-pad",
+    "en": "magnetizing-bench"
+  },
+  "category": "mt-benches",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/banc-de-magnetizare-1.jpg"
+  ],
+  "short": {
+    "ro": "Bancul magnetic Delta Flux Bancul magnetic este echipat cu dispozitivele necesare pentru a efectua diferitele tipuri de magnetizare tip jug sau bobină dar și cu un sistem manual sau automat de pulverizare a…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Bancul magnetic Delta Flux</p><p>Bancul magnetic este echipat cu dispozitivele necesare pentru a efectua diferitele tipuri de magnetizare tip jug sau bobină dar și cu un sistem manual sau automat de pulverizare a piesei cu lichidul de testare, și instrumentarul digital necesar citirii curenților electrici utilizați la magnetizare; În plus, pentru a permite inspecția vizuală a imperfecțiunilor, stația este înconjurată de o cameră obscură și poate fi echipată cu lămpi cu lumină albă sau cu lămpi UV.</p><p>Bancurile magnetice sunt așadar centre complete pentru testarea suprafeței cu particule magnetice a pieselor de dimensiuni mici și mijlocii în mai multe domenii diferite, ideale pentru efectuarea de examinări rapide oriunde este necesar să se verifice defecte ascunse.</p><p>Pentru piese specifice, de dimesiuni mai mari, pentru sisteme mai automatizate sau pentru nevoi de integrare în linia de productie, este posibilă instalarea unor sisteme complete de inspecție.</p><p>Bancurile de testare sunt echipate cu panoul de control tactil DELTA SCREEN, care permite controlul total al dispozitivului, setarea și stocarea unor serii de parametri și operații. Utilizarea poate fi efectuate cu ușurința de către operator, și este ideal pentru efectuarea de proceduri frecvente și repetate. În plus, panoul DELTA SCREEN permite operatorilor producatorului sa monitorizeze de la distanța echipamentul, pentru asistenta imediata la orice problema tehnica.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Banc de magnetizare 1",
+      "url": "https://www.grimascontrol.ro/fisiere/DF%20M%20B%2050-70-100%20AL%20PBS%20-%20MPI%20Bench%20-%20Rev.222-1679048623.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/banc-de-magnetizare.html"
+}

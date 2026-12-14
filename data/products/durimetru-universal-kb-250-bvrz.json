@@ -1,0 +1,56 @@
+{
+  "id": "durimetru-universal-kb-250-bvrz",
+  "order": 1010,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru universal KB 250 BVRZ",
+    "hu": "KB 250 BVRZ univerzális keménységmérő",
+    "en": "KB 250 BVRZ universal hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-universal-kb-250-bvrz",
+    "hu": "kb-250-bvrz-univerzalis-kemenysegmero",
+    "en": "kb-250-bvrz-universal-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "kb",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-universal-kb-250-bvrz-1.jpg"
+  ],
+  "short": {
+    "ro": "Un proces complet automat de măsurare cu proceduri extrem de prietenoase cu operatorul și o analiza video integrată eficienta (display mare color LCD) ceea ce este un standard în seria KB 250.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Un proces complet automat de măsurare cu proceduri extrem de prietenoase cu operatorul și o analiza video integrată eficienta (display mare color LCD) ceea ce este un standard în seria KB 250. Ca și o caracteristica deosebita evidentiem obiectivul cu zoom 07:01, rezoluție de 0,025 HRC Rockwell, și multe altele.</p><p>Vă rugăm să consultați documentul PDF pentru mai multe informații !</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru universal KB 250 BVRZ 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-universal-kb-250-bvrz.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-fix-de-banc-ernst-nr3d",
+    "durimetru-automat-ernst-eagle-3000",
+    "durimetru-fix-de-banc-ernst-esatest-mtr",
+    "durimetru-automat-ernst-twin"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-universal-kb-250-bvrz.html"
+}

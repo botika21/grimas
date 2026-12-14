@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import Todo from '../components/Todo.astro';
+import MapEmbed from '../components/MapEmbed.astro';
+import FormShell from '../components/forms/FormShell.astro';
+import ContactFields from '../components/forms/ContactFields.astro';
+import Field from '../components/forms/Field.astro';
+import { site, isTodo, tx } from '../lib/data';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+import { localBusiness, abs } from '../lib/seo';
+import { getImage } from 'astro:assets';
+import { asset } from '../lib/images';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const c = site.company;
+const base = Astro.site ?? Astro.url;
+const L = {
+  ro: { intro: 'Suntem aici pentru întrebări despre produse, oferte, service sau calibrare. Scrieți-ne sau sunați-ne.', desc: 'Contact GrimasControl, Sfântu Gheorghe: telefon +40 367 802 852, e-mail info@grimascontrol.ro, Str. Constructorilor nr. 5. Formular de contact, hartă și WhatsApp.', waTodo: 'Numărul WhatsApp trebuie confirmat de GrimasControl.', hoursTodo: 'Programul de lucru urmează să fie completat.' },
+  hu: { intro: 'Termékekkel, ajánlatokkal, szervizzel vagy kalibrálással kapcsolatos kérdéseivel forduljon hozzánk bizalommal.', desc: 'GrimasControl kapcsolat, Sepsiszentgyörgy: telefon +40 367 802 852, e-mail info@grimascontrol.ro, Str. Constructorilor nr. 5. Kapcsolatfelvételi űrlap, térkép és WhatsApp.', waTodo: 'A WhatsApp-számot a GrimasControlnak meg kell erősítenie.', hoursTodo: 'A nyitvatartás pótolandó.' },
+  en: { intro: 'We are here for questions about products, quotations, service or calibration. Write to us or give us a call.', desc: 'Contact GrimasControl, Sfântu Gheorghe: phone +40 367 802 852, email info@grimascontrol.ro, Str. Constructorilor nr. 5. Contact form, map and WhatsApp.', waTodo: 'The WhatsApp number must be confirmed by GrimasControl.', hoursTodo: 'Opening hours to be added.' },
+}[lang];
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.contact, href: page(lang, 'contact') }];
+const subjects = ui.forms.subjects;
+const contactImg = await getImage({ src: asset('site/contact.jpg')!, width: 1200, format: 'jpg' });
+---
+<Base lang={lang} title={ui.nav.contact} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs} jsonLd={[localBusiness(base, lang, abs(base, contactImg.src))]}>
+  <PageHero title={ui.nav.contact} intro={L.intro} breadcrumbs={crumbs} />
+  <div class="container-page grid grid-cols-1 gap-10 py-12 lg:grid-cols-[1fr_1.4fr]">
+    <div class="space-y-6">
+      <section class="card p-6" aria-labelledby="office-title">
+        <h2 id="office-title" class="text-xl font-bold">{c.legalName}</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li class="flex gap-3"><Icon name="pin" class="size-5 shrink-0 text-brand-700" /><span><strong class="block text-ink-900">{ui.contact.office}</strong>{c.office.street}, {c.office.postalCode} {tx(c.office.cityName, lang)}, {c.office.county}, {tx(c.office.countryName, lang)}</span></li>
+          <li class="flex gap-3"><Icon name="phone" class="size-5 shrink-0 text-brand-700" /><span><strong class="block text-ink-900">{ui.contact.phone}</strong><a class="link inline-block py-1" href={`tel:${c.phoneHref}`}>{c.phone}</a></span></li>
+          <li class="flex gap-3"><Icon name="phone" class="size-5 shrink-0 text-brand-700" /><span><strong class="block text-ink-900">{ui.contact.mobile}</strong><a class="link inline-block py-1" href={`tel:${c.mobileHref}`}>{c.mobile}</a></span></li>
+          <li class="flex gap-3"><Icon name="mail" class="size-5 shrink-0 text-brand-700" /><span><strong class="block text-ink-900">{ui.contact.email}</strong><a class="link inline-block py-1" href={`mailto:${c.email}`}>{c.email}</a><br /><a class="link inline-block py-1" href={`mailto:${c.serviceEmail}`}>{c.serviceEmail}</a> <span class="text-zinc-500">(service)</span></span></li>
+          <li class="flex gap-3"><Icon name="calendar" class="size-5 shrink-0 text-brand-700" /><span><strong class="block text-ink-900">{ui.contact.hours}</strong>{isTodo(c.openingHours) ? <span class="text-zinc-600"><span class="badge-todo mr-1">TODO</span>{L.hoursTodo}</span> : c.openingHours}</span></li>
+        </ul>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <a href={`tel:${c.phoneHref}`} class="btn-dark"><Icon name="phone" class="size-4" />{c.phone}</a>
+          <a href={`https://wa.me/${c.whatsapp}`} target="_blank" rel="noopener" class="btn bg-[#13733e] text-white hover:bg-[#0e5c31]">WhatsApp</a>
+        </div>
+        {!c.whatsappConfirmed && <div class="mt-3"><Todo text={L.waTodo} /></div>}
+        <dl class="mt-5 border-t border-zinc-200 pt-4 text-xs text-zinc-600">
+          <div class="flex gap-1"><dt>{ui.contact.reg}:</dt><dd>{c.tradeRegister}</dd></div>
+          <div class="flex gap-1"><dt>{ui.contact.vat}:</dt><dd>{c.vatId}</dd></div>
+        </dl>
+      </section>
+      <MapEmbed lang={lang} query={site.map.query} title={`${c.legalName} – Google Maps`} />
+    </div>
+
+    <section class="card p-6 sm:p-8" aria-labelledby="form-title">
+      <h2 id="form-title" class="text-2xl font-bold">{ui.contact.formTitle}</h2>
+      <FormShell lang={lang} type="question" id="contact-form" submit={ui.forms.submit} prefill class="mt-6">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <Field id="ct-subject" name="subject" label={ui.forms.subject} required>
+            {Object.entries(subjects).map(([v, l]) => <option value={v}>{l}</option>)}
+          </Field>
+          <Field id="ct-product" name="product" label={ui.forms.product} />
+        </div>
+        <div class="mt-4"><ContactFields lang={lang} prefix="ct" /></div>
+        <Field id="ct-message" name="message" label={ui.forms.message} textarea rows={6} required class="mt-4" />
+      </FormShell>
+    </section>
+  </div>
+</Base>

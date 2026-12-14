@@ -1,0 +1,62 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { fmtDate } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import { posts, postUrl, type Route } from '../lib/pages';
+import { BLOG_CATEGORIES } from '../lib/blog';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const list = (await posts()).filter((p) => p.data.lang === lang);
+const cats = Object.entries(BLOG_CATEGORIES).filter(([id]) => list.some((p) => p.data.category === id));
+const L = {
+  ro: { intro: 'Articole practice despre metode de testare, alegerea echipamentelor și bune practici în controlul calității.', desc: 'Bază de cunoștințe GrimasControl: ghiduri despre durimetre, control nedistructiv (PT, MT, UT, RT) și măsurarea grosimii de strat prin XRF.' },
+  hu: { intro: 'Gyakorlati cikkek vizsgálati módszerekről, műszerválasztásról és a minőségellenőrzés jó gyakorlatairól.', desc: 'GrimasControl tudástár: útmutatók keménységmérőkről, roncsolásmentes vizsgálatról (PT, MT, UT, RT) és XRF rétegvastagság-mérésről.' },
+  en: { intro: 'Practical articles on test methods, choosing equipment and good practice in quality control.', desc: 'GrimasControl knowledge base: guides on hardness testers, non-destructive testing (PT, MT, UT, RT) and XRF coating thickness measurement.' },
+}[lang];
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.blog, href: page(lang, 'blog') }];
+---
+<Base lang={lang} title={ui.nav.blog} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={ui.nav.blog} intro={L.intro} breadcrumbs={crumbs} />
+  <section class="container-page py-10" data-blog>
+    <div class="flex flex-wrap gap-2" role="group" aria-label={ui.blog.category}>
+      <button type="button" class="chip" aria-pressed="true" data-blog-filter="">{ui.blog.all}</button>
+      {cats.map(([id, c]) => <button type="button" class="chip" aria-pressed="false" data-blog-filter={id}>{c[lang]}</button>)}
+    </div>
+    <p class="mt-6 rounded-lg bg-amber-50 px-4 py-3 text-sm text-amber-900 ring-1 ring-amber-200"><span class="badge-todo mr-2">TODO</span>{ui.blog.review}</p>
+    <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {list.map((p) => {
+        const cover = asset(p.data.cover);
+        const d = p.data.date.toISOString().slice(0, 10);
+        return (
+          <article class="card group relative flex flex-col overflow-hidden" data-cat={p.data.category}>
+            <div class="aspect-[16/9] bg-white p-4">{cover && <Image src={cover} alt="" width={560} class="h-full w-full object-contain" />}</div>
+            <div class="flex flex-1 flex-col border-t border-zinc-100 p-6">
+              <p class="text-xs text-zinc-600"><span class="font-semibold text-brand-700">{BLOG_CATEGORIES[p.data.category][lang]}</span> · <time datetime={d}>{fmtDate(d, lang)}</time> · {p.data.readingMinutes} {ui.blog.minutes}</p>
+              <h2 class="mt-2 text-xl leading-snug font-bold"><a href={postUrl(p)} class="after:absolute after:inset-0 hover:underline">{p.data.title}</a></h2>
+              <p class="mt-2 text-sm text-zinc-700">{p.data.description}</p>
+              <span class="mt-auto pt-4 text-sm font-semibold">{ui.blog.readMore} →</span>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+  <script>
+    // Category filter (progressive enhancement – all articles are visible without JS)
+    const root = document.querySelector<HTMLElement>('[data-blog]');
+    root?.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-blog-filter]');
+      if (!b) return;
+      const cat = b.dataset.blogFilter;
+      root.querySelectorAll('[data-blog-filter]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      root.querySelectorAll<HTMLElement>('[data-cat]').forEach((a) => (a.hidden = !!cat && a.dataset.cat !== cat));
+    });
+  </script>
+</Base>

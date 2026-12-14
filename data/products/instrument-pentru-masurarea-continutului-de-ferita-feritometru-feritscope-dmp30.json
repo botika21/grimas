@@ -1,0 +1,118 @@
+{
+  "id": "instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30",
+  "order": 10,
+  "featured": true,
+  "name": {
+    "ro": "Feritometru FERITSCOPE® DMP30 – măsurarea conținutului de ferită",
+    "hu": "FERITSCOPE® DMP30 ferittartalom-mérő",
+    "en": "FERITSCOPE® DMP30 ferrite content meter"
+  },
+  "slug": {
+    "ro": "feritometru-feritscope-dmp30-masurarea-continutului-de-ferita",
+    "hu": "feritscope-dmp30-ferittartalom-mero",
+    "en": "feritscope-dmp30-ferrite-content-meter"
+  },
+  "category": "ferrite-instrument",
+  "brand": "fischer",
+  "industries": [],
+  "images": [
+    "products/instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30-1.jpg",
+    "products/instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30-2.jpg",
+    "products/instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30-3.jpg",
+    "products/instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30-4.jpg"
+  ],
+  "short": {
+    "ro": "Instrument portabil robust pentru măsurarea conținutului de ferită în oțelurile austenitice și duplex prin metoda inducției magnetice, cu sonde interschimbabile.",
+    "hu": "Robusztus hordozható műszer ausztenites és duplex acélok ferrittartalmának mérésére mágneses indukciós módszerrel, cserélhető szondákkal.",
+    "en": "Rugged portable instrument for measuring ferrite content in austenitic and duplex steels using magnetic induction, with interchangeable probes."
+  },
+  "description": {
+    "ro": "<p><strong>FERITSCOPE® DMP30</strong><br> Ferrite Content in Austenitic and Duplex Steel<br> Instrument portabil pentru măsurarea continutului de ferita.</p><p><strong>Caracteristici :</strong></p><p>Instrument portabil robust și puternic pentru măsurarea conținutului de ferită în oțelurile austenitice sau duplex prin metoda inducției magnetice cu sonde interschimbabile.</p><p>- Carcasă ergonomică din aluminiu<br> - Rezistent la șocuri, la praf și la apă (IP64)<br> - Operare cu o singură mână prin intermediul a 4 taste pentru o utilizare optimă<br> - Semnal vizual, haptic și acustic pentru valorile limită definite de utilizator pentru anumite valori specifice sau pentru toti parametrii.<br> - Afișaj rotativ, color, cu contrast ridicat, pentru orice unghi de vizualizare<br> - Conector USB-C robust pentru sondă<br> - Interfață USB pentru un transfer de date sigur și rapid<br> - Fantă USB suplimentară în compartimentul bateriei pentru dongle BT pentru transferul de date fără fir<br> - Baterie reîncărcabilă cu litiu, cu o durată de funcționare de până la 24 de ore</p><p>- Navigare intuitivă a meniului</p><p>- Ajutoarele grafice de operare ghidează utilizatorul prin fiecare etapă a procesului<br> - Memorie pentru 250.000 de valori în până la 2.500 de loturi<br> - Suport pentru sonde digitale și sonde F (cu adaptorul opțional DMP-F-PROBE-ADAPTER)<br> - Se pot seta 22 de limbi<br> - Încărcător extern neinclus (disponibil opțional)</p><p>Livrare:<br> - Geantă de transport compactă<br> - Ghid rapid în limba engleză<br> - Cablu de interfață<br> - Baterie reîncărcabilă<br> - Dongle Bluetooth<br> - Curea de transport cu deblocare antipanică</p><p>Sondă inclusă cu instrumentul.</p><p><strong>Măsurarea conținutului de ferită în:</strong></p><ul><li>Oțel Duplex</li><li>Suduri oțel austenitic (tuburi, foi)</li><li>Oțel normal și din aliaj de oțel austenitic sudat cu placare cromata (Cazane, Recipienti, etc.)</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Carcasă ergonomică din aluminiu, IP64",
+      "Operare cu o singură mână (4 taste)",
+      "Afișaj color rotativ cu contrast ridicat",
+      "Semnalizare vizuală, haptică și acustică a limitelor",
+      "USB-C pentru sondă, transfer de date USB/Bluetooth"
+    ],
+    "hu": [
+      "Ergonomikus alumínium ház, IP64",
+      "Egykezes kezelés (4 gomb)",
+      "Elforgatható, nagy kontrasztú színes kijelző",
+      "Vizuális, haptikus és hangjelzés a határértékekre",
+      "USB-C szondacsatlakozó, USB/Bluetooth adatátvitel"
+    ],
+    "en": [
+      "Ergonomic aluminium housing, IP64",
+      "One-hand operation (4 keys)",
+      "Rotating high-contrast colour display",
+      "Visual, haptic and acoustic limit alerts",
+      "USB-C probe connector, USB/Bluetooth data transfer"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Suduri din oțel inoxidabil austenitic și duplex",
+      "Industria petrochimică și energetică",
+      "Construcția de aparate sub presiune"
+    ],
+    "hu": [
+      "Ausztenites és duplex rozsdamentes acél varratok",
+      "Petrolkémia és energetika",
+      "Nyomástartó berendezések gyártása"
+    ],
+    "en": [
+      "Austenitic and duplex stainless steel welds",
+      "Petrochemical and power industries",
+      "Pressure equipment manufacturing"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Grad de protecție",
+        "hu": "Védettség",
+        "en": "Protection"
+      },
+      "value": {
+        "ro": "IP64"
+      }
+    },
+    {
+      "label": {
+        "ro": "Autonomie baterie",
+        "hu": "Akkumulátor-üzemidő",
+        "en": "Battery life"
+      },
+      "value": {
+        "ro": "până la 24 h",
+        "hu": "akár 24 óra",
+        "en": "up to 24 h"
+      }
+    },
+    {
+      "label": {
+        "ro": "Metodă",
+        "hu": "Módszer",
+        "en": "Method"
+      },
+      "value": {
+        "ro": "Inducție magnetică",
+        "hu": "Mágneses indukció",
+        "en": "Magnetic induction"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Instrument pentru masurarea continutului de ferita (Feritometru) FERITSCOPE DMP30 1",
+      "url": "https://www.grimascontrol.ro/fisiere/TDS_FERITSCOPE-DMP30_en_1008124%20(1)-1716209952.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/-instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30.html"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "masurarea-de-acoperiri-foarte-subtiri-organice-betascope",
+  "order": 30,
+  "featured": false,
+  "name": {
+    "ro": "BETASCOPE – măsurarea acoperirilor organice foarte subțiri",
+    "hu": "BETASCOPE – nagyon vékony szerves bevonatok mérése",
+    "en": "BETASCOPE – measuring very thin organic coatings"
+  },
+  "slug": {
+    "ro": "betascope-masurarea-acoperirilor-organice-foarte-subtiri",
+    "hu": "betascope-nagyon-vekony-szerves-bevonatok-merese",
+    "en": "betascope-measuring-very-thin-organic-coatings"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-de-acoperiri-foarte-subtiri-organice-betascope-1.jpg",
+    "products/masurarea-de-acoperiri-foarte-subtiri-organice-betascope-2.jpg",
+    "products/masurarea-de-acoperiri-foarte-subtiri-organice-betascope-3.jpg",
+    "products/masurarea-de-acoperiri-foarte-subtiri-organice-betascope-4.jpg"
+  ],
+  "short": {
+    "ro": "BETASCOPE Modul de măsurare pentru unitatea staționară MMS-PC2 pentru măsurarea grosimii de acoperire, comparând materiale diferite, prin metoda \"beta backscattering\"- retrodifuziei, în special pentru…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>BETASCOPE</strong></p><p>Modul de măsurare pentru unitatea staționară MMS-PC2 pentru măsurarea grosimii de acoperire, comparând materiale diferite, prin metoda \"beta backscattering\"- retrodifuziei, în special pentru măsurarea de acoperiri subțiri, organice. (de exemplu :film foarte fin de ulei)</p><p><strong>Caracteristici:</strong></p><p>Acesta este un modul de testare atasabil prin plug-in în Instrumentul MMS și utilizează metoda beta backscattering.<br> Acesta permite măsurarea grosimii acoperirilor din aproape orice material de pe orice substrat cu condiția sa existe o diferență de cel puțin 5 numere atomice între acoperiri și materialul din substrat.</p><p><strong>Domenii tipice de aplicații:</strong></p><ul><li>Nano-straturi (antiamprenta) pe oțel inoxidabil;</li><li>Acoperiri pe celule solare: CdTe / sticlă;</li><li>În placare în ateliere, pentru măsurarea economică a acoperirilor unice cu sonde de mana;</li><li>În producția și aplicațiile pentru vopsea, pentru a măsura grosimea acoperirilor organice pe substraturi metalice;</li><li>În producție, prelucrare industriala de foi de metal, control de calitate a filmelor de ulei anti-coroziv, acoperiri \"Bonazinc\", etc.</li><li>Folii, țesuturi textile.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-series",
+    "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350",
+    "masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex",
+    "fischerscope-mms-automation"
+  ],
+  "source": "https://www.grimascontrol.ro/-masurarea-de-acoperiri-foarte-subtiri-organice---betascope.html"
+}

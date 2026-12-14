@@ -1,0 +1,61 @@
+{
+  "id": "durimetru-digital-portabil-ernst-esatest-handy",
+  "order": 850,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru digital portabil Ernst Esatest Handy",
+    "hu": "Ernst Esatest Handy hordozható digitális keménységmérő",
+    "en": "Ernst Esatest Handy portable digital hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-digital-portabil-ernst-esatest-handy",
+    "hu": "ernst-esatest-handy-hordozhato-digitalis-kemenysegmero",
+    "en": "ernst-esatest-handy-portable-digital-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-digital-portabil-ernst-esatest-handy-1.jpg",
+    "products/durimetru-digital-portabil-ernst-esatest-handy-2.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru ESATEST HANDY Principiu nou pe bază de măsurare al rezistenței electrice, Sarcina redusă (progresivă de la 9,8 la 98 N (1KP LA 10 KP) Testare VICKERS cu conversie în alte scale.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Durimetru ESATEST HANDY</h3><p>Principiu nou pe bază de măsurare al rezistenței electrice,</p><p>Sarcina redusă (progresivă de la 9,8 la 98 N (1KP LA 10 KP)</p><p>Testare VICKERS cu conversie în alte scale.</p><p>Testarea interioarelor (CU SUPORT SPECIAL)</p><p>Principiul de funcționare: măsurare al rezistenței electrice, patentat ERNST</p><ul><li>Afișare: display LCD cu iluminare din spate 80x30mm</li><li>Scale incorporate: HV, HRC, HRB,HRA, Brinell Hb30, ZNmm², HRF,</li><li>Alte scale la cerere!</li><li>Sarcina de testare: aplicare progresivă de la 1 la 10 kp (9,81-98,1 N)</li><li>Electronica: microprocesor de 16 bit, posibilitatea de a se conecta la periferice</li><li>Memorie: până la 1000 de valori pot fi salvate în 8 fișiere diferite</li><li>Funcții disponibile: scale, toleranțe, selecție limbă și statistici</li><li>Ieșire: RS 232</li><li>Tensiune de alimentare: 230 V, 50/60 Hz sau funcționare continuă de 8 ore cu bateria reîncărcabilă</li><li>Temperatura ambientală: 10-40 °C, cu senzor automat de compensare a temperaturii</li><li>Greutatea brută a instrumentului în cutia de lemn: 5,9 kg</li><li>Dimensiunile cutiei: 44x40x16 cm</li><li>Unitate mecanică: 670g</li><li>Greutate aparatul în sine: 0,780 kg</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru digital portabil Ernst Esatest Handy 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-digital-portabil-ernst---esatest-handy.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-portabil-ernst-ste-poldi",
+    "durimetru-digital-portabil-th-1100",
+    "durimetru-digital-portabil-ernst-dynatest-sc",
+    "durimetru-portabil-dinamic-tip-th-110"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-digital-portabil-ernst-esatest-handy.html"
+}

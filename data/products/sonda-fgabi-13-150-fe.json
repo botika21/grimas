@@ -1,0 +1,49 @@
+{
+  "id": "sonda-fgabi-13-150-fe",
+  "order": 2290,
+  "featured": false,
+  "name": {
+    "ro": "Sondă FGABI 1.3-150-Fe",
+    "hu": "FGABI 1.3-150-Fe mérőszonda",
+    "en": "FGABI 1.3-150-Fe probe"
+  },
+  "slug": {
+    "ro": "sonda-fgabi-1-3-150-fe",
+    "hu": "fgabi-1-3-150-fe-meroszonda",
+    "en": "fgabi-1-3-150-fe-probe"
+  },
+  "category": "ferrite-probes",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance"
+  ],
+  "images": [
+    "products/sonda-fgabi-13-150-fe-1.jpg",
+    "products/sonda-fgabi-13-150-fe-2.jpg"
+  ],
+  "short": {
+    "ro": "Sonda inductivo-magnetică de tip plug-in, inteligenta, pentru măsurarea conținutului de ferită .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Sonda inductivo-magnetică de tip plug-in, inteligenta, pentru măsurarea conținutului de ferită .</p><p>Mufa robustă, jack cu 10 pini și microcip pentru parametrii de măsurare - memoria poat fi rescrise ori de câte ori este necesar .</p><p>Sistem cu arc și pol de măsura cu strat rezistent la uzură .</p><p>Foarte potrivită pentru interioare și găuri cu diametre de la 9 mm în sus</p><p>Este recomandata pornirea masuratorii extern, pentru diametre de 20 mm sau mai mici.</p><p>Lungimea sondei: 150 mm</p><p>Lungimea cablului: 1,50 m</p><p>Domeniul de măsurare:</p><ul><li>0.15 - 80 în procente de ferită</li><li>0.15 - 110 în număr de ferite WRC</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "sonda-fgabw-13-fe",
+    "sonda-fgab13-fe",
+    "sonda-fgabi-13-260-fe"
+  ],
+  "source": "https://www.grimascontrol.ro/sonda-fgabi-13-150-fe.html"
+}

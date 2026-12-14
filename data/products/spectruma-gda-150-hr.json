@@ -1,0 +1,56 @@
+{
+  "id": "spectruma-gda-150-hr",
+  "order": 2370,
+  "featured": false,
+  "name": {
+    "ro": "Spectruma GDA 150 HR",
+    "hu": "Spectruma GDA 150 HR",
+    "en": "Spectruma GDA 150 HR"
+  },
+  "slug": {
+    "ro": "spectruma-gda-150-hr",
+    "hu": "spectruma-gda-150-hr",
+    "en": "spectruma-gda-150-hr"
+  },
+  "category": "gdoes",
+  "brand": "spectruma",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/spectruma-gda-150-hr-1.jpg"
+  ],
+  "short": {
+    "ro": "Instrumentul de încredere pentru controlul zilnic al calității Spectrometrul GDOES GDA 150 HR reprezintă un instrument analitic robust, ideal atât pentru controlul calității, cât și în scopuri de cercetare…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Instrumentul de încredere pentru controlul zilnic al calității</strong></p><p>Spectrometrul GDOES GDA 150 HR reprezintă un instrument analitic robust, ideal atât pentru controlul calității, cât și în scopuri de cercetare, construit pentru a funcționa continuu și eficient, 24 de ore din 24, 7 zile din 7.</p><ul><li><strong>Cel mai înalt nivel de precizie</strong></li></ul><p>Măsurarea precisă a grosimii stratului/filmului ultra-subțire și determinarea exactă a greutății stratului.</p><ul><li>Analiză de masă a materialelor</li></ul><p>Măsurarea compoziției chimice a acoperirilor, substraturilor și materialelor complexe în masă.</p><p>GDA 150 HR a fost conceput în primul rând pentru investigarea probelor conductive, iar performanța sa analitică este aproape comparabilă cu cea a omologului său mai mare, GDA 650 HR. Acest spectrometru CCD robust și stabilizat la temperatură este optimizat pentru analiza profilului de adâncime și a mediei în sectorul de producție, răspunzând în mod special cerințelor companiilor mici și mijlocii de tratare termică și de acoperire. Este potrivit pentru toate matricile conductoare de electricitate și poate analiza chiar și elemente ușoare precum C, N și H (opțional și O).</p><ul><li><strong>Datorită operării sale simple și a timpului rapid de analiză, GDA 150 HR permite intervenția rapidă în procesul de producție pentru a corectă orice erori identificate în timpul măsurătorilor.</strong></li></ul><ol><li>Testarea suprafețelor pentru procesele de difuzie.</li><li>Analiza profilului de adâncime în producție.</li><li>Controlul proceselor de acoperire.</li><li>Analiza acoperirilor dure.</li><li>Evaluarea acoperirilor de zinc.</li><li>Selectarea canalelor flexibile.</li><li>Măsurarea probelor curbate și cu forme neobișnuite.</li><li>Evaluare spectrală completă.</li><li>Evaluare spectrală aprofundată.</li></ol>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Spectruma GDA 150 HR 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Universal%20Sample%20Unit-1725515312.pdf"
+    }
+  ],
+  "related": [
+    "spectruma-gda-650-hr",
+    "spectruma-gda-550-hr",
+    "software-spectruma",
+    "spectruma-gda-alpha"
+  ],
+  "source": "https://www.grimascontrol.ro/spectruma-gda-150-hr.html"
+}

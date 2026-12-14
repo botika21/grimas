@@ -1,0 +1,39 @@
+{
+  "id": "surse-de-radiatii-gammamat-se",
+  "order": 2450,
+  "featured": false,
+  "name": {
+    "ro": "Surse de radiații GammaMat SE",
+    "hu": "GammaMat SE gamma-sugárforrás",
+    "en": "GammaMat SE gamma radiation source"
+  },
+  "slug": {
+    "ro": "surse-de-radiatii-gammamat-se",
+    "hu": "gammamat-se-gamma-sugarforras",
+    "en": "gammamat-se-gamma-radiation-source"
+  },
+  "category": "rt-gamma",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/surse-de-radiatii-gammamat-se-1.jpg"
+  ],
+  "short": {
+    "ro": "“GammaMat SE ” Instalații pentru radiografie industrială cu raze gamma (seleniu) Specificații : Normele produsului : ISO 3999:2000 Class P, Category 2 Izotop: Se-75 Perioada de injumatatire: 119.78 days Doza…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>“GammaMat SE ”</strong></p><h3>Instalații pentru radiografie industrială cu raze gamma (seleniu)</h3><p><strong>Specificații :</strong><br> Normele produsului : ISO 3999:2000<br> Class P, Category 2</p><p><strong>Izotop:</strong><br> Se-75<br> Perioada de injumatatire: 119.78 days<br> Doza la suprafață: Max. 2 mSv/h</p><p><strong>Domeniul de temperatură:</strong><br> -40°C up to +50°C<br> Conform ISO 3999:2000</p><p><strong>Dimensiuni generale:</strong><br> Lungime: 220 mm (8.7\")<br> Lățime: 100 mm (3.9\")<br> Înălțime: 175 mm (6.9\")</p><p><strong>Materiale utilizate:</strong><br> Oțel inoxidabil (Cr, Ni, alloy), aluminiu turnat<br> Protecția : Uraniu sărăcit max. 0,4% U-235</p><p><strong>Activitate specifică</strong> &lt;18.50 MBq / kg</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "sursa-de-radiatii-gammamat-tsi-31-si-51"
+  ],
+  "source": "https://www.grimascontrol.ro/surse-de-radiatii-gammamat-se.html"
+}

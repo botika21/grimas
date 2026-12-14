@@ -1,0 +1,134 @@
+{
+  "id": "lampa-portabila-cu-ultraviolete-pfinder-73-prolight",
+  "order": 1290,
+  "featured": true,
+  "name": {
+    "ro": "Lampă portabilă cu ultraviolete Pfinder 73 ProLight",
+    "hu": "Pfinder 73 ProLight hordozható UV-lámpa",
+    "en": "Pfinder 73 ProLight portable UV lamp"
+  },
+  "slug": {
+    "ro": "lampa-portabila-cu-ultraviolete-pfinder-73-prolight",
+    "hu": "pfinder-73-prolight-hordozhato-uv-lampa",
+    "en": "pfinder-73-prolight-portable-uv-lamp"
+  },
+  "category": "mt-uv",
+  "brand": "pfinder",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "maintenance",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/lampa-portabila-cu-ultraviolete-pfinder-73-prolight-1.jpg"
+  ],
+  "short": {
+    "ro": "Lampă UV-LED portabilă cu acumulator pentru inspecția cu particule magnetice și lichide penetrante, conformă cu EN ISO 3059.",
+    "hu": "Akkumulátoros hordozható UV-LED lámpa mágneses és penetrációs repedésvizsgálathoz, EN ISO 3059 szerint.",
+    "en": "Battery-powered portable UV-LED lamp for magnetic particle and penetrant inspection, compliant with EN ISO 3059."
+  },
+  "description": {
+    "ro": "<p><strong>PFINDER 73 ProLight </strong> este o lampa UV portabilă cu acumulatori , bazata pe tehnologia LED utilizată pentru inspecția și interpretarea rezultatelor, la testarea cu particule magnetice sau lichide penetrante.</p><p>Lungimea de undă a PFINDER 73 ProLight este de 365 ± 3 nm.</p><p>Cele 16 LED-uri UV asigură o iluminare extinsă și uniformă a suprafeței de inspecție cu o omogenitate remarcabilă.</p><p>Acest lucru sprijină vederea periferică în timpul inspecțiilor, ceea ce îmbunătățește fiabilitatea evaluării.</p><p>PFINDER 73 ProLight respectă astfel pe deplin cerințele și recomandările EN ISO 3059.</p><p><strong> Avantajele produsului :</strong></p><p>- Design puternic și compact.</p><p>- Utilizarea cu alimentare de baterie.</p><p>- Baterie standard reîncărcabilă de lungă durată .</p><p>- Tehnologie LED-UV.</p><p>- Clasa 2 de risc (conform DGZfP EM 6).</p><p><strong>Avize / conformități</strong></p><p>Pentru utilizare în conformitate cu CE, EN ISO 3452-1, EN 3059.</p><p><strong>Date tehnice</strong></p><p>- UV-A (distanța = 38 cmcm)</p><p>- Clasa de risc 2 (DGZfP EM6)</p><p>- Acumulator (utilizare permanentă) aprox. 2-3 ore.</p><p>- Durabilitate UV-LED&gt; 20.000 de ore.</p><p>- Greutate (inclusiv baterie) 900 g</p><p>- Pentru manipularea lampii UV, vă recomandăm utilizarea de materiale de protecție potrivite, de exemplu :</p><ul><li>Ochelari de protecție PFINDER cu filtru UV 100% (Art. nr. 811 0600).</li></ul><p><strong>Conținut la livrare: </strong></p><ul><li>UV-lampă</li><li>Baterie (2Ah)</li><li>Încărcător pentru (220-240 V or 110-120 V)</li><li>Manual de utilizare</li><li>Geanta de transport din plastic rigid</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "16 LED-uri UV pentru iluminare uniformă",
+      "Lungime de undă 365 ± 3 nm",
+      "Durată de viață LED > 20 000 h",
+      "Clasa de risc 2 (DGZfP EM 6)"
+    ],
+    "hu": [
+      "16 UV LED az egyenletes megvilágításért",
+      "Hullámhossz: 365 ± 3 nm",
+      "LED-élettartam > 20 000 óra",
+      "2. kockázati osztály (DGZfP EM 6)"
+    ],
+    "en": [
+      "16 UV LEDs for uniform illumination",
+      "Wavelength 365 ± 3 nm",
+      "LED life > 20,000 h",
+      "Risk class 2 (DGZfP EM 6)"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Control cu particule magnetice (MT)",
+      "Control cu lichide penetrante (PT)"
+    ],
+    "hu": [
+      "Mágneses repedésvizsgálat (MT)",
+      "Penetrációs vizsgálat (PT)"
+    ],
+    "en": [
+      "Magnetic particle testing (MT)",
+      "Penetrant testing (PT)"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Lungime de undă",
+        "hu": "Hullámhossz",
+        "en": "Wavelength"
+      },
+      "value": {
+        "ro": "365 ± 3 nm"
+      }
+    },
+    {
+      "label": {
+        "ro": "Autonomie acumulator",
+        "hu": "Akkumulátor-üzemidő",
+        "en": "Battery runtime"
+      },
+      "value": {
+        "ro": "aprox. 2–3 h",
+        "hu": "kb. 2–3 óra",
+        "en": "approx. 2–3 h"
+      }
+    },
+    {
+      "label": {
+        "ro": "Greutate (cu baterie)",
+        "hu": "Tömeg (akkuval)",
+        "en": "Weight (incl. battery)"
+      },
+      "value": {
+        "ro": "900 g"
+      }
+    },
+    {
+      "label": {
+        "ro": "Conformitate",
+        "hu": "Megfelelőség",
+        "en": "Compliance"
+      },
+      "value": {
+        "ro": "CE, EN ISO 3452-1, EN ISO 3059"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Lampa portabila cu ultraviolete Pfinder 73 ProLight 1",
+      "url": "https://www.grimascontrol.ro/fisiere/811073_pfinder-73-prolight_pi_en_v5-1747915171.pdf"
+    }
+  ],
+  "related": [
+    "lampa-fixa-cu-ultraviolete-pfinder-70"
+  ],
+  "source": "https://www.grimascontrol.ro/lampa-portabila-cu-ultraviolete-pfinder-73-prolight.html"
+}

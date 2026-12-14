@@ -1,0 +1,46 @@
+{
+  "id": "boroscop-hirox-mx-stz",
+  "order": 330,
+  "featured": false,
+  "name": {
+    "ro": "Boroscop Hirox MX-STZ",
+    "hu": "Hirox MX-STZ boroszkóp",
+    "en": "Hirox MX-STZ borescope"
+  },
+  "slug": {
+    "ro": "boroscop-hirox-mx-stz",
+    "hu": "hirox-mx-stz-boroszkop",
+    "en": "hirox-mx-stz-borescope"
+  },
+  "category": "vt-endoscopes",
+  "brand": "hirox",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/boroscop-hirox-mx-stz-1.jpg",
+    "products/boroscop-hirox-mx-stz-2.jpg"
+  ],
+  "short": {
+    "ro": "Acest obiectiv-pai domeniul de aplicare permite controlul în puncte aglomerate și fără acces cum ar fi cele din interiorul sistemelor mecanice.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Acest obiectiv-pai domeniul de aplicare permite controlul în puncte aglomerate și fără acces cum ar fi cele din interiorul sistemelor mecanice. Manșonul este proiectat cu sisteme optice și de iluminat independente pentru a realiza o rezoluție excelentă imposibil pentru alte boroscoape cu fibre optice existente.</p><p>Manșonul este impermeabil asfel fiind utilizabil în medii severe, cum ar fi în interiorul motoarelor.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "br-9cam-5m-sonda-boroscop-inlocuire-camera-de-9mm",
+    "heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay",
+    "extech-hdv640w-videoscop-hd-cu-receptor-fara-fir-sonda-articulata",
+    "sonda-boroscop-br-17cam-5-metri"
+  ],
+  "source": "https://www.grimascontrol.ro/boroscop-hirox-mx-stz-.html"
+}

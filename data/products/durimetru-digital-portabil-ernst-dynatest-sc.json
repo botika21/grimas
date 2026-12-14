@@ -1,0 +1,50 @@
+{
+  "id": "durimetru-digital-portabil-ernst-dynatest-sc",
+  "order": 840,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru digital portabil Ernst Dynatest SC",
+    "hu": "Ernst Dynatest SC hordozható digitális keménységmérő",
+    "en": "Ernst Dynatest SC portable digital hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-digital-portabil-ernst-dynatest-sc",
+    "hu": "ernst-dynatest-sc-hordozhato-digitalis-kemenysegmero",
+    "en": "ernst-dynatest-sc-portable-digital-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": "ernst",
+  "industries": [],
+  "images": [
+    "products/durimetru-digital-portabil-ernst-dynatest-sc-1.jpg",
+    "products/durimetru-digital-portabil-ernst-dynatest-sc-2.jpg",
+    "products/durimetru-digital-portabil-ernst-dynatest-sc-3.jpg",
+    "products/durimetru-digital-portabil-ernst-dynatest-sc-4.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru DYNATEST SC Durimetru portabil cu \"Sarcină Grea\" portabil 100kp (980,6 N), permite testări și rezultate comparabile cu cele ale unui durimetru fix de banc.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Durimetru DYNATEST SC</h3><p>Durimetru portabil cu \"Sarcină Grea\" portabil 100kp (980,6 N), permite testări și rezultate comparabile cu cele ale unui durimetru fix de banc.</p><p>Permite teste de la suprafețe plate la suprafețe cilindrice.</p><p>Funcționează în poziție orizontală și verticală.</p><p>Memorie de stocare a 1000 de rezultate.</p><p>Opțional software compatibil cu programe standard de PC.</p><p><strong>DYNATEST SC</strong> funcționează conform principiului Rockwell cu presarcina de 68 N (7 kp) și sarcină de testare mai mare de 980 N (100 kp).</p><p>Diferența de penetrare între presarcina și sarcină este procesată de un microprocesor și afișată direct în scală de duritate Rockwell C sau în scală echivalentă Brinell în comparație cu etaloane de testare.</p><p><strong>Date tehnice</strong></p><ul><li>Principiul de funcționare: Rockwell</li><li>Afișare: display LCD cu iluminare din spate 80x30mm</li><li>Sarcina de testare: mai mult de 980 N (100 kp)</li><li>Presarcina: 68 N (7 kp)</li><li>Scala de Duritate: HRC, 1 HB30 (diamant); 2HB30 (1/16 \" cu bila); N/mm2, kp/mm2, DPTH (adâncime)</li><li>Alte scale la cerere!</li><li>Electronica: microprocesor de 16 bit, posibilitatea de a se conecta la periferice</li><li>Memorie: până la 1000 de valori pot fi salvate în 8 fișiere diferite</li><li>Funcții disponibile: scale, tolerante, selecție limbă și statistici</li><li>Ieșire: RS 232</li><li>Tensiune de alimentare: 230 V, 50/60 Hz sau funcționare continuă de 8 ore cu bateria reîncărcabilă,</li><li>Temperatura de operare: 0-50 ° C</li><li>Greutatea brută a instrumentului în cutia de lemn: 10.650 kg</li><li>Dimensiunile cutiei: 44x40x16 cm</li><li>Unitate mecanică: 1.900 kg</li><li>Greutate aparatul în sine: 0.780 kg</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru digital portabil Ernst Dynatest SC 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-digital-portabil-ernst---dynatest-sc.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-portabil-brinell-king-3000-kg",
+    "durimetru-digital-portabil-ernst-computest-scx",
+    "durimetru-portabil-computest-e",
+    "durimetru-portabil-ernst-ste-poldi"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-digital-portabil-ernst-dynatest-sc.html"
+}

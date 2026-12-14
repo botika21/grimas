@@ -1,0 +1,56 @@
+{
+  "id": "spectruma-gda-550-hr",
+  "order": 2380,
+  "featured": false,
+  "name": {
+    "ro": "Spectruma GDA 550 HR",
+    "hu": "Spectruma GDA 550 HR",
+    "en": "Spectruma GDA 550 HR"
+  },
+  "slug": {
+    "ro": "spectruma-gda-550-hr",
+    "hu": "spectruma-gda-550-hr",
+    "en": "spectruma-gda-550-hr"
+  },
+  "category": "gdoes",
+  "brand": "spectruma",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/spectruma-gda-550-hr-1.jpg"
+  ],
+  "short": {
+    "ro": "GDA 550 HR este un spectrometru high-end de ultimă generație, proiectat meticulos pentru a analiza cu precizie probele conductive.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>GDA 550 HR</strong> este un spectrometru high-end de ultimă generație, proiectat meticulos pentru a analiza cu precizie probele conductive. Cu tehnologia sa avansată, acesta furnizează măsurători exacte și oferă informații detaliate despre compoziția probelor, stabilind un nou standard pentru precizie și performanță analitică.</p><p>Spectrometrul cu descărcare incandescentă GDA 550 HR stabilește un nou standard în analiza suprafețelor și acoperirilor. Acest instrument de înaltă performanță oferă sensibilitate și precizie de neegalat, depășind cele mai riguroase cerințe pentru determinarea compoziției chimice. Echipat cu tuburi fotomultiplicatoare (PMT), acesta permite evaluarea a peste 60 de canale de elemente, ceea ce îl face alegerea principală pentru aplicațiile solicitante care necesită flexibilitate, rezoluție excepțională și precizie analitică. Capacitățile GDA 550 HR pot fi îmbunătățite și mai mult cu optica optică opțională Spectruma® CCD de înaltă rezoluție, permițând integrarea unui număr practic nelimitat de canale elementare în metodele analitice. Proiectat pentru versatilitate, acest spectrometru este compatibil cu toate matricile conductoare de electricitate, asigurând aplicabilitatea sa într-o gamă largă de industrii și domenii de cercetare.</p><p><strong>GDA 550 HR este un spectrometru versatil potrivit pentru diverse aplicații, de la tratament termic și galvanizare la sisteme complexe cu mai multe straturi. PMT-urile sale permit achiziția rapidă de date, chiar și detectarea straturilor cu grosime sub 100 nm.</strong></p><ol><li>Măsurători până la o adâncime de 200 μm.</li><li>Curbe de calibrare extrem de liniare.</li><li>Achiziție rapidă de date pentru profile de adâncime.</li><li>Analiză cuprinzătoare a conținutului de metale și aliaje metalice.</li><li>Capabil să analizeze probe neconductoare precum ceramica, sticla și straturile de vopsea.</li><li>Limite de detecție excepționale pentru aproape toate elementele.</li></ol>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Spectruma GDA 550 HR 1",
+      "url": "https://www.grimascontrol.ro/fisiere/GDOES%20-%20Introduction-1725517238.pdf"
+    }
+  ],
+  "related": [
+    "spectruma-gda-750-hr",
+    "spectruma-gda-650-hr",
+    "software-spectruma",
+    "spectruma-gda-150-hr"
+  ],
+  "source": "https://www.grimascontrol.ro/spectruma-gda-550-hr.html"
+}

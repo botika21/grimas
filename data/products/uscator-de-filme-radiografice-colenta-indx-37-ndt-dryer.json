@@ -1,0 +1,52 @@
+{
+  "id": "uscator-de-filme-radiografice-colenta-indx-37-ndt-dryer",
+  "order": 2570,
+  "featured": false,
+  "name": {
+    "ro": "Uscător de filme radiografice Colenta INDX 37 NDT Dryer",
+    "hu": "Colenta INDX 37 NDT Dryer röntgenfilm-szárító",
+    "en": "Colenta INDX 37 NDT Dryer radiographic film dryer"
+  },
+  "slug": {
+    "ro": "uscator-de-filme-radiografice-colenta-indx-37-ndt-dryer",
+    "hu": "colenta-indx-37-ndt-dryer-rontgenfilm-szarito",
+    "en": "colenta-indx-37-ndt-dryer-radiographic-film-dryer"
+  },
+  "category": "rt-dryers",
+  "brand": "colenta",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/uscator-de-filme-radiografice-colenta-indx-37-ndt-dryer-1.jpg"
+  ],
+  "short": {
+    "ro": "",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Uscator de filme radiografice Colenta INDX 37 NDT Dryer 1",
+      "url": "https://www.grimascontrol.ro/fisiere/uscator-de-filme-radiografice-colenta-indx-37-ndt-dryer.pdf"
+    }
+  ],
+  "related": [
+    "uscator-de-filme-radiografice-kowotherm-k30"
+  ],
+  "source": "https://www.grimascontrol.ro/uscator-de-filme-radiografice-colenta-indx-37-ndt-dryer.html"
+}

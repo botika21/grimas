@@ -1,0 +1,14 @@
+---
+import Breadcrumbs from './Breadcrumbs.astro';
+interface Props { title: string; intro?: string; eyebrow?: string; breadcrumbs?: { name: string; href: string }[]; dark?: boolean }
+const { title, intro, eyebrow, breadcrumbs = [], dark = false } = Astro.props;
+---
+<section class:list={['border-b', dark ? 'border-ink-800 bg-ink-900 text-white' : 'border-zinc-200 bg-zinc-50']}>
+  <div class="container-page py-8 sm:py-12">
+    <Breadcrumbs items={breadcrumbs} dark={dark} />
+    {eyebrow && <p class:list={['eyebrow mt-6', dark && '!text-brand-500']}>{eyebrow}</p>}
+    <h1 class:list={['max-w-4xl text-3xl font-bold sm:text-4xl lg:text-[2.75rem] lg:leading-[1.1]', eyebrow ? 'mt-2' : 'mt-6', dark && '!text-white']}>{title}</h1>
+    {intro && <p class:list={['mt-4 max-w-3xl text-lg', dark ? 'text-zinc-300' : 'text-zinc-700']}>{intro}</p>}
+    <slot />
+  </div>
+</section>

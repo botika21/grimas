@@ -1,0 +1,57 @@
+{
+  "id": "unitate-manuala-de-procesare-a-filmelor-radiografice-kowotest-te-22-pk",
+  "order": 2550,
+  "featured": false,
+  "name": {
+    "ro": "Unitate manuală de procesare a filmelor radiografice Kowotest TE 22 PK",
+    "hu": "Kowotest TE 22 PK kézi röntgenfilm-feldolgozó egység",
+    "en": "Kowotest TE 22 PK manual X-ray film processing unit"
+  },
+  "slug": {
+    "ro": "unitate-manuala-de-procesare-a-filmelor-radiografice-kowotest-te-22-pk",
+    "hu": "kowotest-te-22-pk-kezi-rontgenfilm-feldolgozo-egyseg",
+    "en": "kowotest-te-22-pk-manual-x-ray-film-processing-unit"
+  },
+  "category": "rt-mobile-lab",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/unitate-manuala-de-procesare-a-filmelor-radiografice-kowotest-te-22-pk-1.jpg"
+  ],
+  "short": {
+    "ro": "Unitate de procesare TE 22 PK - Unitate de developare filme radiografice industriale special pentru pentru laboratoare mobile - Cinci rezervoare fiecare 22,5 litrii - Tancurile sunt plasate în…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Unitate de procesare TE 22 PK<br> - Unitate de developare filme radiografice industriale special pentru pentru laboratoare mobile<br> - Cinci rezervoare fiecare 22,5 litrii<br> - Tancurile sunt plasate în interiorul instalatiei într-o carcasa robustă cu capac în baie de apa.<br> - Fiecare rezervor poate fi golit prin intermediul unui robinet.<br> - Dotat cu orificiu de preaplin.<br> - Dimensiuni: 960 x 400 mm<br> - Înălțime: 700 mm<br> - Greutate: 48 kg<br>Accesorii :<br> 1. Cadru de montare PK TE 22<br> - pentru instalarea TE 22 PK într-un laborator mobil.<br> - din oțel inoxidabil 2.5 kg<br>2. Unitate din oțel inoxidabil pentru distribuția de apă proaspătă<br> - cu montare pe perete<br> - cu 4 supape<br> - montare pe o placă de bază 800 x 200 mm<br>3. Rezervor de alimentare cu apă 22.5 litrii<br> - montat pe peretele<br> - poate fi conectat la un furtun<br>4. KOWOHEAT Încalzitor prin imersiune, 600 W<br> Lampă cu LED-uri pentru cameră obscură<br> KOWOBRITE X LED, 12 / 24 V (roșu)</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Unitate manuala de procesare a filmelor radiografice Kowotest TE 22 PK 1",
+      "url": "https://www.grimascontrol.ro/fisiere/unitate-de-procesare-te-22-pk-.pdf"
+    }
+  ],
+  "related": [
+    "lampa-inactinica-cu-led-uri-pentru-camera-obscura",
+    "negatoscop-cu-led-uri-pentru-filme-umede",
+    "negatoscop-kowolux-x4-eco-power-led-lumina-rece",
+    "uscator-pentru-filme-radiografice-developate"
+  ],
+  "source": "https://www.grimascontrol.ro/unitate-manuala-de-procesare-a-filmelor-radiografice-kowotest-te-22-pk-.html"
+}

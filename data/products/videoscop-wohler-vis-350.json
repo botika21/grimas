@@ -1,0 +1,53 @@
+{
+  "id": "videoscop-wohler-vis-350",
+  "order": 2620,
+  "featured": false,
+  "name": {
+    "ro": "Videoscop Wöhler VIS 350",
+    "hu": "Wöhler VIS 350 videoszkóp",
+    "en": "Wöhler VIS 350 videoscope"
+  },
+  "slug": {
+    "ro": "videoscop-wohler-vis-350",
+    "hu": "wohler-vis-350-videoszkop",
+    "en": "wohler-vis-350-videoscope"
+  },
+  "category": "vt-endoscopes",
+  "brand": "wohler",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/videoscop-wohler-vis-350-1.jpg",
+    "products/videoscop-wohler-vis-350-2.jpg",
+    "products/videoscop-wohler-vis-350-3.jpg",
+    "products/videoscop-wohler-vis-350-4.jpg"
+  ],
+  "short": {
+    "ro": "Videoscop (Boroscop/Endoscop) Wohler VIS 350 Noul sistem de inspecție cu camera Wöhler VIS 350, este un sistem compact, complet pentru inspecția de calitate a țevilor și a conductelor nou produse sau pentru…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Videoscop (Boroscop/Endoscop) <strong>Wohler VIS 350</strong></p><p>Noul sistem de inspecție cu camera Wöhler VIS 350, este un sistem compact, complet pentru inspecția de calitate a țevilor și a conductelor nou produse sau pentru asigurarea service-ului conductelor de apa, gaz, ventilație, evacuare, precum și a sistemelor industriale, de asemenea puteți localiza cu precizie și acuratețe defectele și documenta rezultatele inspecției în imagini foto sau video.<br> Nou sistem de camera Wöhler este compact și adăpostit în condiții de siguranță într-o servieta de transport din material plastic .<br> Sistemul constă dintr-un cablu de 20 m cu tambur, o camera color cu diametru de 40 mm și un monitor mare color , panoul de control care asigură un control ușor al camerei: camera 360 °, se poate înclina 180 ° și oferă cea mai buna iluminare, pentru a efectua inspecția pe tot parcursul , în interiorul țevii.<br> După panoramare și înclinare, funcția „Home” aliniază în mod automat unghiul camerei drept și către înainte cu o simplă apăsare a unui buton.<br> Camera poate înregistra video ceea ce vede în timpul deplasarii chiar și coturile stranse de pina la 87 ° nu sunt un obstacol. Când defectiunea este descoperita, o apăsare rapidă a unui buton este tot ce este necesar pentru a salva o fotografie.<br> Pentru a putea evalua și, în special vizualiza lucrările de reparații, avem la Wöhler un sistem perfectionat de localizare cu precizie a defectiunilor (afișarea distanței, unghiului, detectia radio a pozitiei camerei)</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Videoscop Wohler VIS 350 1",
+      "url": "https://www.grimascontrol.ro/fisiere/videoscop-wohler-vis-350.pdf"
+    }
+  ],
+  "related": [
+    "video-endoscop-wohler-ve-200",
+    "heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay",
+    "br-9cam-5m-sonda-boroscop-inlocuire-camera-de-9mm",
+    "sonda-boroscop-br-17cam-5-metri"
+  ],
+  "source": "https://www.grimascontrol.ro/videoscop-wohler-vis-350.html"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kit-bresle-de-testare-salina-a-suprafetelor",
+  "order": 1250,
+  "featured": false,
+  "name": {
+    "ro": "Kit Bresle pentru testarea salinității suprafețelor",
+    "hu": "Bresle készlet felületi sótartalom vizsgálatához",
+    "en": "Bresle kit for surface salt contamination testing"
+  },
+  "slug": {
+    "ro": "kit-bresle-pentru-testarea-salinitatii-suprafetelor",
+    "hu": "bresle-keszlet-feluleti-sotartalom-vizsgalatahoz",
+    "en": "bresle-kit-for-surface-salt-contamination-testing"
+  },
+  "category": "coating-mms",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance"
+  ],
+  "images": [
+    "products/kit-bresle-de-testare-salina-a-suprafetelor-1.jpg",
+    "products/kit-bresle-de-testare-salina-a-suprafetelor-2.jpg"
+  ],
+  "short": {
+    "ro": "Pentru a asigura straturi de protecție împotriva coroziunii de lungă durată, suprafața trebuie testată pentru contaminarea cu sare înainte de vopsire.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Pentru a asigura straturi de protecție împotriva coroziunii de lungă durată, suprafața trebuie testată pentru contaminarea cu sare înainte de vopsire. Astfel, eforturile de refacere și costurile ridicate de întreținere pot fi reduse. Cu kitul de testare a salina Fischer, bazat pe plasturi de rezerva, puteți controla contaminarea suprafeței de acoperit/vopsit. Tot ce aveți nevoie pentru a lucra rapid și eficient în teren este inclus în geanta de transport robustă.<br> Caracteristici:<br> • Set complet de testare pentru determinarea sărurilor solubile pe suprafețe prin măsurarea conductivității;<br> • Plasturii de testare Bresle asigură zone de măsurare uniforme și de precizie maximă;<br> • Test de sare conform : ISO 8502-6 și ISO 8502-9<br> • Geanta compactă și robustă pentru a fi utilizată direct on-site.</p><p>Aplicații:<br> - Test de suprafață pentru acoperiri în construcții sau infrastructură și santiere navale;<br> - Test conform ISO 8502, NAVSEA 009-32, Ghid SSPC 15</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "mms-inspection-spg-masurarea-adancimilor-pe-suprafete",
+    "mms-inspection-dpm-monitorizarea-condi",
+    "mms-inspection-dft-masurarea-grosimii-de-strat-anticoroziune"
+  ],
+  "source": "https://www.grimascontrol.ro/kit-bresle-de-testare-salina-a-suprafetelor.html"
+}

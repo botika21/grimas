@@ -1,0 +1,47 @@
+{
+  "id": "defectoscop-ultrasonic-rapidscan",
+  "order": 740,
+  "featured": false,
+  "name": {
+    "ro": "Defectoscop ultrasonic RapidScan+",
+    "hu": "RapidScan+ ultrahangos hibakereső",
+    "en": "RapidScan+ ultrasonic flaw detector"
+  },
+  "slug": {
+    "ro": "defectoscop-ultrasonic-rapidscan-plus",
+    "hu": "rapidscan-plus-ultrahangos-hibakereso",
+    "en": "rapidscan-plus-ultrasonic-flaw-detector"
+  },
+  "category": "ut-flaw-detectors",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/defectoscop-ultrasonic-rapidscan-1.jpg"
+  ],
+  "short": {
+    "ro": "Rapid, portabil, ușor de utilizat - soluția completă în C-Scan. Rapidscan 2 este proiectat pentru viteză, și performanță.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Rapid, portabil, ușor de utilizat - soluția completă în C-Scan.</p><p>Rapidscan 2 este proiectat pentru viteză, și performanță.</p><p>Este un instrument foarte ușor de utilizat, dezvoltat în special pentru inspecția suprafețelor mari.</p><p>Domenii de utilizare:</p><p>- ​​inspecția metalelor și fibrelor de carbon</p><p>- structuri compozite, detectarea defectelor, coroziunii, porozități, etc.</p><p>Sunt disponibile în mai multe tipuri pentru o analiză completă, evaluare și raportare.</p><p>Defectele individuale sunt denumite automat pentru referință.</p><p>Scanările pot fi salvate/ exportate ca și imagine, sau tipărite.</p><p>Sondele rotative (Wheelprobe) sunt disponibile cu traductori array sau element simplu care oferă scanare A și B inclusiv când sunt folosite cu defectoscoape conventionale.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Defectoscop Ultrasonic RapidScan+ 1",
+      "url": "https://www.grimascontrol.ro/fisiere/defectoscop-ultrasonic-rapidscan.pdf"
+    }
+  ],
+  "related": [
+    "defectoscop-ultrasonic-portabil-sonatest-d-70",
+    "defectoscop-ultrasonic-phased-array-sonatest-veo",
+    "defectoscop-ultrasonic-wave",
+    "defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m"
+  ],
+  "source": "https://www.grimascontrol.ro/defectoscop-ultrasonic-rapidscan.html"
+}

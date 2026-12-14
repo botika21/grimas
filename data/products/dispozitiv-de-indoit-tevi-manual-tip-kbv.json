@@ -1,0 +1,39 @@
+{
+  "id": "dispozitiv-de-indoit-tevi-manual-tip-kbv",
+  "order": 770,
+  "featured": false,
+  "name": {
+    "ro": "Dispozitiv de îndoit țevi manual tip KBV",
+    "hu": "KBV kézi csőhajlító",
+    "en": "KBV manual pipe bender"
+  },
+  "slug": {
+    "ro": "dispozitiv-de-indoit-tevi-manual-tip-kbv",
+    "hu": "kbv-kezi-csohajlito",
+    "en": "kbv-manual-pipe-bender"
+  },
+  "category": "pipe-bending-manual",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/dispozitiv-de-indoit-tevi-manual-tip-kbv-1.jpg",
+    "products/dispozitiv-de-indoit-tevi-manual-tip-kbv-2.jpg",
+    "products/dispozitiv-de-indoit-tevi-manual-tip-kbv-3.jpg"
+  ],
+  "short": {
+    "ro": "- Dispozitiv mobil, compact, ușor de fixat într-o menghina de banc - Permite îndoiri precise și repetabile - Acționare manuală cu ajutorul unui levier infiletat - Opritor blocabil pentru lungime, permite…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>- Dispozitiv mobil, compact, ușor de fixat într-o menghina de banc<br> - Permite îndoiri precise și repetabile<br> - Acționare manuală cu ajutorul unui levier infiletat<br> - Opritor blocabil pentru lungime, permite repetarea îndoirii<br> - Schimbarea accesoriilor facila<br> - Utilizarea accesoriilor “sabot” la țevi cu perete subțire permite îndoirea fără cutare<br> - Capacitate de îndoire : ø 6-18 mm<br> - Limitare manuală a unghiului de îndoire<br> - Unghiul de îndoire maxim 180°</p><p><strong>Accesorii opționale:</strong></p><p>- Geanta de transport<br> - Dispozitiv “KBV” cu hexagon interior pentru fixare pe mașina de îndoit Model “3000” sau “6000”.</p><p><strong>Aplicații în :</strong></p><p>- Sisteme de țevi hidraulice<br> - Prototipuri<br> - Sisteme sanitare și de încălzire</p><p>JUTEC Biegesystem KBV from JuCad on Vimeo.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/dispozitiv-de-indoit-tevi-manual-tip-kbv.html"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms",
+  "order": 300,
+  "featured": false,
+  "name": {
+    "ro": "Aparate staționare pentru măsurarea grosimii de strat COULOSCOPE CMS",
+    "hu": "COULOSCOPE CMS asztali coulometriás rétegvastagság-mérő",
+    "en": "COULOSCOPE CMS benchtop coulometric thickness gauge"
+  },
+  "slug": {
+    "ro": "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms",
+    "hu": "couloscope-cms-asztali-coulometrias-retegvastagsag-mero",
+    "en": "couloscope-cms-benchtop-coulometric-thickness-gauge"
+  },
+  "category": "coating-coulometric",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-1.jpg",
+    "products/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-2.jpg",
+    "products/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-3.jpg"
+  ],
+  "short": {
+    "ro": "COULOSCOPE CMS Unitate de staționară pentru măsurarea prin coulometrie a grosimii acoperirii, straturi individuale sau multi-strat, a aproape tuturor tipurilor de acoperiri metalice pe baza-substrat metalica…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>COULOSCOPE CMS</strong></p><p>Unitate de staționară pentru măsurarea prin coulometrie a grosimii acoperirii, straturi individuale sau multi-strat, a aproape tuturor tipurilor de acoperiri metalice pe baza-substrat metalica sau nemetalica;</p><p><strong>Caracteristici :</strong></p><ul><li>Prin metoda Coulometrica conform normelor DIN EN ISO 2177 prin de-placarea acoperirii.</li><li>Umplerea automată și golirea celulei de măsurare prin standul V18 cu pompa controlată.</li><li>Ecranul LCD cu grafica mare ajuta la operare și vizualizarea rezultatelor măsurate.</li></ul><p><strong>Domenii tipice de aplicare :</strong></p><ul><li>Măsurători posibile pe aproape orice acoperire metalica pe baza-substrat metalica sau nemetalica, inclusiv în mai multe straturi.</li><li>Gama de grosimi tipic 0.05-40 µm.</li><li>Pentru fire acoperite.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparate stationare pentru masurarea grosimii de strat COULOSCOPE CMS 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms.pdf"
+    }
+  ],
+  "related": [
+    "materiale-consumabile-pentru-instrumentele-couloscope",
+    "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step"
+  ],
+  "source": "https://www.grimascontrol.ro/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms.html"
+}

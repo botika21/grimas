@@ -1,0 +1,50 @@
+{
+  "id": "heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay",
+  "order": 1160,
+  "featured": false,
+  "name": {
+    "ro": "Endoscop HEINE SFM8-1000/2000, 8 mm, Flex & Stay",
+    "hu": "HEINE SFM8-1000/2000 Flex & Stay endoszkóp, 8 mm",
+    "en": "HEINE SFM8-1000/2000 Flex & Stay endoscope, 8 mm"
+  },
+  "slug": {
+    "ro": "endoscop-heine-sfm8-1000-2000-8-mm-flex-and-stay",
+    "hu": "heine-sfm8-1000-2000-flex-and-stay-endoszkop-8-mm",
+    "en": "heine-sfm8-1000-2000-flex-and-stay-endoscope-8-mm"
+  },
+  "category": "vt-endoscopes",
+  "brand": "heine",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay-1.jpg"
+  ],
+  "short": {
+    "ro": "Heine SFM8-1000 ® / 2000 ® Ø 8mm ENDOSCOPE Flex & Stay Endoscoape cu fibra optica - Diametru: 8mm - Lungimi de lucru: 1000mm sau 2000mm - Raza de curbură: 60mm - Direcția de vizualizare: 0 °, detașabil vedere…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Heine SFM8-1000 ® / 2000 ® Ø 8mm ENDOSCOPE Flex &amp; Stay</p><p>Endoscoape cu fibra optica</p><p>- Diametru: 8mm</p><p>- Lungimi de lucru: 1000mm sau 2000mm</p><p>- Raza de curbură: 60mm</p><p>- Direcția de vizualizare: 0 °, detașabil vedere laterală dintr-un unghi adaptat: 90 °, 110 °</p><p>- Câmp de vedere: 50 °</p><p>- Rezoluție: pachet cu 7400 fibre optice</p><p>- Gama focală: 10mm la infinit</p><p>- Sondă impermeabil, rezistente la ulei și benzină, caracteristici speciale ale endoscopului SFM8-1000/2000</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Heine SFM8-1000 sau 2000 8mm ENDOSCOP Flex & Stay 1",
+      "url": "https://www.grimascontrol.ro/fisiere/heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay-.pdf"
+    }
+  ],
+  "related": [
+    "videoscop-wohler-vis-350",
+    "extech-hdv640w-videoscop-hd-cu-receptor-fara-fir-sonda-articulata",
+    "boroscop-hirox-mx-stz",
+    "heine-rwd8-320-8mm"
+  ],
+  "source": "https://www.grimascontrol.ro/heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay-.html"
+}

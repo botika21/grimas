@@ -1,0 +1,112 @@
+{
+  "id": "durimetru-universal-kb-150-r",
+  "order": 1000,
+  "featured": true,
+  "name": {
+    "ro": "Durimetru universal KB 150 R",
+    "hu": "KB 150 R univerzális keménységmérő",
+    "en": "KB 150 R universal hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-universal-kb-150-r",
+    "hu": "kb-150-r-univerzalis-kemenysegmero",
+    "en": "kb-150-r-universal-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "kb",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-universal-kb-150-r-1.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru universal pentru testare automată conform DIN EN, ISO și ASTM, în domeniul de sarcină 1–250 kgf – Rockwell, Vickers, Brinell.",
+    "hu": "Univerzális keménységmérő automatikus vizsgálathoz DIN EN, ISO és ASTM szerint, 1–250 kgf terhelési tartományban – Rockwell, Vickers, Brinell.",
+    "en": "Universal hardness tester for automatic testing to DIN EN, ISO and ASTM over a 1–250 kgf load range – Rockwell, Vickers, Brinell."
+  },
+  "description": {
+    "ro": "<p>Durimetrele universale KB – 150 R sunt proiectate pentru testare automată și standard, conform DIN EN, ISO și ASTM. Sunt capabile să lucreze într-un interval de sarcină 1-250 (kgf) în scalele Rockwell, Rockwell-Superficial , Vickers și Brinell , indentare cu bila și în adâncime. Mașinile oferă o procedura de testare complet automată. Toate valorile de duritate sunt afișate imediat, în format digital. Toate sarcinile de testare sunt <br> controlat de celule de sarcină extrem de sensibile și un sistem de măsurare în bucla închisă. <br> Panoul programabil cu ecran LCD color integrat este ușor de utilizat. Nici o eroare de paralaxa în măsurarea punctelor de indentare, facultativ imaginile pot fi stocate pe un PC separat ca date bmp.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Procedură de testare complet automată",
+      "Sarcini controlate de celule de sarcină în buclă închisă",
+      "Panou programabil cu ecran LCD color",
+      "Fără erori de paralaxă; imagini salvabile pe PC"
+    ],
+    "hu": [
+      "Teljesen automatikus vizsgálati folyamat",
+      "Erőmérő cellás, zárt hurkú terhelésszabályozás",
+      "Programozható kezelőpanel színes LCD-vel",
+      "Parallaxismentes mérés; képek PC-re menthetők"
+    ],
+    "en": [
+      "Fully automatic test procedure",
+      "Closed-loop load control via load cells",
+      "Programmable panel with colour LCD",
+      "No parallax error; images can be saved to a PC"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Laboratoare de încercări",
+      "Tratament termic",
+      "Controlul calității în producție"
+    ],
+    "hu": [
+      "Anyagvizsgáló laborok",
+      "Hőkezelés",
+      "Gyártásközi minőségellenőrzés"
+    ],
+    "en": [
+      "Testing laboratories",
+      "Heat treatment",
+      "Production quality control"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Domeniu de sarcină",
+        "hu": "Terhelési tartomány",
+        "en": "Load range"
+      },
+      "value": {
+        "ro": "1 – 250 kgf"
+      }
+    },
+    {
+      "label": {
+        "ro": "Metode",
+        "hu": "Módszerek",
+        "en": "Methods"
+      },
+      "value": {
+        "ro": "Rockwell, Rockwell superficial, Vickers, Brinell"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Durimetru universal KB 150 R 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-universal-kb-150-r.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-fix-de-banc-ernst-at130-d",
+    "durimetru-universal-kb-250-bvrz",
+    "durimetru-universal-kb-3000",
+    "durimetru-fix-de-banc-ernst-esatest-mtr"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-universal-kb-150-r.html"
+}

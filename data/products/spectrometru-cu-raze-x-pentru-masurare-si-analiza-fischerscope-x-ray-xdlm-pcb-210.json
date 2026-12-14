@@ -1,0 +1,51 @@
+{
+  "id": "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdlm-pcb-210",
+  "order": 2330,
+  "featured": false,
+  "name": {
+    "ro": "Spectrometru cu raze X pentru măsurare și analiză FISCHERSCOPE X-RAY XDLM-PCB 210",
+    "hu": "FISCHERSCOPE X-RAY XDLM-PCB 210 XRF mérő- és elemző spektrométer",
+    "en": "FISCHERSCOPE X-RAY XDLM-PCB 210 XRF measuring & analysis spectrometer"
+  },
+  "slug": {
+    "ro": "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdlm-pcb-210",
+    "hu": "fischerscope-x-ray-xdlm-pcb-210-xrf-mero-es-elemzo-spektrometer",
+    "en": "fischerscope-x-ray-xdlm-pcb-210-xrf-measuring-and-analysis-spectrometer"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdlm-pcb-210-1.jpg"
+  ],
+  "short": {
+    "ro": "Aparat pentru măsurarea grosimii de strat și analiza a materialelor : FISCHERSCOPE® X-RAY XDLM®-PCB 210 Instrument \"entry-level\" robust, cu diafragma și filtru fixe, tub de raze X micro-focus, tub proporțional…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Aparat pentru măsurarea grosimii de strat și analiza a materialelor : FISCHERSCOPE® X-RAY XDLM®-PCB 210<br> Instrument \"entry-level\" robust, cu diafragma și filtru fixe, tub de raze X micro-focus, tub proporțional ca detector de raze X și suprafața de expunere proba fixa.</p><p><strong>Opțiuni:</strong><br> Direcție de măsurare: de jos în sus, aceasta permite poziționarea rapidă și ușoară a mostrei.<br> <em>Masă deplasabilă în axele Y/X, motorizată și programabilă, deplasare maxim 450 x 300 mm (17,7 x 11,8 în)</em></p><p><strong>Domenii tipice de aplicare</strong></p><p>Măsurătorile de acoperiri funcționale în electronică și industria semiconductoare;<br> Determinarea compoziției din băi de galvanizare;<br> Măsurători automate, de exemplu în controlul calității.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "instrument-pentru-masura-si-analiza-fischerscope-xdal",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul",
+    "analiza-metalelor-pretioase-cu-goldscope",
+    "analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer"
+  ],
+  "source": "https://www.grimascontrol.ro/spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdlm-pcb-210.html"
+}

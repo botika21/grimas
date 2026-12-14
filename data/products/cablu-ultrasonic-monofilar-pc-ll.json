@@ -1,0 +1,48 @@
+{
+  "id": "cablu-ultrasonic-monofilar-pc-ll",
+  "order": 440,
+  "featured": false,
+  "name": {
+    "ro": "Cablu ultrasonic monofilar PC-LL",
+    "hu": "PC-LL egyes ultrahangos kábel",
+    "en": "PC-LL single ultrasonic cable"
+  },
+  "slug": {
+    "ro": "cablu-ultrasonic-monofilar-pc-ll",
+    "hu": "pc-ll-egyes-ultrahangos-kabel",
+    "en": "pc-ll-single-ultrasonic-cable"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cablu-ultrasonic-monofilar-pc-ll-1.jpg"
+  ],
+  "short": {
+    "ro": "Cablu ultrasonic monofilar tip PC-LL Mufe : Lemo 1 - Lemo 1 Lungimea : 2 m Echivalent : PKLL 2",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Cablu ultrasonic monofilar tip PC-LL<br>Mufe : Lemo 1 - Lemo 1<br> Lungimea : 2 m<br> Echivalent : PKLL 2</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "cuplant-sonagel-ltht",
+    "cuplant-ultrasonic-sonatest-5w-recipient-metalic",
+    "cablu-ultrasonic-bifilar-tpc-lz",
+    "traductoare-sirius-sma4-45"
+  ],
+  "source": "https://www.grimascontrol.ro/cablu-ultrasonic-monofilar-pc-ll.html"
+}

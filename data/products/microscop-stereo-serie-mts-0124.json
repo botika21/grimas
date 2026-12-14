@@ -1,0 +1,45 @@
+{
+  "id": "microscop-stereo-serie-mts-0124",
+  "order": 1980,
+  "featured": false,
+  "name": {
+    "ro": "Microscop stereo Serie MTS 0124",
+    "hu": "MTS 0124 sorozatú sztereomikroszkóp",
+    "en": "MTS 0124 series stereo microscope"
+  },
+  "slug": {
+    "ro": "microscop-stereo-serie-mts-0124",
+    "hu": "mts-0124-sorozatu-sztereomikroszkop",
+    "en": "mts-0124-series-stereo-microscope"
+  },
+  "category": "microscopes-industrial",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/microscop-stereo-serie-mts-0124-1.jpg"
+  ],
+  "short": {
+    "ro": "Microscop stereo Serie MTS 0124 - instrumentde înaltă calitate construit special pentru aplicații în invatamantul superior ,laboratoare și industrie; - accesoriile numeroase permit un mare număr de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Microscop stereo Serie MTS 0124</p><p>- instrumentde înaltă calitate construit special pentru aplicații în invatamantul superior ,laboratoare și industrie;</p><p>- accesoriile numeroase permit un mare număr de configurații și fac ca acest aparat să fie foarte flexibil;</p><p>- la modelul de baza pot fi selectate două tipuri de ocular : binocular și trinocular</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Microscop stereo Serie MTS 0124 1",
+      "url": "https://www.grimascontrol.ro/fisiere/microscop-stereo-serie-mts-0124.pdf"
+    }
+  ],
+  "related": [
+    "microscop-stereo-serie-mzps-0850",
+    "microscoape-stereo"
+  ],
+  "source": "https://www.grimascontrol.ro/microscop-stereo-serie-mts-0124.html"
+}

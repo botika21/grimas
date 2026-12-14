@@ -1,0 +1,121 @@
+{
+  "id": "camera-de-termoviziune-model-testo-875",
+  "order": 490,
+  "featured": true,
+  "name": {
+    "ro": "Cameră de termoviziune testo 875",
+    "hu": "testo 875 hőkamera",
+    "en": "testo 875 thermal imaging camera"
+  },
+  "slug": {
+    "ro": "camera-de-termoviziune-testo-875",
+    "hu": "testo-875-hokamera",
+    "en": "testo-875-thermal-imaging-camera"
+  },
+  "category": "vt-thermal-cameras",
+  "brand": "testo",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "forensics",
+    "building-diagnostics",
+    "education",
+    "aerospace",
+    "automotive",
+    "waste",
+    "electronics",
+    "furniture",
+    "plastics",
+    "goods-inspection",
+    "maintenance",
+    "life-sciences",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/camera-de-termoviziune-model-testo-875-1.jpg",
+    "products/camera-de-termoviziune-model-testo-875-2.jpg",
+    "products/camera-de-termoviziune-model-testo-875-3.jpg"
+  ],
+  "short": {
+    "ro": "Cameră de termoviziune testo 875 cu detector de 160 × 120 pixeli, lentilă standard 32° × 23° și recunoașterea punctelor calde/reci.",
+    "hu": "testo 875 hőkamera 160 × 120 pixeles detektorral, 32° × 23°-os normál objektívvel és meleg/hideg pont felismeréssel.",
+    "en": "testo 875 thermal imager with 160 × 120 pixel detector, 32° × 23° standard lens and hot/cold spot detection."
+  },
+  "description": {
+    "ro": "<p>Camera de termoviziune testo 875-1, detector cu 160 x 120 pixeli, cu o sensibilitate termică de &lt;80mK și lentile standard 32°. Într-o carcasă robustă, inclusiv soft, husă de protecție, curea de transport, card SD, cablu USB, material de curățare a lentilelor, alimentator, baterie reăncărcabilă Li-ion și trepied</p><p>Avantaje produs:</p><p>Tip detector 160 x 120 pixeli<br> Lentile standard de calitate foarte bună 32° x 23°<br> Recunoștere punct cald/rece<br> Mod de operare solar</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Detector 160 × 120 pixeli",
+      "Lentilă standard 32° × 23°",
+      "Recunoaștere punct cald/rece",
+      "Mod de operare solar"
+    ],
+    "hu": [
+      "160 × 120 pixeles detektor",
+      "32° × 23°-os normál objektív",
+      "Meleg/hideg pont felismerés",
+      "Napelemes üzemmód"
+    ],
+    "en": [
+      "160 × 120 pixel detector",
+      "32° × 23° standard lens",
+      "Hot/cold spot recognition",
+      "Solar mode"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Diagnosticarea clădirilor",
+      "Mentenanță electrică și mecanică",
+      "Instalații fotovoltaice"
+    ],
+    "hu": [
+      "Épületdiagnosztika",
+      "Villamos és gépészeti karbantartás",
+      "Napelemes rendszerek"
+    ],
+    "en": [
+      "Building diagnostics",
+      "Electrical and mechanical maintenance",
+      "Solar installations"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Detector",
+        "hu": "Detektor",
+        "en": "Detector"
+      },
+      "value": {
+        "ro": "160 × 120 px"
+      }
+    },
+    {
+      "label": {
+        "ro": "Câmp vizual",
+        "hu": "Látószög",
+        "en": "Field of view"
+      },
+      "value": {
+        "ro": "32° × 23°"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Camera de termoviziune Model Testo 875 1",
+      "url": "https://www.grimascontrol.ro/fisiere/camera-de-termoviziune-875-si-875i.pdf"
+    }
+  ],
+  "related": [
+    "camera-de-termoviziune-model-testo-870"
+  ],
+  "source": "https://www.grimascontrol.ro/camera-de-termoviziune-model-testo-875.html"
+}

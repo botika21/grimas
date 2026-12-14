@@ -1,0 +1,60 @@
+{
+  "id": "masina-de-inglobat-ecopress-102-103",
+  "order": 1560,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de înglobat Ecopress 102/103",
+    "hu": "Ecopress 102/103 beágyazó prés",
+    "en": "Ecopress 102/103 mounting press"
+  },
+  "slug": {
+    "ro": "masina-de-inglobat-ecopress-102-103",
+    "hu": "ecopress-102-103-beagyazo-pres",
+    "en": "ecopress-102-103-mounting-press"
+  },
+  "category": "sample-prep-mounting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-inglobat-ecopress-102-103-1.jpg",
+    "products/masina-de-inglobat-ecopress-102-103-2.jpg"
+  ],
+  "short": {
+    "ro": "Modelele ECOPRESS au acționare electrohidraulică ce nu necesită aer comprimat. Proba este eliminata foarte repede și foarte lin.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Modelele ECOPRESS au acționare electrohidraulică ce nu necesită aer comprimat.</p><p>Proba este eliminata foarte repede și foarte lin. Toate componentele hidraulice sunt adapostite într-o cutie ergonomica și foarte rezistenta.</p><p>Ecopress 102/202 au posibilitatea de a stoca până la 25 de programe create. Pe displayul touch screen sunt afișate date din program și instructiuni din program.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de inglobat Ecopress 102 103 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-inglobat-ecopress-102-103.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-inglobat-ecopress-202",
+    "masina-de-inglobat-ecopress-52"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-inglobat-ecopress-102-103.html"
+}

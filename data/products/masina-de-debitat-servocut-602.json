@@ -1,0 +1,62 @@
+{
+  "id": "masina-de-debitat-servocut-602",
+  "order": 1490,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de debitat Servocut 602",
+    "hu": "Servocut 602 darabológép",
+    "en": "Servocut 602 cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-servocut-602",
+    "hu": "servocut-602-darabologep",
+    "en": "servocut-602-cut-off-machine"
+  },
+  "category": "sample-prep-cutting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-debitat-servocut-602-1.jpg",
+    "products/masina-de-debitat-servocut-602-2.jpg"
+  ],
+  "short": {
+    "ro": "Mașina programabilă pentru tăierea specimenelor mari și multiple, capacitatea de a lucra cu discuri de debitare până la Ø600 mm, capacitate de tăiere până la Ø225 mm de material masiv, 100Hx500D mm pentru…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina programabilă pentru tăierea specimenelor mari și multiple, capacitatea de a lucra cu discuri de debitare până la Ø600 mm, capacitate de tăiere până la Ø225 mm de material masiv, 100Hx500D mm pentru epruvete dreptunghiulare (capacitatea de tăiere poate fi mărită până la 200Hx550D mm cu funcția opțională de tăiere combinată), motor de tăiere puternic de 15 kW<br> cu sistem unic de protecție a curelei, cu sistem electronic de frânare, cu viteză variabilă a discului de tăiere 600-2400 RPM, posibilitatea de a seta viteza periferică fixă a roții de tăiere de la 20 la 60 m/s, sistem de afișare și protecție la suprasarcină, masă precisă acționată de servomotor și mișcarea roții pentru o poziționare precisă și rapidă, joystick cu viteză reglabilă control reglabil, masă din oțel inoxidabil (772x710 mm) cu un interval de mișcare pe axa Y de 560 mm, sistem de poziționare a roții de tăiere acționat de servomotor pe axa X,<br> interval de poziționare de 540 mm pe axa X, inclusiv metode avansate de tăiere:\"Tăiere paralelă în serie\" pentru tăierea mai multor bucăți dintr-un specimen în mod automat într-un singur ciclu. \"Multi Target Cutting\" (tăiere cu mai multe ținte) pentru tăierea a până la 20 de specimene diferite prinse în clește.pe masă pentru a fi tăiate automat într-un singur ciclu. Programabil cu control cu ecran tactil HMI de 9,7\", unitate de control Siemens PLC, măsurare automată a diametrului discului de tăiere și ajustarea automată a poziției de pornire în funcție de uzura roții de tăiere,Sistemul de poziționare permite fixarea simultană a mai multor componente, cu sisteme automate de tăiere prin așchiere și de tăiere cu alimentare automată a mesei, cu control automat al avansului de tăiere, cu metode de tăiere extra avansate:\"Multi-Target Cutting\", \"Serial Parallel Cutting\", \"Rapid Pulse Cutting\", tăiere cu oscilație a mesei, tăiere cu alimentare automată, tăiere automată prin tăiere cu tocare, tăiere cu alimentare automată a mesei, tăiere cu joystick\". Iluminare puternică cu LED-uri, construcție robustă.</p><p>Gata de funcționare.</p><p>Fără dispozitive de prindere, fără rezervor de răcire cu recirculare.</p><p>Include un set standard de consumabile de tăiere compus din;</p><p>*Un sortiment de 10 discuri de debitare cu diametrul de 600 mm.<br> *5 l de lichid de răcire METCOOL.</p><p>400 V, 3 faze, 50/60 Hz.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de debitat Servocut 602 1",
+      "url": "https://www.grimascontrol.ro/fisiere/servocut-602%20(2)-1690971090.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-micracut-202",
+    "masina-de-debitat-micracut-152",
+    "masina-de-debitat-servocut-502",
+    "masina-de-debitat-metacut-302"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-servocut-602.html"
+}

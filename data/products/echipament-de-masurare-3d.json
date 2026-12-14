@@ -1,0 +1,42 @@
+{
+  "id": "echipament-de-masurare-3d",
+  "order": 1070,
+  "featured": false,
+  "name": {
+    "ro": "Echipament de măsurare 3D",
+    "hu": "3D mérőberendezés",
+    "en": "3D measuring equipment"
+  },
+  "slug": {
+    "ro": "echipament-de-masurare-3d",
+    "hu": "3d-meroberendezes",
+    "en": "3d-measuring-equipment"
+  },
+  "category": "length-measurement",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/echipament-de-masurare-3d-1.jpg"
+  ],
+  "short": {
+    "ro": "Dispozitiv 3D de măsurare pentru armături de construcție, tije, benzi, secțiuni, etc Specificații tehnice: Capacitate de măsurare: 100 x 100 x 2,000/ 2,500/ 3,000 mm (sau altele la cerere) Strângere pneumatică…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Dispozitiv 3D de măsurare pentru armături de construcție, tije, benzi, secțiuni, etc</p><p>Specificații tehnice:</p><p>Capacitate de măsurare: 100 x 100 x 2,000/ 2,500/ 3,000 mm (sau altele la cerere)<br> Strângere pneumatică a pieselor de testare</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "echipament-de-masurare-1d-heavy-model-stationar",
+    "echipament-de-control-al-lungimii-de-banda-1d",
+    "echipament-de-masurare-1d-heavy-model-de-banc",
+    "echipament-de-masurare-1d-light"
+  ],
+  "source": "https://www.grimascontrol.ro/echipament-de-masurare-3d.html"
+}

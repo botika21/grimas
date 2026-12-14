@@ -1,0 +1,50 @@
+{
+  "id": "video-endoscop-wohler-vis-700",
+  "order": 2610,
+  "featured": false,
+  "name": {
+    "ro": "Video endoscop Wöhler VIS 700",
+    "hu": "Wöhler VIS 700 videoendoszkóp",
+    "en": "Wöhler VIS 700 video endoscope"
+  },
+  "slug": {
+    "ro": "video-endoscop-wohler-vis-700",
+    "hu": "wohler-vis-700-videoendoszkop",
+    "en": "wohler-vis-700-video-endoscope"
+  },
+  "category": "vt-endoscopes",
+  "brand": "wohler",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/video-endoscop-wohler-vis-700-1.jpg"
+  ],
+  "short": {
+    "ro": "Camera de inspecție Wohler VIS 700 oferă caracteristici flexibile necesare pentru o varietate de aplicații de inspecție.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Camera de inspecție Wohler VIS 700 oferă caracteristici flexibile necesare pentru o varietate de aplicații de inspecție. Wohler VIS 700 este o cameră de inspecție ideală pentru conductele de apă reziduală, gazele de ardere și liniile de ventilație, precum și aplicațiile NDT și instalațiile sanitare.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Video Endoscop WOHLER VIS 700 1",
+      "url": "https://www.grimascontrol.ro/fisiere/video-endoscop-wohler-vis-700.pdf"
+    }
+  ],
+  "related": [
+    "boroscop-hirox-mx-stz",
+    "sonda-boroscop-br-17cam-5-metri",
+    "videoscop-wohler-vis-350",
+    "br-9cam-5m-sonda-boroscop-inlocuire-camera-de-9mm"
+  ],
+  "source": "https://www.grimascontrol.ro/video-endoscop-wohler-vis-700.html"
+}

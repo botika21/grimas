@@ -1,0 +1,53 @@
+{
+  "id": "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step",
+  "order": 290,
+  "featured": false,
+  "name": {
+    "ro": "Aparate staționare pentru măsurarea grosimii de strat COULOSCOPE CMS STEP",
+    "hu": "COULOSCOPE CMS STEP asztali coulometriás rétegvastagság-mérő",
+    "en": "COULOSCOPE CMS STEP benchtop coulometric thickness gauge"
+  },
+  "slug": {
+    "ro": "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step",
+    "hu": "couloscope-cms-step-asztali-coulometrias-retegvastagsag-mero",
+    "en": "couloscope-cms-step-benchtop-coulometric-thickness-gauge"
+  },
+  "category": "coating-coulometric",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step-1.jpg",
+    "products/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step-2.jpg",
+    "products/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step-3.jpg"
+  ],
+  "short": {
+    "ro": "COULOSCOPE CMS STEP Unitate staționară pentru măsurarea potențialelor diferențe în sisteme multi-strat, acc.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>COULOSCOPE CMS STEP</strong></p><p>Unitate staționară pentru măsurarea potențialelor diferențe în sisteme multi-strat, acc. la-testul STEP, precum și pentru măsurarea prin coulometrie, a grosimii acoperirilor metalice, straturi individuale sau multi-strat, pe aproape toate pe bazele-substrat metalice sau nemetalice.</p><p><strong>Caracteristici:</strong></p><ul><li>Utilizează metoda coulometrica conform normelor : DIN EN ISO 2177 și 50022 și ASTM B764.</li><li>Cu acest instrument, eventualele diferențe între acoperirile electrochimice de nichel pot fi măsurate cu ușurință.</li><li>Acesta măsoară, de asemenea, grosimea acoperirilor de purtatoare din: cupru, acoperiri multistrat de nichel și acoperiri cromate.</li></ul><p><strong>Domenii tipice de aplicare:</strong></p><ul><li>Inspecția la recepție a pieselor finite, de exemplu: ornamente cromate (cu nichel duplex), în industria de automobile</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparate stationare pentru masurarea grosimii de strat COULOSCOPE CMS STEP 1",
+      "url": "https://www.grimascontrol.ro/fisiere/couloscope-cms-step.pdf"
+    }
+  ],
+  "related": [
+    "materiale-consumabile-pentru-instrumentele-couloscope",
+    "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms"
+  ],
+  "source": "https://www.grimascontrol.ro/aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step.html"
+}

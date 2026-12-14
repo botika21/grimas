@@ -1,0 +1,53 @@
+{
+  "id": "cuplant-sonagel-w",
+  "order": 640,
+  "featured": false,
+  "name": {
+    "ro": "Cuplant Sonagel W",
+    "hu": "Sonagel W csatolóközeg",
+    "en": "Sonagel W couplant"
+  },
+  "slug": {
+    "ro": "cuplant-sonagel-w",
+    "hu": "sonagel-w-csatolokozeg",
+    "en": "sonagel-w-couplant"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cuplant-sonagel-w-1.jpg"
+  ],
+  "short": {
+    "ro": "Cuplant pe baza de apa, pentru temperaturi normale: Tip : SONAGEL W Modul de ambalare : Bidon de 5 Litri Aparență : gel galben deschis Punctul de aprindere : nu este inflamabil Valoare PH : 7,5 – 8,5…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Cuplant pe baza de apa, pentru temperaturi normale:</h3><p>Tip : SONAGEL W<br> Modul de ambalare : Bidon de 5 Litri<br> Aparență : gel galben deschis<br> Punctul de aprindere : nu este inflamabil<br> Valoare PH : 7,5 – 8,5<br> Solubilitate : solubil în apă<br> Sulfuri : &lt; 50 PPM <br> Halogeni : &lt; 50 PPM<br> Coroziune : necoroziv la cele mai multe metale<br> Temperatura de utilizare : de la - 10° C până la + 60° C<br> Îndepărtare : apă, alcool sau solvent similar.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cuplant SONAGEL W 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Sonagel%20Couplants-1707734754.pdf"
+    }
+  ],
+  "related": [
+    "cuplant-sonagel-ltht",
+    "traductoare-sirius-lmm4-24",
+    "cablu-ultrasonic-bifilar-tpc-lz",
+    "carucior-purtator-pentru-defectoscop-ultrasonic-gritester"
+  ],
+  "source": "https://www.grimascontrol.ro/cuplant-sonagel-w.html"
+}

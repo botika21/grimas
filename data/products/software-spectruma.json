@@ -1,0 +1,42 @@
+{
+  "id": "software-spectruma",
+  "order": 2260,
+  "featured": false,
+  "name": {
+    "ro": "Software Spectruma",
+    "hu": "Spectruma szoftver",
+    "en": "Spectruma software"
+  },
+  "slug": {
+    "ro": "software-spectruma",
+    "hu": "spectruma-szoftver",
+    "en": "spectruma-software"
+  },
+  "category": "gdoes",
+  "brand": "spectruma",
+  "industries": [],
+  "images": [
+    "products/software-spectruma-1.jpg"
+  ],
+  "short": {
+    "ro": "WinGDOES Programul de operare pentru seria de instrumente GDA Programul de operare pentru seria de instrumente GDA, WinGDOES, este un software ușor de utilizat dezvoltat de Spectruma®.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>WinGDOES</strong><br> Programul de operare pentru seria de instrumente GDA</p><p>Programul de operare pentru seria de instrumente GDA, WinGDOES, este un software ușor de utilizat dezvoltat de Spectruma®. În seria 5.x, anumite opțiuni au fost omise din cauza lipsei suportului pentru drivere pentru spectrometrele și componentele mai vechi, ceea ce a dus la simplificări. Cu toate acestea, programul include numeroase îmbunătățiri și îmbunătățiri minore în toate părțile, precum și actualizări constante pentru a sprijini componentele instrumentelor nou introduse sau îmbunătățite. Noua versiune evidențiază următoarele caracteristici cheie.</p><ul><li><strong>WinGDOES 5.5</strong></li></ul><p>WinGDOES 5.5 - Redefinirea analizei materialelor cu niveluri de precizie și performanță de neegalat.</p><p>Acest lucru este nou - Monocromator: Datele obținute în timpul scanării sunt preprocesate pentru a permite o reprofilare mai fiabilă.<br> Filtrarea datelor brute a fost îmbunătățită pentru a include o medie mobilă ponderată, în plus față de media mobilă simplă.<br> Suprapunerile profilului de adâncime sunt acum mai ușor de utilizat, cu o gestionare îmbunătățită a deplasării curbei, a ajustării graficului și a selecției canalelor.<br> Inserarea canalelor CCD aproape de 200 nm este acum mai convenabilă, deoarece proprietățile de calibrare ale cipului relevant sunt mai bine luate în considerare.<br> Corecția de tip a fost îmbunătățită, cu opțiunea pentru o nouă normalizare la 100% după corecția de tip, dacă este necesar. De asemenea, este posibilă corecția aditivă a tipului pentru conținutul zonei de trasare.<br> Au fost aduse îmbunătățiri suplimentare pentru ecranele cu rezoluție ridicată.</p><ul><li><strong>WinGDOES 5.4</strong></li></ul><p>Programul nostru actualizat de analiză GDOES, WinGDOES 5.4, dispune de o serie de caracteristici îmbunătățite care sporesc în mod semnificativ precizia și eficiența analizei probelor de material.</p><p>Filtrarea datelor brute a fost îmbunătățită pentru a include o medie mobilă ponderată, în plus față de media mobilă simplă.<br> Suprapunerile profilului de adâncime sunt acum mai ușor de utilizat, cu o gestionare îmbunătățită a deplasării curbei, a ajustării graficului și a selecției canalelor.<br> Inserarea canalelor CCD aproape de 200 nm este acum mai convenabilă, deoarece proprietățile de calibrare ale cipului relevant sunt mai bine luate în considerare.<br> Corecția de tip a fost îmbunătățită, cu opțiunea pentru o nouă normalizare la 100% după corecția de tip, dacă este necesar. De asemenea, este posibilă corecția aditivă a tipului pentru conținutul zonei de trasare.<br> Au fost aduse îmbunătățiri suplimentare pentru ecranele cu rezoluție ridicată.</p><ul><li><strong>WinGDOES 5.3</strong></li></ul><p>Instalarea WinGDOES 5.3 este un proces simplu, care necesită un efort minim. Datele dvs. existente pot fi importate fără efort și utilizate fără probleme de compatibilitate.</p><p>Compatibilitate îmbunătățită cu cele mai recente generații de dispozitive: Actualizarea include o citire mai rapidă a informațiilor despre dispozitiv, timpi de integrare CCD optimizați pentru instrumente îmbunătățite și o viteză crescută de citire a spectrelor CCD, permițând achiziționarea mai multor date în mai puțin timp.</p><p>Evitarea erorilor utilizatorului: Software-ul oferă o mai bună identificare a setărilor metodelor incompatibile și încorporează verificarea semnalului în timpul calibrării, recalibrării și măsurătorilor de analiză medie pentru a detecta automat citirile eronate.</p><p>Funcții de suprapunere: Utilizatorii pot defini o secvență de culori personalizată pentru suprapuneri.</p><p>Mai ușor de actualizat: WinGDOES dispune acum de verificări automate ale versiunii online la intervale specificate, permițând utilizatorilor să descarce și să actualizeze la cea mai recentă versiune fără efort, cu câteva clicuri.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "spectruma-gda-alpha",
+    "spectruma-gda-550-hr",
+    "spectruma-gda-650-hr",
+    "spectruma-gda-750-hr"
+  ],
+  "source": "https://www.grimascontrol.ro/software-spectruma.html"
+}

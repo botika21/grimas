@@ -1,0 +1,45 @@
+{
+  "id": "instalatie-de-testare-la-indoire-plc-sezut-si-spatar",
+  "order": 1220,
+  "featured": false,
+  "name": {
+    "ro": "Instalație PLC de testare la încovoiere pentru șezut și spătar",
+    "hu": "PLC-vezérlésű hajlítóvizsgáló berendezés üléshez és háttámlához",
+    "en": "PLC bending test rig for seats and backrests"
+  },
+  "slug": {
+    "ro": "instalatie-plc-de-testare-la-incovoiere-pentru-sezut-si-spatar",
+    "hu": "plc-vezerlesu-hajlitovizsgalo-berendezes-uleshez-es-hattamlahoz",
+    "en": "plc-bending-test-rig-for-seats-and-backrests"
+  },
+  "category": "mechanical-furniture",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/instalatie-de-testare-la-indoire-plc-sezut-si-spatar-1.jpg"
+  ],
+  "short": {
+    "ro": "Dispozitiv de testare prin alternarea îndoirilor a mobilierului pentru șezut. Test de performanța a scaunului și a spatarului : • Scaun / Spătar = sarcina conform normelor BIFMA X5.1, EN 581-2, EN 1335, EN…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Dispozitiv de testare prin alternarea îndoirilor a mobilierului pentru șezut.</p><p>Test de performanța a scaunului și a spatarului :</p><p>• Scaun / Spătar = sarcina conform normelor BIFMA X5.1, EN 581-2, EN 1335, EN 1728, BS 5459</p><p>Date tehnice:<br> • controler PLC \"Calmar I\"; numărul de cicluri și timpul ciclului poate fi setat în mod arbitrar; parametrizare prin intermediul ecranului tactil<br> • 1 axa de testare pentru spătar până la 1200N;</p><p>• 1 axa de testare pentru scaun până la 1600N;</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Instalatie de testare la indoire PLC - sezut si spatar 1",
+      "url": "https://www.grimascontrol.ro/fisiere/instalatie-de-testare-la-indoire-plc---sezut-si-spatar.pdf"
+    }
+  ],
+  "related": [
+    "dispozitiv-de-testare-pivotant",
+    "dispozitiv-de-testare-pentru-scaunele-auto"
+  ],
+  "source": "https://www.grimascontrol.ro/instalatie-de-testare-la-indoire-plc---sezut-si-spatar.html"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "masina-de-testare-universala-inspekt-table-duo",
+  "order": 1720,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de testare universală INSPEKT TABLE DUO",
+    "hu": "INSPEKT TABLE DUO univerzális anyagvizsgáló gép",
+    "en": "INSPEKT TABLE DUO universal testing machine"
+  },
+  "slug": {
+    "ro": "masina-de-testare-universala-inspekt-table-duo",
+    "hu": "inspekt-table-duo-univerzalis-anyagvizsgalo-gep",
+    "en": "inspekt-table-duo-universal-testing-machine"
+  },
+  "category": "mechanical-universal",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/masina-de-testare-universala-inspekt-table-duo-1.jpg"
+  ],
+  "short": {
+    "ro": "Mașini de testare a materialelor de 5 sau 10 KN Mașinile de testare Inspekt Table Duo sunt adecvate în special pentru aplicații standard în domeniul de control al calității.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașini de testare a materialelor de 5 sau 10 KN<br>Mașinile de testare Inspekt Table Duo sunt adecvate în special pentru aplicații standard în domeniul de control al calității. Din cauza cererii mari pentru mașini de testare cost-eficiente, Inspekt Table Duo a fost echipată cu un cadru de sarcină simplă, dar multifuncțională. În funcție de cerințele și complexitatea sarcinii de testare, este posibil să efectueze teste cu sau fără un computer extern.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina De Testare Universala Inspekt Table DUO 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-table-blue.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-testare-universala-inspekt-100-kn-la-1500-kn",
+    "masina-de-testare-universala-inspekt-table-250-kn",
+    "masina-de-testare-universala-inspekt-solo"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-testare-universala-inspekt-table-duo.html"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdv-i",
+  "order": 2340,
+  "featured": false,
+  "name": {
+    "ro": "Spectrometru cu raze X pentru măsurare și analiză FISCHERSCOPE X-RAY XDV-μ PCB",
+    "hu": "FISCHERSCOPE X-RAY XDV-μ PCB XRF mérő- és elemző spektrométer",
+    "en": "FISCHERSCOPE X-RAY XDV-μ PCB XRF measuring & analysis spectrometer"
+  },
+  "slug": {
+    "ro": "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdv-u-pcb",
+    "hu": "fischerscope-x-ray-xdv-u-pcb-xrf-mero-es-elemzo-spektrometer",
+    "en": "fischerscope-x-ray-xdv-u-pcb-xrf-measuring-and-analysis-spectrometer"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdv-i-1.jpg"
+  ],
+  "short": {
+    "ro": "Spectrometru cu raze X pentru măsurarea grosimii de strat și analiza a materialelor FISCHERSCOPE® X-RAY XDV®-μ PCB Echipat cu optica polycapilara cu raze X pentru măsurători pe componente foarte mici; Punct de…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Spectrometru cu raze X pentru măsurarea grosimii de strat și analiza a materialelor <strong>FISCHERSCOPE® X-RAY XDV®-μ PCB</strong></p><p>Echipat cu optica polycapilara cu raze X pentru măsurători pe componente foarte mici;<br> Punct de măsurare opțional aprox. Ø 20 pm (0,8 mii) sau Ø 10 pm (0,4 mii) FWHM la Mo-Kα;<br> Intensități foarte mari, prin urmare precizie mai buna chiar și pentru acoperiri foarte subțiri, precizie de măsurare &lt;1 nm<br> Masă programabile în axele X/Y cu motor, deplasare maximă 450 x 300 mm (17,7 x 11,8 în)</p><p><strong>Domenii tipice de aplicare</strong></p><p>Măsurători de acoperiri funcționale în electronică și industria semiconductoare;<br> Măsurătorile privind componentele plate foarte mici și structuri de circuite imprimate;<br> Analiza de acoperiri foarte subțiri, de exemplu acoperiri de aur/paladiu de ≤ 0,1 pm (0.004 mils);<br> Determinarea sistemelo complexe multi-strat;<br> Măsurători automate, de exemplu, în controlul calității</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "analiza-metalelor-pretioase-cu-fischerscope-xan250",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200",
+    "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdlm-pcb-210",
+    "spectrometru-pentru-masurare-si-analiza-fischerscope-x-ray-xulm-pcb"
+  ],
+  "source": "https://www.grimascontrol.ro/spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdv-i.html"
+}

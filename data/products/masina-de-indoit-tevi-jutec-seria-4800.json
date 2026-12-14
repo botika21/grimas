@@ -1,0 +1,49 @@
+{
+  "id": "masina-de-indoit-tevi-jutec-seria-4800",
+  "order": 1520,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de îndoit țevi JUTEC seria 4800",
+    "hu": "JUTEC 4800 sorozat csőhajlító gép",
+    "en": "JUTEC 4800 Series pipe bending machine"
+  },
+  "slug": {
+    "ro": "masina-de-indoit-tevi-jutec-seria-4800",
+    "hu": "jutec-4800-sorozat-csohajlito-gep",
+    "en": "jutec-4800-series-pipe-bending-machine"
+  },
+  "category": "pipe-bending-semi",
+  "brand": "jutec",
+  "industries": [],
+  "images": [
+    "products/masina-de-indoit-tevi-jutec-seria-4800-1.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-4800-2.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-4800-3.jpg"
+  ],
+  "short": {
+    "ro": "Dispozitiv de îndoire cu dorn și strângere rapidă cu excentric pentru fixarea țevilor . Unitate de îndoire compacta, cu dorn detașabil ce oferă avantaje la locul de instalare a mașinii.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Dispozitiv de îndoire cu dorn și strângere rapidă cu excentric pentru fixarea țevilor . Unitate de îndoire compacta, cu dorn detașabil ce oferă avantaje la locul de instalare a mașinii. Prin intermediul unei înregistrări direct pe axa de îndoire se realizează curbari de maximă acuratețe. Setarea unghiului de îndoire se face ușor și rapid, prin intermediul unui ecran cu valoare nominală/reală. Pentru sarcini mai complexe pot fi memorate programele de îndoire, mașina memoreaza o secvență de unghi cu 9 îndoiri maxim pe geometrie, 60 de unghiuri individuale și 40 de secvențe în unghi de încovoiere (programe). Capul de îndoire, de sine stătător, poate fi ușor modificat pentru îndoire de pe stânga pe dreapta pentru geometrii complexe.</p><p>Uneltele de îndoire interconectabile permit modificarea rapidă pentru alte dimensiuni de țeavă. Unitatea deschisa permite îndoirea de cadre-balustrade din țevi cu o singura sudură. Programul mașinii calculează rapid lungimea tăiata, linia transversală, și unghiul de torsiune și de îndoire de fiecare data . Retragerea dornului poate fi programată și poate fi retras înainte de termen atunci când un anumit unghi de îndoire a fost realizat.</p><p><strong>Date tehnice:</strong><br> - Capacitate de îndoire: ø6-50 mm<br> - Raza de îndoire min/max 10-140 mm,<br> - Raze de îndoire standard 2xø<br> - Setare digitală a unghiului de îndoire(0,1°),<br> - Lungimea suportului mandrinei: 150/300/450/600 cm,<br> (chiar mai lungi ,cu construcție specială),<br> - Unghi de îndoire max 180°,<br> - Greutate 600-700 Kg (depinde de tipul constructiv),</p><p><strong>Aplicații în :</strong><br> - Sisteme de țevi hidraulice,<br> - Construcții de sisteme de țevi,<br> - Construcții de uzine (ex. Industria chimică),<br> - Prototipuri,</p><p><strong>Accesorii opționale :</strong><br> - Lubrifiere automată a mandrinei,<br> - Măsurători automate a lungimii și torsiunii,<br> - Display de 10” Touch screen,<br> - Raza de îndoire pina la 250 mm,<br> - Program de măsurare a țevilor pe PC<br> - Control total al functiilor pe bordul de comanda<br> (rotativ și deplasabil)</p><p>JUTEC Biegesystem 4800 from JuCad on Vimeo.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de indoit tevi Jutec Seria 4800 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-indoit-tevi-seria-4800.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-indoit-tevi-jutec-seria-5000",
+    "masina-de-indoit-tevi-jutec-10000",
+    "masina-de-indoit-tevi-jutec-seria-6000",
+    "masina-de-indoit-tevi-jutec-seria-7000-9000"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-indoit-tevi-jutec-seria-4800.html"
+}

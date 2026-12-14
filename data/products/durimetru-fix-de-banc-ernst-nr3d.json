@@ -1,0 +1,57 @@
+{
+  "id": "durimetru-fix-de-banc-ernst-nr3d",
+  "order": 910,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru de banc ERNST NR3D",
+    "hu": "ERNST NR3D asztali keménységmérő",
+    "en": "ERNST NR3D benchtop hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-de-banc-ernst-nr3d",
+    "hu": "ernst-nr3d-asztali-kemenysegmero",
+    "en": "ernst-nr3d-benchtop-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-fix-de-banc-ernst-nr3d-1.jpg",
+    "products/durimetru-fix-de-banc-ernst-nr3d-2.jpg"
+  ],
+  "short": {
+    "ro": "Durimetrul de banc Ernst- NR3D Permite testarea pieselor cu dimensiuni mari și forme complexe în scale Rockwell și Brinell.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Durimetrul de banc Ernst- NR3D</p><p>Permite testarea pieselor cu dimensiuni mari și forme complexe în scale Rockwell și Brinell. Poate măsura duritatea materialelor foarte dure, dar și a celor cu duritate redusa ca a materialelor plastice, înainte și după prelucrare sau tratament termic .</p><p><strong>Caracteristici tehnice : </strong></p><p>-<strong> Vârf de testare de tip DR</strong></p><p>(Standard Rockwell sarcină), preîncărcare 10kp (98N)</p><p>Rockwell 60kp (588N)</p><p>100kp (980N)</p><p>150kp (1471N)</p><p>Brinell 62.5kp (612N)</p><p>125kp (1226N)</p><p>187.5kp (1839N)</p><p>Scale selectabile : HRA - HRB - HRC - HRD- HRE - HRF - HRG - ASR - HRK - Brinell HB30</p><p>Alte scale la cerere : HB2.5 - HB5 - HB10 - HV60 - HV100 - SHORE D</p><p>Conform cu DIN, ISO și ASTM</p><p>-<strong> Vârf de testare de tip</strong><strong> DSR</strong></p><p>(Rockwell sarcină superficială), preîncărcare 3 kP (29.4N)</p><p>Rockwell 15kp (147N)</p><p>30kp (294N)</p><p>45kp (441N)</p><p>Brinell 10kp (98N)</p><p>15.6kp (153N)</p><p>31.2kp (306N)</p><p>Scale selectabile: HR15N - HR30N-HR45N - HR15T - HR30T - HR45T - HR15W - HR30W - HR45W - HR15X</p><p>Alte scale la cerere; HB2.5 - HB5 - HV10 - HV15 - HV30</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru fix de banc Ernst - NR3D 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-fix-de-banc-ernst---nr3d.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-universal-kb-150-r",
+    "durimetru-fix-de-banc-ernst-at130-d",
+    "durimetru-universal-kb-250-bvrz",
+    "durimetru-fix-de-banc-ernst-esatest-mtr"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-fix-de-banc-ernst---nr3d.html"
+}

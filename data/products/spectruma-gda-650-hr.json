@@ -1,0 +1,56 @@
+{
+  "id": "spectruma-gda-650-hr",
+  "order": 2390,
+  "featured": false,
+  "name": {
+    "ro": "Spectruma GDA 650 HR",
+    "hu": "Spectruma GDA 650 HR",
+    "en": "Spectruma GDA 650 HR"
+  },
+  "slug": {
+    "ro": "spectruma-gda-650-hr",
+    "hu": "spectruma-gda-650-hr",
+    "en": "spectruma-gda-650-hr"
+  },
+  "category": "gdoes",
+  "brand": "spectruma",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/spectruma-gda-650-hr-1.jpg"
+  ],
+  "short": {
+    "ro": "GDA 650 HR este un spectrometru robust GDOES (spectroscopie de emisie optică cu descărcare luminoasă) proiectat atât pentru controlul calității, cât și pentru aplicații de cercetare.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>GDA 650 HR</strong> este un spectrometru robust GDOES (spectroscopie de emisie optică cu descărcare luminoasă) proiectat atât pentru controlul calității, cât și pentru aplicații de cercetare. Proiectat pentru a face față sarcinilor solicitante 24 de ore din 24, 7 zile din 7, acesta se caracterizează printr-o întreținere ușoară. Versatilitatea este un punct forțe cheie al GDA 650 HR. Acest instrument de înaltă performanță permite analiza precisă atât a probelor conductoare de electricitate, cât și a celor neconductoare, oferind informații valoroase privind compoziția elementară a materialului și grosimea stratului.</p><p>Spectrometrul cu descărcare incandescentă GDA 650 HR utilizează tehnologia CCD de ultimă generație, oferind o combinație optimă de rezoluție și sensibilitate excepționale. Calea sa directă de lumină asigură pierderi minime de transmisie, garantând cele mai bune limite de detecție pentru analize precise. Acest lucru îl face o alegere ideală pentru clienții care caută atât precizie, cât și versatilitate.</p><p>Pentru a preveni contaminarea cu hidrocarburi, GDA 650 HR este echipat cu o pompă scroll. În plus, configurația standard include o sursă de descărcare incandescentă de înaltă frecvență, care permite analiza probelor neconductoare electric. Ca în cazul tuturor tipurilor noastre de instrumente, GDA 650 HR oferă o gamă largă de opțiuni suplimentare, îmbunătățind și mai mult capacitățile sale de a satisface diverse cerințe de analiza.</p><ol><li>Testarea suprafețelor pe baza proceselor de difuzie.</li><li>Analiza profilului de adâncime în medii de producție.</li><li>Examinarea proceselor de acoperire.</li><li>Analiza acoperirilor dure.</li><li>Evaluarea acoperirilor de zinc.</li><li>Versatilitate în selectarea canalelor.</li><li>Măsurarea probelor curbate și cu forme neobișnuite.</li><li>Evaluare cuprinzătoare a spectrului.</li><li>Extinderea continuă a metodelor analitice.</li></ol>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Spectruma GDA 650 HR 1",
+      "url": "https://www.grimascontrol.ro/fisiere/GDOES%20-%20Introduction-1725517450.pdf"
+    }
+  ],
+  "related": [
+    "spectruma-gda-550-hr",
+    "spectruma-gda-alpha",
+    "spectruma-gda-150-hr",
+    "software-spectruma"
+  ],
+  "source": "https://www.grimascontrol.ro/spectruma-gda-650-hr.html"
+}

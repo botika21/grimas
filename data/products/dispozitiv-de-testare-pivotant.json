@@ -1,0 +1,45 @@
+{
+  "id": "dispozitiv-de-testare-pivotant",
+  "order": 790,
+  "featured": false,
+  "name": {
+    "ro": "Dispozitiv de testare pivotant",
+    "hu": "Forgó vizsgálóberendezés",
+    "en": "Swivel test rig"
+  },
+  "slug": {
+    "ro": "dispozitiv-de-testare-pivotant",
+    "hu": "forgo-vizsgaloberendezes",
+    "en": "swivel-test-rig"
+  },
+  "category": "mechanical-furniture",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/dispozitiv-de-testare-pivotant-1.jpg"
+  ],
+  "short": {
+    "ro": "Teste pivotante pe role de mobilier și scaune Testarea rolelor, bazelor în x, subansamblelor și arcurilor cu gaz de pe scaune de mobilier conform DIN 4551, EN1335, NEN 1812 și BIFMA 5.1 • dispozitiv echipat cu…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Teste pivotante pe role de mobilier și scaune</p><p>Testarea rolelor, bazelor în x, subansamblelor și arcurilor cu gaz de pe scaune de mobilier conform DIN 4551, EN1335, NEN 1812 și BIFMA 5.1<br> • dispozitiv echipat cu 1 axa de încercare pneumatică controlată cu sarcină de 5kN de celule de sarcină și 1 electromotor de testare pe axa de rotație<br> • sarcini de până la 1500N<br> • teste extinse și software-ul de evaluare cu vizualizare<br> • terminale de suplimentare pentru 2 axe de încercare<br> • suport mobil pentru terminale suplimentare, PC-ul, tastatura și ecran<br> • sistem de blocare ușor pentru bazele în X și piesa de presiune</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Dispozitiv de testare pivotant 1",
+      "url": "https://www.grimascontrol.ro/fisiere/dispozitiv-de-testare-pivotant.pdf"
+    }
+  ],
+  "related": [
+    "dispozitiv-de-testare-pentru-scaunele-auto",
+    "instalatie-de-testare-la-indoire-plc-sezut-si-spatar"
+  ],
+  "source": "https://www.grimascontrol.ro/dispozitiv-de-testare-pivotant.html"
+}

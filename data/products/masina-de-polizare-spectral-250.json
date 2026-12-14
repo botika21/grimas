@@ -1,0 +1,59 @@
+{
+  "id": "masina-de-polizare-spectral-250",
+  "order": 1590,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de polizare Spectral 250",
+    "hu": "Spectral 250 köszörűgép",
+    "en": "Spectral 250 grinding machine"
+  },
+  "slug": {
+    "ro": "masina-de-polizare-spectral-250",
+    "hu": "spectral-250-koszorugep",
+    "en": "spectral-250-grinding-machine"
+  },
+  "category": "sample-prep-grinding",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "mineralogy",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-polizare-spectral-250-1.jpg",
+    "products/masina-de-polizare-spectral-250-2.jpg"
+  ],
+  "short": {
+    "ro": "Masa de polizare pentru spectroscopia probelor pregătite din oțel și fier, construcție ce nu permite vibrații, carcasa robustă facuta din oțel, motor puternic de 1,1kW, disc cu diametrul de 250mm, viteza…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Masa de polizare pentru spectroscopia probelor pregătite din oțel și fier, construcție ce nu permite vibrații, carcasa robustă facuta din oțel, motor puternic de 1,1kW, disc cu diametrul de 250mm, viteza rotationala de 2800rpm, oprirea rapidă a discului, prezintă o construcție special concepută pentru a aduna resturile ramase de la hartia abrazivă pe disc( nu necesită reparatia sau lipirea zonei), discul este acoperit pe jumatate de un capac ce permite polizarea doar pe un segment, cutie pentru praf, prezintă o priza pentru un exhaustor, ușor de curatat și gata de operațiuni, 230V, 1 faza, 50Hz</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de polizare Spectral 250 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-polizare-spectral-250.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-slefuit-si-polisat-automata-accura-102",
+    "masina-de-slefuit-forcipol-102-202",
+    "masina-de-slefuit-eloprep-102",
+    "masina-de-polizare-spectral-350"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-polizare-spectral-250.html"
+}

@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Heading font is self-hosted (Fontsource, weight axis only) – no external requests.
+   Body text uses the system UI font stack (zero download, best performance). */
+@import "@fontsource-variable/archivo/wght.css";
+
+@theme {
+  /* Brand – taken from the GRIMAS logo (yellow on near-black). */
+  --color-brand-50: #fffbe0;
+  --color-brand-100: #fff4b3;
+  --color-brand-200: #ffec80;
+  --color-brand-300: #ffe54d;
+  --color-brand-400: #ffe01f;
+  --color-brand-500: #ffdd00; /* logo yellow */
+  --color-brand-600: #e0c200;
+  --color-brand-700: #8a6d00; /* text-safe gold (AA on white) */
+  --color-ink-950: #121112;
+  --color-ink-900: #1d1b1c; /* logo black */
+  --color-ink-800: #2b292a;
+  --color-ink-700: #3d3a3b;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-display: "Archivo Variable", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --radius-card: 0.75rem;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 16px rgb(0 0 0 / 0.06);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-white font-sans text-zinc-800 antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-ink-900;
+    letter-spacing: -0.01em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-brand-500);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--color-ink-900);
+    border-radius: 2px;
+  }
+  [hidden] { display: none !important; }
+}
+
+@utility container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-60; }
+@utility btn-primary { @apply btn bg-brand-500 text-ink-900 hover:bg-brand-400; }
+@utility btn-dark { @apply btn bg-ink-900 text-white hover:bg-ink-700; }
+@utility btn-outline { @apply btn border border-zinc-300 bg-white text-ink-900 hover:border-ink-900; }
+@utility btn-ghost { @apply btn text-ink-900 hover:bg-zinc-100; }
+@utility btn-lg { @apply px-6 py-3 text-base; }
+
+@utility link { @apply font-medium text-ink-900 underline decoration-brand-500 decoration-2 underline-offset-4 hover:decoration-ink-900; }
+
+@utility eyebrow { @apply text-xs font-semibold tracking-[0.14em] text-brand-700 uppercase; }
+@utility section { @apply py-14 sm:py-20; }
+@utility section-title { @apply text-3xl font-bold sm:text-4xl; }
+
+@utility card { @apply rounded-[var(--radius-card)] border border-zinc-200 bg-white shadow-[var(--shadow-card)]; }
+
+@utility chip { @apply inline-flex items-center gap-1 rounded-full border border-zinc-300 bg-white px-3 py-1 text-sm text-zinc-700 hover:border-ink-900; }
+
+@utility badge { @apply inline-flex items-center rounded px-1.5 py-0.5 text-[11px] font-semibold tracking-wide uppercase; }
+@utility badge-todo { @apply badge border border-dashed border-amber-600 bg-amber-50 text-amber-800; }
+
+@utility field-label { @apply mb-1 block text-sm font-medium text-ink-900; }
+@utility field { @apply block w-full rounded-lg border border-zinc-300 bg-white px-3 py-2.5 text-sm text-ink-900 placeholder:text-zinc-500 focus:border-ink-900 focus:outline-none; }
+@utility checkbox { @apply mt-0.5 size-4 shrink-0 rounded border-zinc-400 accent-ink-900; }
+
+@layer components {
+  .chip[aria-pressed="true"], .chip.is-active { @apply border-ink-900 bg-ink-900 text-white; }
+  .field:focus-visible { box-shadow: 0 0 0 3px var(--color-brand-500); outline: none; }
+  .field[aria-invalid="true"] { @apply border-red-600; }
+  [aria-pressed="true"] > .pressed-on { display: inline; }
+  [aria-pressed="true"] > .pressed-off { display: none; }
+
+  /* Product description HTML imported from the original site */
+  .prose-product { @apply prose prose-zinc max-w-none prose-headings:font-display prose-li:my-0.5 prose-p:my-2 prose-ul:my-2 prose-table:text-sm; }
+
+  /* Scroll-snap slider */
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

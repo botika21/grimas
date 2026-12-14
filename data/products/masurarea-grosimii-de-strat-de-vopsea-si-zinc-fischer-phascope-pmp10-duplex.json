@@ -1,0 +1,60 @@
+{
+  "id": "masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex",
+  "order": 1800,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea grosimii de strat de vopsea și zinc Fischer PHASCOPE PMP10 DUPLEX",
+    "hu": "Fischer PHASCOPE PMP10 DUPLEX – festék- és cinkréteg-vastagság mérése",
+    "en": "Fischer PHASCOPE PMP10 DUPLEX – paint and zinc thickness"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex",
+    "hu": "fischer-phascope-pmp10-duplex-festek-es-cinkreteg-vastagsag-merese",
+    "en": "fischer-phascope-pmp10-duplex-paint-and-zinc-thickness"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex-1.jpg",
+    "products/masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex-2.jpg",
+    "products/masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex-3.jpg",
+    "products/masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex-4.jpg"
+  ],
+  "short": {
+    "ro": "PHASCOPE® PMP10 DUPLEX - împreună cu sonda ESG20 - a fost special conceput special pentru industria auto și de prelucrare a metalelor cu straturi de acoperire duble și pentru măsurarea acoperirilor duplex…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>PHASCOPE® PMP10 DUPLEX </strong></p><p>- împreună cu sonda <strong>ESG20 </strong>- a fost special conceput special pentru industria auto și de prelucrare a metalelor cu straturi de acoperire duble și pentru măsurarea acoperirilor duplex (vopsea pe zinc pe oțel sau fier). Grosimile straturilor de vopsea și zinc sunt înregistrate într-un singur proces de măsurare și afișate separat pe ecran. Datorită recunoașterii automate a materialului din substrat, straturile de vopsea pot fi de asemenea măsurate pe aluminiu fără a necesită o sondă suplimentară.</p><p><strong>Aplicații:</strong><br> • Prelucrarea foilor de metal<br> - Vopsea / zinc pe fier, de exemplu pe foile de tabla pentru tiglele metalice sau straturile de acoperire EPD subțiri;<br> - Vopsea pe aluminiu;<br> - Vopsea pe oțel;<br> • Tubulatura de frâne;<br> • Sârmă (plasă și zăbrele), de exemplu cărucioarele pentru cumpărături sau gardurile metalice zincate.</p><p><strong>PHASCOPE® PMP10 DUPLEX</strong> combină trei metode de măsurare :<br> • Metoda de inducție magnetică : DIN EN ISO 2178<br> pentru măsurarea grosimii totale a straturilor de vopsea și zinc pe fier;<br> • Metoda curenților turbionari sensibili la amplitudine : DIN EN ISO 2360<br> pentru măsurarea stratului de vopsea pe aluminiu<br> • Metoda curentilor turbionari sensibili de fază : ISO 21968<br> pentru măsurarea straturilor de zinc pe fier, indiferent de straturile vopsite</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masurarea grosimii de strat de vopsea si zinc Fischer PHASCOPE PMP10 DUPLEX 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-pentru-masurarea-grosimii-de-strat-fischer-phascope-pmp10-duplex.pdf"
+    }
+  ],
+  "related": [
+    "fischerscope-mms-automation",
+    "software-fischer-data-center",
+    "aparat-stationar-pentru-masurarea-grosimii-de-strat-fischerscope-mms-pc2",
+    "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex.html"
+}

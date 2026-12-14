@@ -1,0 +1,112 @@
+{
+  "id": "masina-de-indoit-tevi-jutec-seria-5000",
+  "order": 1530,
+  "featured": true,
+  "name": {
+    "ro": "Mașină de îndoit țevi JUTEC seria 5000",
+    "hu": "JUTEC 5000 sorozat csőhajlító gép",
+    "en": "JUTEC 5000 Series pipe bending machine"
+  },
+  "slug": {
+    "ro": "masina-de-indoit-tevi-jutec-seria-5000",
+    "hu": "jutec-5000-sorozat-csohajlito-gep",
+    "en": "jutec-5000-series-pipe-bending-machine"
+  },
+  "category": "pipe-bending-semi",
+  "brand": "jutec",
+  "industries": [
+    "pipe-bending"
+  ],
+  "images": [
+    "products/masina-de-indoit-tevi-jutec-seria-5000-1.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-5000-2.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-5000-3.jpg",
+    "products/masina-de-indoit-tevi-jutec-seria-5000-4.jpg"
+  ],
+  "short": {
+    "ro": "Mașină de îndoit țevi economică, cu acționare electrică, pentru raze de îndoire strânse; brațul de îndoire se convertește ușor din dreapta în stânga.",
+    "hu": "Gazdaságos, elektromos hajtású csőhajlító gép kis hajlítási sugarakhoz; a hajlítókar egyszerűen átállítható jobbos és balos hajlításra.",
+    "en": "Economical electrically driven pipe bender for tight bend radii; the bending arm converts easily from right-hand to left-hand bending."
+  },
+  "description": {
+    "ro": "<p><strong>Mașina de îndoit țevi Seria “5000”</strong></p><p>Mașină de îndoit economică cu acționare electrică pentru raze de îndoire strânse<br> Mașina de îndoit cu brat de îndoire independent poate fi ușor convertită din îndoire la dreapta la stânga pentru geometrii dificile. Sculele de îndoire plug-in permit conversia rapidă la alte dimensiuni de țevi. Sistemul hidraulic rapid pentru scurtarea timpilor neproductivi este un factor important pentru producția în serie.</p><p>Presiunea de strângere pentru strângerea țevilor poate fi reglată în mod optim. Controlul PLC (extensibil opțional prin stick USB) cu memorie de date și cea mai recentă interfață X2X, poate găzdui un număr aproape nelimitat de programe pentru unghiul de îndoire, dimensiunea liniară și unghiul de răsucire pentru max. 50 de secvențe de îndoire pe o lungime de tub. O bază de date liber programabilă pentru până la 200 de materiale este disponibilă pentru monitorizarea valorilor revenirii elastice.</p><p>Mașina are 2 moduri de funcționare: În \"Îndoire simplă\", lungimea și torsiunea curbelor între ele sunt afișate automat. În modul \"Îndoire controlată\", datele sunt stocate în prealabil și în timpul îndoirii se realizează o comparație permanentă între țintă și real.</p><p>Acest lucru exclude poziționarea incorectă în cadrul unei ferestre de toleranță și minimizează astfel rata de eroare legată de utilizator. Mesajele generale de eroare sunt afișate pe ecranul mare cu text complet. Retragerea dornului este programabilă și poate fi retras automat din timp atunci când se atinge unghiul de îndoire.</p><p>Acest lucru exclude poziționarea incorectă în cadrul unei ferestre de toleranță și minimizează astfel rata de eroare legată de utilizator. Mesajele generale de eroare sunt afișate pe ecranul mare cu text complet. Retragerea mandrinei este programabilă și poate fi retrasă automat din timp atunci când se atinge unghiul de îndoire.</p><p>Unitatea de acționare compactă cu suport de mandrină detașabil oferă avantaje pentru utilizarea la locul de asamblare, precum și pentru proiecte speciale cu o alimentare foarte mare cu tuburi și este disponibilă și ca variantă staționară cu un sistem de ordine pentru unelte și bare de mandrină. Alternativa low-cost la mașina CNC complet controlată.</p><p>Domenii posibile de aplicare:<br> Conducte hidraulice<br> Construcția de conducte<br> Construcția de instalații, de ex. chimie<br> Construcții metalice<br> Construcția de mostre<br> Date tehnice:<br> Capacitate de îndoire Ø 6 până la 50 x 4 mm în funcție de material</p><p>Raza de îndoire min/max: 10 mm/140 mm<br> Raza de îndoire min: 1,5 x Ø (standard 2 x Ø)<br> Control multifuncțional al mașinii Reglarea unghiului de îndoire (0,1°)<br> Lungimi ale fasciculului mandrinei 1500/3000/4500/6000 mm (versiunea specială este și mai lungă)<br> Rezultat maxim al îndoirii la 180º<br> Greutate 600-700 kg (în funcție de versiune)<br> Operare ergonomică prin comutator de siguranță cu pedală<br> Accesorii opționale:<br> Lubrifierea automată a mandrinei (cantitate minimă)<br> Mandrină pneumatică sau hidraulică cu acționare rapidă<br> Poziționarea lungimii și a răsucirii prin funcția de frânare automată sau prin opriri manuale cu ajutorul comutatorului cu pedală<br> Poziționarea semi-automată a lungimii și a răsucirii prin intermediul servomotoarelor<br> Oprire rotație pneumatică<br> Software pentru calculul țevilor</p><p>Monitorizarea sculelor cu suport laser pentru monitorizarea strângerii sculelor<br> Ecran tactil de 10 inch cu calcul integrat al țevilor<br> Rază de îndoire de până la 250 mm<br> Transmiterea datelor prin cablu (LAN), prin radio (WLAN) sau USB</p><p><strong>Aplicații în :</strong></p><p>- Sisteme de țevi hidraulice,<br> - Construcții de sisteme de țevi,<br> - Construcții de uzine (ex. Industria chimică),<br> - Construcții metalice,<br> - Prototipuri,</p><p><strong>Accesorii opționale :</strong><br> - Lubrifiere automată a mandrinei,<br> - Calculare automată a țevii,<br> - Display de 10” Touch screen,<br> - Raza de îndoire pina la 250 mm,<br> - Transmisii de date prin LAN, Wlan și USB,</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Control PLC cu interfață X2X, programe practic nelimitate",
+      "Până la 50 de secvențe de îndoire pe o țeavă",
+      "Bază de date pentru 200 de materiale (revenire elastică)",
+      "Scule de îndoire plug-in pentru schimbare rapidă"
+    ],
+    "hu": [
+      "PLC vezérlés X2X interfésszel, gyakorlatilag korlátlan programszám",
+      "Csövenként legfeljebb 50 hajlítási lépés",
+      "Adatbázis 200 anyaghoz (rugóvisszaállás)",
+      "Plug-in hajlítószerszámok a gyors átállásért"
+    ],
+    "en": [
+      "PLC control with X2X interface, virtually unlimited programs",
+      "Up to 50 bending sequences per tube",
+      "Database for 200 materials (springback)",
+      "Plug-in tooling for quick changeover"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Producție de serie",
+      "Instalații și construcții metalice",
+      "Industria auto"
+    ],
+    "hu": [
+      "Sorozatgyártás",
+      "Épületgépészet és fémszerkezetek",
+      "Autóipar"
+    ],
+    "en": [
+      "Series production",
+      "Building services and steel structures",
+      "Automotive"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Secvențe de îndoire",
+        "hu": "Hajlítási lépések",
+        "en": "Bending sequences"
+      },
+      "value": {
+        "ro": "max. 50 / țeavă",
+        "hu": "max. 50 / cső",
+        "en": "max. 50 / tube"
+      }
+    },
+    {
+      "label": {
+        "ro": "Bază de date materiale",
+        "hu": "Anyagadatbázis",
+        "en": "Material database"
+      },
+      "value": {
+        "ro": "200 materiale",
+        "hu": "200 anyag",
+        "en": "200 materials"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Masina de indoit tevi Jutec Seria 5000 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-indoit-tevi-seria-5000.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-indoit-tevi-jutec-seria-4800",
+    "masina-de-indoit-tevi-jutec-10000",
+    "masina-de-indoit-tevi-jutec-seria-6000",
+    "dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-indoit-tevi-jutec-seria-5000.html"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lupa-simpla-pentru-inspectie-sau-citit",
+  "order": 1370,
+  "featured": false,
+  "name": {
+    "ro": "Lupă simplă pentru inspecție sau citit",
+    "hu": "Egyszerű nagyító ellenőrzéshez és olvasáshoz",
+    "en": "Simple magnifier for inspection or reading"
+  },
+  "slug": {
+    "ro": "lupa-simpla-pentru-inspectie-sau-citit",
+    "hu": "egyszeru-nagyito-ellenorzeshez-es-olvasashoz",
+    "en": "simple-magnifier-for-inspection-or-reading"
+  },
+  "category": "magnifiers-classic",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/lupa-simpla-pentru-inspectie-sau-citit-1.jpg"
+  ],
+  "short": {
+    "ro": "Lupa cu diametre diferite : 60 mm, 75 mm, 100 mm",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Lupa cu diametre diferite :</p><p>60 mm,</p><p>75 mm,</p><p>100 mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Lupa simpla pentru inspectie sau citit 1",
+      "url": "https://www.grimascontrol.ro/fisiere/lupa-simpla-pentru-inspectie-sau-citit.pdf"
+    }
+  ],
+  "related": [
+    "lupa-de-precizie-cu-grila-de-masurare-1",
+    "lupa-de-precizie-cu-grila-de-masurare-2",
+    "lupa-cu-iluminare-2",
+    "lupa-cu-iluminare-1"
+  ],
+  "source": "https://www.grimascontrol.ro/lupa-simpla-pentru-inspectie-sau-citit.html"
+}

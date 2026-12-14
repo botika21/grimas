@@ -1,0 +1,52 @@
+{
+  "id": "lampa-inactinica-cu-led-uri-pentru-camera-obscura",
+  "order": 1280,
+  "featured": false,
+  "name": {
+    "ro": "Lampă inactinică cu LED-uri pentru camera obscură",
+    "hu": "LED-es sötétkamra-lámpa",
+    "en": "LED darkroom safelight"
+  },
+  "slug": {
+    "ro": "lampa-inactinica-cu-led-uri-pentru-camera-obscura",
+    "hu": "led-es-sotetkamra-lampa",
+    "en": "led-darkroom-safelight"
+  },
+  "category": "rt-mobile-lab",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/lampa-inactinica-cu-led-uri-pentru-camera-obscura-1.jpg"
+  ],
+  "short": {
+    "ro": "Kowobrite X - General Specifications: Putere: 5 Watts Control: 0...100% Carcasa: Plastic - IP 66 conform cu EN 60529 Iluminare ecran: 135 x 80 mm / 5.3\" x 3.1\" Dimensiuni: 200 x 110 x 60 mm /…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Kowobrite X - </strong>General Specifications:</p><p>Putere: 5 Watts<br> Control: 0...100%<br> Carcasa: Plastic - IP 66 conform cu EN 60529<br> Iluminare ecran: 135 x 80 mm / 5.3\" x 3.1\"<br> Dimensiuni: 200 x 110 x 60 mm / 105 mm / 7.9\" x 4.3\" x 2.4\" / 4.1\" (W x H x D,)</p><p><strong>Kowobrite X AC</strong> model RT-KB-12-30250 alimentare la 220 V<br> Voltaj: 95...240 V AC / 50...60 Hz<br> Cordon de alimentare: 1.5 m,<br> Comutator: On / Off pe fir</p><p><strong>Kowobrite X12 DC</strong> Model RT-KB-12-30260<br> Voltaj: 9...34 V DC<br> Cordon alimentare: 1.8 m, with free ends (+/-)<br> pentru laboratoare mobile</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "uscator-pentru-filme-radiografice-developate",
+    "unitate-manuala-de-procesare-a-filmelor-radiografice-kowotest-te-22-pk",
+    "negatoscop-kowolux-x4-eco-power-led-lumina-rece",
+    "negatoscop-cu-led-uri-pentru-filme-umede"
+  ],
+  "source": "https://www.grimascontrol.ro/lampa-inactinica-cu-led-uri-pentru-camera-obscura.html"
+}

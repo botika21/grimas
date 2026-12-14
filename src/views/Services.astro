@@ -1,0 +1,86 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { services, site, tx } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, subpage, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.services, href: page(lang, 'services') }];
+const L = {
+  ro: { title: 'Service, calibrare și soluții personalizate', desc: 'Service GrimasControl: verificare, reparații, mentenanță preventivă, calibrare prin laboratoare acreditate și măsurători de grosime de strat în laboratorul propriu.', more: 'Detalii și programare', response: 'Timp de răspuns', request: 'Solicită service', customTitle: 'Soluții personalizate', customText: 'Echipamente de măsurare și testare adaptate sarcinii dumneavoastră – împreună cu producătorii reprezentați.' },
+  hu: { title: 'Szerviz, kalibrálás és egyedi megoldások', desc: 'GrimasControl szerviz: ellenőrzés, javítás, megelőző karbantartás, kalibrálás akkreditált laboratóriumokon keresztül és rétegvastagság-mérés saját laborban.', more: 'Részletek és időpontfoglalás', response: 'Reakcióidő', request: 'Szerviz igénylése', customTitle: 'Egyedi megoldások', customText: 'Az Ön feladatához igazított mérő- és vizsgálóberendezések – az általunk képviselt gyártókkal együtt.' },
+  en: { title: 'Service, calibration and custom solutions', desc: 'GrimasControl service: inspection, repair, preventive maintenance, calibration via accredited laboratories and coating thickness measurement in our own lab.', more: 'Details & booking', response: 'Response time', request: 'Request service', customTitle: 'Custom solutions', customText: 'Measuring and testing equipment tailored to your task – together with the manufacturers we represent.' },
+}[lang];
+const contactService = `${page(lang, 'contact')}?subject=service`;
+---
+<Base lang={lang} title={L.title} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={L.title} intro={tx(services.intro, lang)} breadcrumbs={crumbs}>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href={contactService} class="btn-primary btn-lg"><Icon name="wrench" />{L.request}</a>
+      <a href={subpage(lang, 'services', 'calibration')} class="btn-outline btn-lg"><Icon name="calendar" />{ui.nav.calibration}</a>
+    </div>
+  </PageHero>
+
+  <section class="section" aria-label={ui.nav.services}>
+    <div class="container-page grid grid-cols-1 gap-6 md:grid-cols-2">
+      {services.items.map((s: any) => {
+        const img = asset(s.image);
+        const href = s.page === 'calibration' ? subpage(lang, 'services', 'calibration') : null;
+        return (
+          <article class="card flex flex-col overflow-hidden sm:flex-row" id={s.id}>
+            {img && <div class="shrink-0 bg-white p-4 sm:w-48"><Image src={img} alt="" width={360} class="h-40 w-full object-contain sm:h-full" /></div>}
+            <div class="flex flex-1 flex-col border-zinc-100 p-6 sm:border-l">
+              <span class="inline-flex size-10 items-center justify-center rounded-lg bg-brand-500"><Icon name={s.icon} class="size-5" /></span>
+              <h2 class="mt-3 text-xl font-bold">{tx(s.name, lang)}</h2>
+              <p class="mt-2 font-medium text-zinc-800">{tx(s.summary, lang)}</p>
+              {(s.body[lang] ?? s.body.ro).map((para: string) => <p class="mt-2 text-sm text-zinc-700">{para}</p>)}
+              {href && <a href={href} class="btn-dark mt-4 self-start">{L.more}<Icon name="arrow" class="size-4" /></a>}
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="section bg-zinc-50" aria-labelledby="process-title">
+    <div class="container-page grid grid-cols-1 gap-10 lg:grid-cols-2">
+      <div>
+        <h2 id="process-title" class="section-title">{tx(services.process.title, lang)}</h2>
+        <ol class="mt-6 space-y-4">
+          {(services.process.steps[lang] as string[]).map((step, i) => (
+            <li class="flex gap-4"><span class="flex size-9 shrink-0 items-center justify-center rounded-full bg-ink-900 font-bold text-brand-500">{i + 1}</span><span class="pt-1.5 text-zinc-800">{step}</span></li>
+          ))}
+        </ol>
+      </div>
+      <div class="card self-start p-6">
+        <h3 class="flex items-center gap-2 text-lg font-bold"><Icon name="info" class="size-5" />{L.response}</h3>
+        <p class="mt-2 text-zinc-700">{tx(services.process.response, lang)}</p>
+        <dl class="mt-5 space-y-2 border-t border-zinc-200 pt-4 text-sm">
+          <div class="flex gap-2"><dt class="font-semibold">{ui.contact.mobile}:</dt><dd><a class="link" href={`tel:${site.company.mobileHref}`}>{site.company.mobile}</a></dd></div>
+          <div class="flex gap-2"><dt class="font-semibold">{ui.contact.email}:</dt><dd><a class="link" href={`mailto:${site.company.serviceEmail}`}>{site.company.serviceEmail}</a></dd></div>
+        </dl>
+        <a href={contactService} class="btn-primary mt-5 w-full">{L.request}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="custom-title">
+    <div class="container-page flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+      <div class="max-w-2xl">
+        <h2 id="custom-title" class="section-title">{L.customTitle}</h2>
+        <p class="mt-3 text-zinc-700">{L.customText}</p>
+      </div>
+      <a href={subpage(lang, 'services', 'custom')} class="btn-dark btn-lg">{L.customTitle}<Icon name="arrow" class="size-4" /></a>
+    </div>
+  </section>
+  <CtaBand lang={lang} />
+</Base>

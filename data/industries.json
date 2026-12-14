@@ -1,0 +1,338 @@
+[
+ {
+  "id": "materials-analysis",
+  "name": {
+   "ro": "Analiza materialelor",
+   "hu": "Anyagvizsgálat és -elemzés",
+   "en": "Materials analysis"
+  },
+  "slug": {
+   "ro": "analiza-materialelor",
+   "hu": "anyagvizsgalat-es-elemzes",
+   "en": "materials-analysis"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-analiza-materialelor.html"
+ },
+ {
+  "id": "automation",
+  "name": {
+   "ro": "Automatizare",
+   "hu": "Automatizálás",
+   "en": "Automation"
+  },
+  "slug": {
+   "ro": "automatizare",
+   "hu": "automatizalas",
+   "en": "automation"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-automatizare.html"
+ },
+ {
+  "id": "research-development",
+  "name": {
+   "ro": "Cercetare și dezvoltare",
+   "hu": "Kutatás-fejlesztés",
+   "en": "Research & development"
+  },
+  "slug": {
+   "ro": "cercetare-si-dezvoltare",
+   "hu": "kutatas-fejlesztes",
+   "en": "research-and-development"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-cercetare-si-dezvoltare.html"
+ },
+ {
+  "id": "oil-gas-power",
+  "name": {
+   "ro": "Petrol și gaze / centrale electrice",
+   "hu": "Olaj- és gázipar / erőművek",
+   "en": "Oil & gas / power plants"
+  },
+  "slug": {
+   "ro": "petrol-si-gaze-centrale-electrice",
+   "hu": "olaj-es-gazipar-eromuvek",
+   "en": "oil-and-gas-power-plants"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-companii-de-petrol-si-gaze-centrale-electrice.html"
+ },
+ {
+  "id": "forensics",
+  "name": {
+   "ro": "Criminalistică",
+   "hu": "Kriminalisztika",
+   "en": "Forensics"
+  },
+  "slug": {
+   "ro": "criminalistica",
+   "hu": "kriminalisztika",
+   "en": "forensics"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-criminalistica.html"
+ },
+ {
+  "id": "building-diagnostics",
+  "name": {
+   "ro": "Diagnosticarea și ingineria clădirilor",
+   "hu": "Épületdiagnosztika és épületgépészet",
+   "en": "Building diagnostics & engineering"
+  },
+  "slug": {
+   "ro": "diagnosticarea-si-ingineria-cladirilor",
+   "hu": "epuletdiagnosztika-es-epuletgepeszet",
+   "en": "building-diagnostics-and-engineering"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-diagnosticarea-cladirilor-ingineria-cladirilor.html"
+ },
+ {
+  "id": "education",
+  "name": {
+   "ro": "Educație",
+   "hu": "Oktatás",
+   "en": "Education"
+  },
+  "slug": {
+   "ro": "educatie",
+   "hu": "oktatas",
+   "en": "education"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-educatie.html"
+ },
+ {
+  "id": "pipe-bending",
+  "name": {
+   "ro": "Îndoirea țevilor",
+   "hu": "Csőhajlítás",
+   "en": "Pipe bending"
+  },
+  "slug": {
+   "ro": "indoirea-tevilor",
+   "hu": "csohajlitas",
+   "en": "pipe-bending"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-indoit-tevi.html"
+ },
+ {
+  "id": "aerospace",
+  "name": {
+   "ro": "Industria aeronautică",
+   "hu": "Repülőgépipar",
+   "en": "Aerospace"
+  },
+  "slug": {
+   "ro": "industria-aeronautica",
+   "hu": "repulogepipar",
+   "en": "aerospace"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-industria-aeronautica.html"
+ },
+ {
+  "id": "food",
+  "name": {
+   "ro": "Industria alimentară",
+   "hu": "Élelmiszeripar",
+   "en": "Food industry"
+  },
+  "slug": {
+   "ro": "industria-alimentara",
+   "hu": "elelmiszeripar",
+   "en": "food-industry"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-industria-alimentara.html"
+ },
+ {
+  "id": "automotive",
+  "name": {
+   "ro": "Industria auto",
+   "hu": "Autóipar",
+   "en": "Automotive"
+  },
+  "slug": {
+   "ro": "industria-auto",
+   "hu": "autoipar",
+   "en": "automotive"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-industria-auto.html"
+ },
+ {
+  "id": "waste",
+  "name": {
+   "ro": "Industria deșeurilor",
+   "hu": "Hulladékgazdálkodás",
+   "en": "Waste management"
+  },
+  "slug": {
+   "ro": "industria-deseurilor",
+   "hu": "hulladekgazdalkodas",
+   "en": "waste-management"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-industria-deseurilor.html"
+ },
+ {
+  "id": "electronics",
+  "name": {
+   "ro": "Industria electronică",
+   "hu": "Elektronikai ipar",
+   "en": "Electronics"
+  },
+  "slug": {
+   "ro": "industria-electronica",
+   "hu": "elektronikai-ipar",
+   "en": "electronics"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-industria-electronica.html"
+ },
+ {
+  "id": "furniture",
+  "name": {
+   "ro": "Industria mobilei",
+   "hu": "Bútoripar",
+   "en": "Furniture industry"
+  },
+  "slug": {
+   "ro": "industria-mobilei",
+   "hu": "butoripar",
+   "en": "furniture-industry"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-industria-mobilei.html"
+ },
+ {
+  "id": "plastics",
+  "name": {
+   "ro": "Industria materialelor plastice",
+   "hu": "Műanyagipar",
+   "en": "Plastics industry"
+  },
+  "slug": {
+   "ro": "industria-materialelor-plastice",
+   "hu": "muanyagipar",
+   "en": "plastics-industry"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-industria-plasticului.html"
+ },
+ {
+  "id": "goods-inspection",
+  "name": {
+   "ro": "Inspecția mărfurilor",
+   "hu": "Áruellenőrzés",
+   "en": "Goods inspection"
+  },
+  "slug": {
+   "ro": "inspectia-marfurilor",
+   "hu": "aruellenorzes",
+   "en": "goods-inspection"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-inspectia-marfurilor.html"
+ },
+ {
+  "id": "weld-inspection",
+  "name": {
+   "ro": "Inspecția sudurilor",
+   "hu": "Hegesztésvizsgálat",
+   "en": "Weld inspection"
+  },
+  "slug": {
+   "ro": "inspectia-sudurilor",
+   "hu": "hegesztesvizsgalat",
+   "en": "weld-inspection"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-inspectia-sudarii.html"
+ },
+ {
+  "id": "maintenance",
+  "name": {
+   "ro": "Mentenanță",
+   "hu": "Karbantartás",
+   "en": "Maintenance"
+  },
+  "slug": {
+   "ro": "mentenanta",
+   "hu": "karbantartas",
+   "en": "maintenance"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-mentenanta.html"
+ },
+ {
+  "id": "mineralogy",
+  "name": {
+   "ro": "Mineralogie și petrologie",
+   "hu": "Ásványtan és kőzettan",
+   "en": "Mineralogy & petrology"
+  },
+  "slug": {
+   "ro": "mineralogie-si-petrologie",
+   "hu": "asvanytan-es-kozettan",
+   "en": "mineralogy-and-petrology"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-mineralogie-si-petrolologie.html"
+ },
+ {
+  "id": "life-sciences",
+  "name": {
+   "ro": "Științele vieții",
+   "hu": "Élettudományok",
+   "en": "Life sciences"
+  },
+  "slug": {
+   "ro": "stiintele-vietii",
+   "hu": "elettudomanyok",
+   "en": "life-sciences"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-stiinta-vietii.html"
+ },
+ {
+  "id": "metrology",
+  "name": {
+   "ro": "Tehnică de măsurare",
+   "hu": "Méréstechnika",
+   "en": "Metrology"
+  },
+  "slug": {
+   "ro": "tehnica-de-masurare",
+   "hu": "merestechnika",
+   "en": "metrology"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-tehnica-de-masurare.html"
+ },
+ {
+  "id": "heat-treatment",
+  "name": {
+   "ro": "Tratament termic",
+   "hu": "Hőkezelés",
+   "en": "Heat treatment"
+  },
+  "slug": {
+   "ro": "tratament-termic",
+   "hu": "hokezeles",
+   "en": "heat-treatment"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-tratare-termica.html"
+ },
+ {
+  "id": "foundry",
+  "name": {
+   "ro": "Turnătorie",
+   "hu": "Öntészet",
+   "en": "Foundry"
+  },
+  "slug": {
+   "ro": "turnatorie",
+   "hu": "onteszet",
+   "en": "foundry"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-turnatorie.html"
+ },
+ {
+  "id": "universal",
+  "name": {
+   "ro": "Universal",
+   "hu": "Univerzális",
+   "en": "Universal"
+  },
+  "slug": {
+   "ro": "universal",
+   "hu": "univerzalis",
+   "en": "universal"
+  },
+  "source": "https://www.grimascontrol.ro/domeniu-universal.html"
+ }
+]

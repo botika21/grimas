@@ -1,0 +1,63 @@
+{
+  "id": "instrument-pentru-masura-si-analiza-fischerscope-xdal",
+  "order": 1230,
+  "featured": false,
+  "name": {
+    "ro": "Instrument pentru măsură și analiză FISCHERSCOPE XDAL",
+    "hu": "FISCHERSCOPE XDAL mérő- és elemző műszer",
+    "en": "FISCHERSCOPE XDAL measuring & analysis instrument"
+  },
+  "slug": {
+    "ro": "instrument-pentru-masura-si-analiza-fischerscope-xdal",
+    "hu": "fischerscope-xdal-mero-es-elemzo-muszer",
+    "en": "fischerscope-xdal-measuring-and-analysis-instrument"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/instrument-pentru-masura-si-analiza-fischerscope-xdal-1.jpg",
+    "products/instrument-pentru-masura-si-analiza-fischerscope-xdal-2.jpg",
+    "products/instrument-pentru-masura-si-analiza-fischerscope-xdal-3.jpg",
+    "products/instrument-pentru-masura-si-analiza-fischerscope-xdal-4.jpg"
+  ],
+  "short": {
+    "ro": "FISCHERSCOPE X-RAY XDAL Instrument de măsura cu fluorescență în raze X (XRF) cu masa programabilă în axele X și Y-etapă și axa Z pentru măsurători automate de grosimi de strat de acoperire și analiza…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>FISCHERSCOPE X-RAY XDAL</strong></p><p>Instrument de măsura cu fluorescență în raze X (XRF) cu masa programabilă în axele X și Y-etapă și axa Z pentru măsurători automate de grosimi de strat de acoperire și analiza materialului.</p><p><strong>Caracteristici :</strong></p><ul><li>Cu detector semiconductor, acesta extinde posibilitățile în domeniul analizei și pentru măsurarea acoperirilor foarte subțiri - datorita raportului foarte bun semnal/zgomot;</li><li>Tubul Micro-focus permite spoturi de măsurare mai mici, dar pentru că este de mai mică intensitate, este mai puțin adaptat pentru structuri mici.</li><li>Camera de măsurare mare și spațioasă, cu o decupare (C-slot)</li><li>Masa rapidă, programabilă în axele X și Y cu funcție de tip pop-out (ieșire automată în afara)</li></ul><p><strong>Domenii tipice de aplicare</strong></p><ul><li>Analiza materialului de acoperire și aliaje (de asemenea și pentru acoperiri subțiri și concentrații scăzute)</li><li>Receptia de piese primite, monitorizare în procesele de fabricație;</li><li>Cercetare și dezvoltare;</li><li>Industria electronică;</li><li>Conectori și contacte;</li><li>Industria aurului, bijuterii și ceasuri;</li><li>Măsurarea acoperirilor subțiri din Aur și Padmiu de doar câtiva nanometri în fabricație de placi imprimate;</li><li>Analiza, Urmărire a produselor;</li><li>Determinarea plumbului (Pb) pentru aplicații \"de înaltă fiabilitate\";</li><li>Analiza straturilor de acoperire din materiale dure;</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Instrument Pentru Masura Si Analiza FISCHERSCOPE XDAL 1",
+      "url": "https://www.grimascontrol.ro/fisiere/ma.pdf"
+    },
+    {
+      "title": "Instrument Pentru Masura Si Analiza FISCHERSCOPE XDAL 2",
+      "url": "https://www.grimascontrol.ro/fisiere/instrument-pentru-masura-si-analiza-fischerscope-xdal.pdf"
+    }
+  ],
+  "related": [
+    "analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer",
+    "analiza-metalelor-pretioase-cu-fischerscope-xan-220",
+    "spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xdlm-pcb-200"
+  ],
+  "source": "https://www.grimascontrol.ro/instrument-pentru-masura-si-analiza-fischerscope-xdal.html"
+}

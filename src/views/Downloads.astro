@@ -1,0 +1,79 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import FormShell from '../components/forms/FormShell.astro';
+import { downloads, getBrand, isTodo, tx } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const dl = ui.downloads;
+const L = {
+  ro: { intro: 'Cataloage de produse, broșuri și documente ale companiei în format PDF.', desc: 'Descărcați cataloagele GrimasControl și ale producătorilor reprezentați: NDT, control distructiv, tehnică de măsură, mașini de îndoit țevi; certificat ISO.' },
+  hu: { intro: 'Termékkatalógusok, prospektusok és céges dokumentumok PDF formátumban.', desc: 'Töltse le a GrimasControl és a képviselt gyártók katalógusait: NDT, roncsolásos vizsgálat, méréstechnika, csőhajlító gépek; ISO tanúsítvány.' },
+  en: { intro: 'Product catalogues, brochures and company documents in PDF format.', desc: 'Download catalogues from GrimasControl and the manufacturers we represent: NDT, destructive testing, metrology, pipe bending machines; ISO certificate.' },
+}[lang];
+const groupOrder = ['company', 'ndt', 'dt', 'metrology', 'pipe-bending'];
+const grouped = groupOrder.map((g) => ({ g, items: downloads.filter((d) => d.group === g) })).filter((x) => x.items.length);
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.downloads, href: page(lang, 'downloads') }];
+---
+<Base lang={lang} title={ui.nav.downloads} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={ui.nav.downloads} intro={L.intro} breadcrumbs={crumbs}>
+    <nav class="mt-6 flex flex-wrap gap-2" aria-label={ui.nav.downloads}>
+      {grouped.map(({ g }) => <a class="chip" href={`#dl-${g}`}>{(dl.groups as any)[g]}</a>)}
+    </nav>
+  </PageHero>
+  <div class="container-page space-y-14 py-12">
+    {grouped.map(({ g, items }) => (
+      <section id={`dl-${g}`} aria-labelledby={`dl-${g}-h`}>
+        <h2 id={`dl-${g}-h`} class="text-2xl font-bold">{(dl.groups as any)[g]}</h2>
+        <ul class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((d: any) => {
+            const img = asset(d.image);
+            const files = d.files.filter((f: any) => !isTodo(f.url));
+            const brand = getBrand(d.brand);
+            return (
+              <li class="card flex gap-4 p-4" data-gated={d.gated ? '' : undefined}>
+                <div class="flex h-28 w-20 shrink-0 items-center justify-center overflow-hidden rounded-md bg-zinc-50 ring-1 ring-zinc-200">
+                  {img ? <Image src={img} alt="" width={160} class="max-h-full w-auto object-contain" /> : <Icon name="file" class="size-8 text-zinc-400" />}
+                </div>
+                <div class="min-w-0 flex-1">
+                  {brand && <p class="text-xs font-semibold text-brand-700">{brand.name}</p>}
+                  <h3 class="text-[15px] leading-snug font-semibold">{tx(d.title, lang)}</h3>
+                  {d.gated ? (
+                    <>
+                      <FormShell lang={lang} type="download" id={`gate-${d.id}`} submit={dl.unlock} inline gdpr={false} success="✓" class="mt-2" submitClass="btn-dark !px-3 !py-1.5 text-xs">
+                        <p class="text-xs text-zinc-600">{dl.gatedText}</p>
+                        <input type="hidden" name="document" value={tx(d.title, lang)} />
+                        <label for={`gate-${d.id}-email`} class="sr-only">{ui.forms.email}</label>
+                        <input id={`gate-${d.id}-email`} name="email" type="email" required autocomplete="email" placeholder={ui.forms.email} class="field mt-2 !py-1.5" />
+                      </FormShell>
+                      <div data-gated-link hidden class="mt-2">
+                        {files.length ? files.map((f: any) => <a href={f.url} class="btn-primary !px-3 !py-1.5 text-xs" target="_blank" rel="noopener"><Icon name="download" class="size-4" />{dl.download}</a>)
+                          : <p class="text-xs text-zinc-600"><span class="badge-todo mr-1">TODO</span>{dl.fileTodo}</p>}
+                      </div>
+                    </>
+                  ) : (
+                    <div class="mt-3 flex flex-wrap gap-2">
+                      {files.length ? files.map((f: any) => (
+                        <a href={f.url} class="btn-outline !px-3 !py-1.5 text-xs" target="_blank" rel="noopener"><Icon name="download" class="size-4" />{f.label}<span class="sr-only"> – {tx(d.title, lang)}</span></a>
+                      )) : <p class="text-xs text-zinc-600"><span class="badge-todo mr-1">TODO</span>{dl.fileTodo}</p>}
+                    </div>
+                  )}
+                  {files.length > 0 && <p class="mt-2 text-[11px] text-zinc-500">{dl.external}</p>}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

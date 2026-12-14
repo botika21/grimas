@@ -1,0 +1,40 @@
+{
+  "id": "defectomat-da",
+  "order": 680,
+  "featured": false,
+  "name": {
+    "ro": "DEFECTOMAT DA",
+    "hu": "DEFECTOMAT DA",
+    "en": "DEFECTOMAT DA"
+  },
+  "slug": {
+    "ro": "defectomat-da",
+    "hu": "defectomat-da",
+    "en": "defectomat-da"
+  },
+  "category": "et-defectomat",
+  "brand": "foerster",
+  "industries": [],
+  "images": [
+    "products/defectomat-da-1.jpg"
+  ],
+  "short": {
+    "ro": "Echipamentul electronic de evaluare DEFECTOMAT DA de la FOERSTER are o combinație de caracteristici cheie care, în ansamblu, sunt concepute pentru a oferi productivitate constantă și fiabilitate a procesului.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Echipamentul electronic de evaluare DEFECTOMAT DA de la FOERSTER are o combinație de caracteristici cheie care, în ansamblu, sunt concepute pentru a oferi productivitate constantă și fiabilitate a procesului. Complet digital și echipat cu software de operare inovator, acest sistem cu specificații de neegalat combină cea mai recentă tehnologie pentru testarea nedistructivă cu curenți turbionari a tuburilor, tijelor și sârmelor. Experimentați astăzi tehnologia curenților turbionari a viitorului.</p><p>Construcție compactă și robustă pentru aplicații industriale<br> Până la 256 de canale de măsurare fără operare multiplex<br> Posibilitatea de a conecta până la 16 module TEST SYSTEM DA (cu 16 canale de măsurare fiecare)<br> Echipament electronic de evaluare complet digital<br> Frecvențe de la 1 kHz la 1 MHz, reglabile la infinit<br> Amplificare de 126 dB<br> Filtru digital de deplasare a vitezei: Filtrele se deplasează dinamic odată cu viteza<br> Viteză mare de testare de până la 150 m/s</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "defectomat-di",
+    "defectomat-ci"
+  ],
+  "source": "https://www.grimascontrol.ro/defectomat-da.html"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "echipament-de-masurare-1d-light",
+  "order": 1060,
+  "featured": false,
+  "name": {
+    "ro": "Echipament de măsurare 1D LIGHT",
+    "hu": "1D LIGHT mérőberendezés",
+    "en": "1D LIGHT measuring equipment"
+  },
+  "slug": {
+    "ro": "echipament-de-masurare-1d-light",
+    "hu": "1d-light-meroberendezes",
+    "en": "1d-light-measuring-equipment"
+  },
+  "category": "length-measurement",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/echipament-de-masurare-1d-light-1.jpg"
+  ],
+  "short": {
+    "ro": "Instrument digital de măsurare din aluminiu pentru piese turnate, tuburi, profile, stâlpi, bare, curele, cabluri, tăieturi etc.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrument digital de măsurare din aluminiu pentru piese turnate, tuburi, profile, stâlpi, bare, curele, cabluri, tăieturi etc.</p><p>Specificații tehnice:</p><p>· Capacitate de măsurare de la 950 mm până la 3,850 mm</p><p>· Acuratețe ± (0,06mm + 0,02mm x L), L= distanța de măsurare în m</p><p>· Posibilitate de configurare specială</p><p>· Sistem de măsurare Magnescale®</p><p>· opțional interfață PC/ Imprimantă RS232/USB</p><p>opțional Banc de lucru (mobil)</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "echipament-de-masurare-1d-heavy-model-de-banc",
+    "echipament-de-masurare-1d-heavy-model-stationar",
+    "echipament-de-masurare-3d",
+    "echipament-de-control-al-lungimii-de-banda-1d"
+  ],
+  "source": "https://www.grimascontrol.ro/echipament-de-masurare-1d-light.html"
+}

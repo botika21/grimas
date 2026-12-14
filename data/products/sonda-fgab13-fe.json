@@ -1,0 +1,49 @@
+{
+  "id": "sonda-fgab13-fe",
+  "order": 2280,
+  "featured": false,
+  "name": {
+    "ro": "Sondă FGAB1.3-Fe",
+    "hu": "FGAB1.3-Fe mérőszonda",
+    "en": "FGAB1.3-Fe probe"
+  },
+  "slug": {
+    "ro": "sonda-fgab1-3-fe",
+    "hu": "fgab1-3-fe-meroszonda",
+    "en": "fgab1-3-fe-probe"
+  },
+  "category": "ferrite-probes",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance"
+  ],
+  "images": [
+    "products/sonda-fgab13-fe-1.jpg",
+    "products/sonda-fgab13-fe-2.jpg"
+  ],
+  "short": {
+    "ro": "Sonda inductivo-magnetică de tip plug-in, inteligenta, pentru măsurarea conținutului de ferită pe suprafețe plane, concave sau convexe.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Sonda inductivo-magnetică de tip plug-in, inteligenta, pentru măsurarea conținutului de ferită pe suprafețe plane, concave sau convexe. Cu mufa robustă jack cu 10 pini și microcip pentru parametrii de măsurare, nu este afectată de schimbarile de temperatura, sistem de măsurare rezistent la umiditate, cu poli schimbabili și strat rezistent la uzură</p><p>- Lungime cablu: 1,50 m (5 picioare)</p><p>- Domeniul de măsurare: 0.15 - 80 în procente de ferită</p><p>0.15 - 110 în număr de ferite WRC</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "sonda-fgabi-13-260-fe",
+    "sonda-fgabw-13-fe",
+    "sonda-fgabi-13-150-fe"
+  ],
+  "source": "https://www.grimascontrol.ro/sonda-fgab13-fe.html"
+}

@@ -1,0 +1,42 @@
+---
+import { page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ui = t(lang);
+const cats = [
+  { key: 'necessary', title: ui.cookie.necessary, text: ui.cookie.necessaryText, locked: true },
+  { key: 'statistics', title: ui.cookie.statistics, text: ui.cookie.statisticsText, locked: false },
+  { key: 'media', title: ui.cookie.media, text: ui.cookie.mediaText, locked: false },
+];
+---
+<section id="cookie-banner" hidden class="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-3xl rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xl sm:p-6" aria-labelledby="cookie-title" role="region">
+  <h2 id="cookie-title" class="text-lg font-bold">{ui.cookie.title}</h2>
+  <p class="mt-2 text-sm text-zinc-700">{ui.cookie.text} <a class="link" href={page(lang, 'cookies')}>{ui.cookie.policy}</a>.</p>
+  <div class="mt-4 flex flex-wrap gap-2">
+    <button type="button" class="btn-dark" data-cookie-accept>{ui.cookie.acceptAll}</button>
+    <button type="button" class="btn-outline" data-cookie-reject>{ui.cookie.rejectAll}</button>
+    <button type="button" class="btn-ghost underline" data-cookie-open>{ui.cookie.settings}</button>
+  </div>
+</section>
+
+<dialog id="cookie-dialog" class="m-auto w-[min(36rem,calc(100%-1.5rem))] rounded-2xl p-0 shadow-2xl backdrop:bg-ink-950/60" aria-labelledby="cookie-dialog-title">
+  <form method="dialog" class="p-6" data-cookie-form>
+    <h2 id="cookie-dialog-title" class="text-xl font-bold">{ui.cookie.settings}</h2>
+    <div class="mt-4 divide-y divide-zinc-200">
+      {cats.map((c) => (
+        <label class="flex items-start gap-3 py-3">
+          <input type="checkbox" name={c.key} class="checkbox mt-1" checked={c.locked} disabled={c.locked} />
+          <span>
+            <span class="block font-semibold text-ink-900">{c.title}</span>
+            <span class="block text-sm text-zinc-600">{c.text}</span>
+          </span>
+        </label>
+      ))}
+    </div>
+    <div class="mt-5 flex flex-wrap justify-end gap-2">
+      <button value="reject" class="btn-outline" data-cookie-reject>{ui.cookie.rejectAll}</button>
+      <button value="save" class="btn-dark" data-cookie-save>{ui.cookie.save}</button>
+    </div>
+  </form>
+</dialog>

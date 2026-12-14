@@ -1,0 +1,55 @@
+{
+  "id": "cabina-cu-raze-xe-l-he",
+  "order": 390,
+  "featured": false,
+  "name": {
+    "ro": "Cabină cu raze XE-L HE",
+    "hu": "XE-L HE röntgenkabin",
+    "en": "XE-L HE X-ray cabinet"
+  },
+  "slug": {
+    "ro": "cabina-cu-raze-xe-l-he",
+    "hu": "xe-l-he-rontgenkabin",
+    "en": "xe-l-he-x-ray-cabinet"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/cabina-cu-raze-xe-l-he-1.jpg"
+  ],
+  "short": {
+    "ro": "Cabina XE-L HE este o soluție INOVATIVĂ pentru inspecțiile cu raze X în domeniul industrial.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Cabina XE-L HE este o soluție INOVATIVĂ pentru inspecțiile cu raze X în domeniul industrial.<br> Acest sistem pentru radioscopie și tomografie industrială a fost conceput pentru a putea instala simultan diferite tipuri de surse de raze X și senzori, ceea ce îl face unic prin VERSATILITATE, PUTERE și PRECIZIE.</p><p>Sursa de raze X MINIFOCUS de 320 kV sau 450 kV permite inspectarea obiectelor complexe și mari, cu grosimi mari și eterogene. Posibilă adăugare a unei surse de raze X MICROFOUS permite analize de înaltă rezoluție pe componente mici sau cu detalii de câțiva microni.</p><p>Utilizarea unui panou digital, cu posibilitatea de a adăuga și un senzor liniar pentru achiziția de imagini, împreună cu un software de procesare de ultimă generație și filtre brevetate, permit obținerea de imagini de înaltă calitate.</p><p>Sistemul robust de manipulare pe 7 axe, cu encodere absolute multi-turn, permite utilizarea echipamentului fără resetare după oprire sau recuperarea sistemului.<br> Funcția suplimentară X-WIDE VIEW permite mărirea câmpului vizual până la 16'' chiar și cu senzori de 8''.</p><p>O ușă glisantă în formă de \"L\" inversat permite încărcarea obiectelor de sus, după cum este necesar.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cabina cu raze XE-L HE 1",
+      "url": "https://www.grimascontrol.ro/fisiere/XE-L-HE-Radioscopy-Tomography-System-ENG-Cod.64860454-1720168988.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-xe-xl",
+    "ndt-scanner",
+    "cabina-cu-raze-x-ff20-ct",
+    "cabina-cu-raze-x-ux20"
+  ],
+  "source": "https://www.grimascontrol.ro/cabina-cu-raze-xe-l-he.html"
+}

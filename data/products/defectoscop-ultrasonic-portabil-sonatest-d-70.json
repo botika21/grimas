@@ -1,0 +1,178 @@
+{
+  "id": "defectoscop-ultrasonic-portabil-sonatest-d-70",
+  "order": 710,
+  "featured": true,
+  "name": {
+    "ro": "Defectoscop ultrasonic portabil Sonatest D-70",
+    "hu": "Sonatest D-70 hordozható ultrahangos hibakereső",
+    "en": "Sonatest D-70 portable ultrasonic flaw detector"
+  },
+  "slug": {
+    "ro": "defectoscop-ultrasonic-portabil-sonatest-d-70",
+    "hu": "sonatest-d-70-hordozhato-ultrahangos-hibakereso",
+    "en": "sonatest-d-70-portable-ultrasonic-flaw-detector"
+  },
+  "category": "ut-flaw-detectors",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/defectoscop-ultrasonic-portabil-sonatest-d-70-1.jpg"
+  ],
+  "short": {
+    "ro": "Defectoscop ultrasonic portabil cu sensibilitate ridicată la discontinuitățile de lângă suprafață, pentru piese sudate, turnate, forjate, compozite și determinarea coroziunii.",
+    "hu": "Hordozható ultrahangos hibakereső, kiemelt érzékenységgel a felszínközeli folytonossági hiányokra – hegesztett, öntött, kovácsolt és kompozit alkatrészekhez, korrózióméréshez.",
+    "en": "Portable ultrasonic flaw detector with high sensitivity to near-surface discontinuities – for welded, cast, forged and composite parts and corrosion assessment."
+  },
+  "description": {
+    "ro": "<p><strong>Defectoscop Ultrasonic Portabil Sonatest D-70</strong></p><p>Defectoscop care ofera sensibilitate crescuta și discontinuităților situate aproape de suprafața materialului examinat.<br> Este destinat pentru examinarea următoarelor tipuri de piese: sudate, turnate, forjate, compozite, determinari ale coroziunii și inspecțiilor UT în general.</p><ul><li>Are funcție de (Zoom): pentru a mari zona de interes, acoperita de poarta 1</li><li>8 benzi de filtrare ale domeniului de frecvența selectabile</li><li>Poate converti curba DAC în TCG</li><li>Cantareste doar 1.7 Kg</li><li>Clasa de protectie IP67: rezistent la apa și praf</li><li>Garanție : 2 ani</li><li>Calibrat în conformitate cu standardul: EN12668-1:2010</li><li>Durata de viața a bateriei: 16-18 ore</li><li>Kit-ul standard include:</li><li>Defectoscopul Sonatest D-70 cu funcția DAC</li><li>Acumulator și încărcător de la rețeaua electrică</li><li>Manual de operare</li><li>Soft Utility pentru prelucrarea datelor pe computer și cablu USB</li><li>Cuplant ultrasonic: 5 Litri</li><li>Geanta pentru transport</li><li>Folie protectie ecran</li><li>Certificat de calibrare</li><li>Certificat de conformitate</li></ul><p>Programe disponibile (sunt necesare doar pentru anumite aplicații):<br><ul><li>API</li><li>AWS</li><li>BEA</li><li>DGS</li><li>IFT</li><li>Split DAC</li><li>Dryscan</li></ul><br> *Acestea pot fi upgradate ulterior pe baza unui cod primit de la producător pentru fiecare aplicație în parte.</p><p><strong>Alte caracteristici tehnice:</strong></p><ul><li>Domeniul de lucru: 0 – 20.000 mm (în oțel)</li><li>Viteza sunetului prin material: 256 – 16000 m/s</li><li>Intarziere prin talpa: 0 – 999.999 µs</li><li>Amplificare: 0 – 110 dB, cu reglaj fin în trepte de 0.1, 0.5, 1, 2, 6, 14 și 20 dB</li><li>Funcție de autocalibrare: Calculează automat viteza și intarzierea prin talpa cu ajutorul a două ecouri de referinta</li><li>Moduri de testare: cu traductor mono-cristal; dublu – cristal și cu 2 traductori (unul pentru emisie, iar celalalt pentru recepție)</li><li>Damping: 50 și 400Ω selectabil</li><li>Generator de impulsuri: 100-450V – tip vârf de unda și unda dreptunghiulara;</li><li>Latimea impulsurilor: 30 nS – 2500 nS</li><li>Active EdgeTM: prin plasarea porții pe marginea ecoului, vă ofera o rezoluție ridicată pentru discontinuitatile situate în apropierea suprafeței materialului examinat</li><li>PRF (rata de repetitie a impulsurilor): 5 Hz – 5 kHz</li><li>Rata de actualizare a ecranului: 60 Hz</li><li>Rectificare: RF, Full wave, +we half-wave and –ve half-wave</li><li>Domeniul de frecvența: 1 MHz – 14 MHz</li><li>Liniaritatea sistemului: - Verticală: 0.5% din înălțimea completa a ecranului</li><li>- Orizontală: ±0.2% din</li><li>Respingerea efectului de iarba (selectabil): până la 80%, fără a afecta amplitudinea vreunui ecou al indicatiei</li><li>Unitati de măsurare: inci și milimetri</li><li>Afișaj: VGA color, antireflex (640 x 480) TFT</li><li>Dimensiunea ecranului 116.16 x 87.2 mm</li><li>Zona domeniului A-Scan: 400 x 510 pixeli (normal), 460 x 620 (FS)</li><li>9 contraste ale culorilor în funcție de necesitate (afișaj pentru persoanele care nu disting roșu de verde, lucrul în intuneric etc.)</li><li>Porti disponibile: 2 porti independente pentru măsurare și monitorizare</li><li>Funcția de ZOOM: pentru a mari zona de interes, acoperita de poarta 1</li><li>AGC: se utilizează pentru aducerea amplitudinii ecoului din poarta 1 la un nivel cuprins în intervalul 10%-90% din înălțimea ecranului, cu o toleranța cuprinsa între 5%-20%</li><li>Moduri de măsurare</li><li>Monitorizarea ecourilor: alarmarea în cadrul porții poate fi activa, dar nu sunt afișate măsurătorile</li><li>Adâncimea și amplitudinea primului ecou din poarta</li><li>Distanța măsurata în modul ecou – ecou</li><li>Mod de afișare trigonometric al parcursului sonor, distanța de suprafața (inclusiv X-offset) și adâncimea indicatiei de la suprafața inspectata, împreună cu amplitudinea ecoului. Se poate seta inclusiv pentru suprafețe concave sau convexe.</li><li>Măsurarea distanței dintre porti (Gate to Gate)</li><li>Măsurarea distanței dintre flancurile ecourilor (Flank to Flank)</li><li>Unghiul razei, calculat cu ajutorul parcursului sonor, razei gaurii și adâncimea centrului gaurii</li><li>Memorie interna de 4 Gb</li><li>Conexiune USB – pentru transferarea datelor pe computer</li><li>Conexiuni: LEMO1 sau BNC</li><li>Temperatura de operare: -10˚C - +55 ˚C</li><li>Temperatura de depozitare: -40˚C - +75˚C</li><li>Dimensiuni: 172mm x 238 mm x 70 mm</li><li>Durata de viața a bateriei: 16-18 ore; timp de încărcare a bateriei: 3-4 ore</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Funcție zoom pe zona porții 1",
+      "8 benzi de filtrare selectabile",
+      "Conversie curbă DAC în TCG",
+      "Programe opționale: API, AWS, BEA, DGS, IFT, Split DAC, Dryscan"
+    ],
+    "hu": [
+      "Zoom funkció az 1. kapu tartományára",
+      "8 választható szűrősáv",
+      "DAC görbe átalakítása TCG-re",
+      "Opcionális programok: API, AWS, BEA, DGS, IFT, Split DAC, Dryscan"
+    ],
+    "en": [
+      "Zoom on the gate 1 region",
+      "8 selectable filter bands",
+      "DAC to TCG conversion",
+      "Optional software: API, AWS, BEA, DGS, IFT, Split DAC, Dryscan"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Suduri",
+      "Piese turnate și forjate",
+      "Materiale compozite",
+      "Determinarea coroziunii"
+    ],
+    "hu": [
+      "Hegesztési varratok",
+      "Öntött és kovácsolt alkatrészek",
+      "Kompozit anyagok",
+      "Korrózióvizsgálat"
+    ],
+    "en": [
+      "Welds",
+      "Castings and forgings",
+      "Composite materials",
+      "Corrosion assessment"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Greutate",
+        "hu": "Tömeg",
+        "en": "Weight"
+      },
+      "value": {
+        "ro": "1,7 kg"
+      }
+    },
+    {
+      "label": {
+        "ro": "Clasă de protecție",
+        "hu": "Védettség",
+        "en": "Protection class"
+      },
+      "value": {
+        "ro": "IP67"
+      }
+    },
+    {
+      "label": {
+        "ro": "Autonomie baterie",
+        "hu": "Akkumulátor-üzemidő",
+        "en": "Battery life"
+      },
+      "value": {
+        "ro": "16–18 ore",
+        "hu": "16–18 óra",
+        "en": "16–18 hours"
+      }
+    },
+    {
+      "label": {
+        "ro": "Domeniu de lucru",
+        "hu": "Mérési tartomány",
+        "en": "Range"
+      },
+      "value": {
+        "ro": "0 – 20.000 mm (în oțel)",
+        "hu": "0 – 20 000 mm (acélban)",
+        "en": "0 – 20,000 mm (in steel)"
+      }
+    },
+    {
+      "label": {
+        "ro": "Viteza sunetului",
+        "hu": "Hangsebesség",
+        "en": "Velocity range"
+      },
+      "value": {
+        "ro": "256 – 16 000 m/s"
+      }
+    },
+    {
+      "label": {
+        "ro": "Amplificare",
+        "hu": "Erősítés",
+        "en": "Gain"
+      },
+      "value": {
+        "ro": "0 – 110 dB"
+      }
+    },
+    {
+      "label": {
+        "ro": "Calibrare conform",
+        "hu": "Kalibrálás szabványa",
+        "en": "Calibrated to"
+      },
+      "value": {
+        "ro": "EN 12668-1:2010"
+      }
+    },
+    {
+      "label": {
+        "ro": "Garanție",
+        "hu": "Garancia",
+        "en": "Warranty"
+      },
+      "value": {
+        "ro": "2 ani",
+        "hu": "2 év",
+        "en": "2 years"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Defectoscop Ultrasonic Portabil Sonatest D-70 1",
+      "url": "https://www.grimascontrol.ro/fisiere/defectoscop-ultrasonic-portabil-sonatest-d-70.pdf"
+    }
+  ],
+  "related": [
+    "defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m",
+    "defectoscop-ultrasonic-phased-array-sonatest-veo",
+    "defectoscop-ultrasonic-wave",
+    "defectoscop-ultrasonic-rapidscan"
+  ],
+  "source": "https://www.grimascontrol.ro/defectoscop-ultrasonic-portabil-sonatest-d-70.html"
+}

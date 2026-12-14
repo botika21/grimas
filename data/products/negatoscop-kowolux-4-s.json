@@ -1,0 +1,56 @@
+{
+  "id": "negatoscop-kowolux-4-s",
+  "order": 2050,
+  "featured": false,
+  "name": {
+    "ro": "Negatoscop Kowolux 4 S",
+    "hu": "Kowolux 4 S negatoszkóp",
+    "en": "Kowolux 4 S film viewer"
+  },
+  "slug": {
+    "ro": "negatoscop-kowolux-4-s",
+    "hu": "kowolux-4-s-negatoszkop",
+    "en": "kowolux-4-s-film-viewer"
+  },
+  "category": "rt-viewers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-kowolux-4-s-1.jpg"
+  ],
+  "short": {
+    "ro": "Date tehnice: - Are două tuburi halogene, dar și unul ar fi suficient pentru analizarea/evaluarea filmelor cu S = 3,0, astfel încât prezintă o lampã de rezervă - Intensitatea luminoasă totală…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Date tehnice:<br>- Are două tuburi halogene, dar și unul ar fi suficient pentru analizarea/evaluarea filmelor cu S = 3,0, astfel încât prezintă o lampã de rezervă<br> - Intensitatea luminoasă totală poate fi reglată în mod continuu, schimbabilă cu ajutorul unui întrerupător de picior<br> - Prezintă ventilator puternic de răcire, suprafețe de geam/sticlă răcite<br> - Iluminare: cu bec halogen 2 x 1000 W<br> - Putere: până la S = max. 4.2<br> - Intensitatea luminoasă: max. 170 000 cd/m2<br> - Suprafață de analizare/investigare: 205 x 85 mm<br> - Greutate: 6 kg<br> - Dimensiuni: 270 x 300 x 150 mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Negatoscop Kowolux 4 S 1",
+      "url": "https://www.grimascontrol.ro/fisiere/p16qg5olje1rg5ec71v3kpk516kk3.pdf"
+    }
+  ],
+  "related": [
+    "negatoscop-kowolux-4",
+    "negatoscop-kowolux-m",
+    "negatoscop-kowolux-x4-eco-power-led",
+    "negatoscop-kowolux-x4-power-led"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-kowolux-4-s.html"
+}

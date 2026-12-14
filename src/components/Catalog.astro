@@ -1,0 +1,96 @@
+---
+/**
+ * Filterable product grid. Server renders the first page (works without JS, crawlable);
+ * src/scripts/catalog.ts takes over for filters (?method=&brand=&industry=&q=), counts and "show more".
+ */
+import ProductCard from './ProductCard.astro';
+import Icon from './Icon.astro';
+import { categories, childrenOf, getBrand, industries, sortProducts, categoryPath, tx, type Product } from '../lib/data';
+import { t } from '../lib/i18n';
+import type { Lang } from '../lib/routes';
+
+interface Props { lang: Lang; scope: string; products: Product[]; pageSize?: number }
+const { lang, scope, products: list, pageSize = 24 } = Astro.props;
+const ui = t(lang);
+const items = sortProducts(list);
+
+// ---- facet values with counts
+const count = <K,>(keys: K[]) => keys.reduce((m, k) => m.set(k, (m.get(k) ?? 0) + 1), new Map<K, number>());
+
+const methodParents = scope ? [scope] : categories.filter((c) => c.parent === null).map((c) => c.id);
+const methodCats = methodParents.flatMap((pid) => childrenOf(pid));
+const methodCounts = new Map(methodCats.map((c) => [c.id, items.filter((p) => categoryPath(p).includes(c.id)).length]));
+const methods = methodCats.filter((c) => (methodCounts.get(c.id) ?? 0) > 0);
+
+const brandCounts = count(items.map((p) => p.brand).filter(Boolean) as string[]);
+const brandList = [...brandCounts.entries()].map(([id, n]) => ({ id, name: getBrand(id)?.name ?? id, n })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+
+const indCounts = count(items.flatMap((p) => p.industries));
+const indList = industries.filter((i) => indCounts.has(i.id)).map((i) => ({ id: i.id, name: tx(i.name, lang), n: indCounts.get(i.id)! })).sort((a, b) => a.name.localeCompare(b.name, lang));
+
+const facets = [
+  { key: 'method', title: ui.filters.method, values: methods.map((c) => ({ id: c.id, name: tx(c.name, lang), n: methodCounts.get(c.id)! })), show: methods.length > 1 },
+  { key: 'brand', title: ui.filters.brand, values: brandList, show: brandList.length > 1 },
+  { key: 'industry', title: ui.filters.industry, values: indList, show: indList.length > 1 },
+].filter((f) => f.show);
+const LIMIT = 8;
+const hasFilters = facets.length > 0 || items.length > pageSize;
+---
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-[17rem_1fr]" data-catalog data-scope={scope} data-page-size={pageSize}>
+  {hasFilters && (
+    <aside aria-labelledby="filters-title">
+      <button type="button" class="btn-outline w-full lg:hidden" aria-expanded="false" aria-controls="filter-panel" data-filter-toggle>
+        <Icon name="filter" class="size-4" />{ui.filters.show}
+      </button>
+      <div id="filter-panel" class="max-lg:hidden max-lg:mt-4" data-filter-panel>
+        <form class="space-y-6 lg:sticky lg:top-24" data-filters role="search" aria-label={ui.filters.title}>
+          <div class="flex items-center justify-between">
+            <h2 id="filters-title" class="text-lg font-bold">{ui.filters.title}</h2>
+            <button type="button" class="text-sm text-zinc-600 underline hover:text-ink-900" data-filter-clear>{ui.filters.clear}</button>
+          </div>
+          <div>
+            <label for="flt-q" class="field-label">{ui.filters.query}</label>
+            <div class="relative">
+              <input id="flt-q" name="q" type="search" class="field pr-9" autocomplete="off" />
+              <Icon name="search" class="pointer-events-none absolute top-1/2 right-3 size-4 -translate-y-1/2 text-zinc-500" />
+            </div>
+          </div>
+          {facets.map((f) => (
+            <fieldset>
+              <legend class="mb-2 text-sm font-semibold text-ink-900">{f.title}</legend>
+              <ul class="space-y-1">
+                {f.values.map((v, i) => (
+                  <li data-extra={i >= LIMIT ? '' : undefined} hidden={i >= LIMIT}>
+                    <label class="flex cursor-pointer items-start gap-2 rounded px-1 py-1 text-sm hover:bg-zinc-50">
+                      <input type="checkbox" class="checkbox" name={f.key} value={v.id} data-name={v.name} />
+                      <span class="flex-1 text-zinc-800">{v.name}</span>
+                      <span class="text-xs text-zinc-500 tabular-nums" data-count>{v.n}</span>
+                    </label>
+                  </li>
+                ))}
+              </ul>
+              {f.values.length > LIMIT && <button type="button" class="mt-1 text-sm font-medium underline" data-facet-more>+ {f.values.length - LIMIT}</button>}
+            </fieldset>
+          ))}
+          <p class="text-xs text-zinc-600"><Icon name="info" class="mr-1 inline size-3.5 align-[-2px]" />{ui.filters.linkHint}</p>
+          <noscript><p class="text-xs text-zinc-600">JavaScript is required for filtering.</p></noscript>
+        </form>
+      </div>
+    </aside>
+  )}
+
+  <div class:list={[!hasFilters && 'lg:col-span-2']}>
+    <div class="mb-4 flex flex-wrap items-center gap-3">
+      <p class="text-sm font-semibold text-ink-900" data-result-count aria-live="polite">{items.length} {ui.filters.results}</p>
+      <div class="flex flex-wrap gap-1.5" data-active-filters hidden></div>
+    </div>
+    <h2 class="sr-only">{ui.category.products}</h2>
+    <div class:list={['grid grid-cols-1 gap-4 sm:grid-cols-2', hasFilters ? 'xl:grid-cols-3' : 'lg:grid-cols-3 xl:grid-cols-4']} data-grid>
+      {items.slice(0, pageSize).map((p) => <ProductCard p={p} lang={lang} />)}
+    </div>
+    <p class="mt-6 rounded-xl border border-zinc-200 bg-zinc-50 p-6 text-center text-zinc-700" data-empty hidden={items.length > 0}>{items.length ? ui.filters.none : ui.category.empty}</p>
+    <div class="mt-8 text-center">
+      <button type="button" class="btn-outline btn-lg" data-show-more hidden={items.length <= pageSize}>{ui.filters.showMore} ({items.length - pageSize})</button>
+    </div>
+  </div>
+</div>

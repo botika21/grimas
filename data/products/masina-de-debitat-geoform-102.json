@@ -1,0 +1,60 @@
+{
+  "id": "masina-de-debitat-geoform-102",
+  "order": 1420,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de debitat Geoform 102",
+    "hu": "Geoform 102 darabológép",
+    "en": "Geoform 102 cut-off machine"
+  },
+  "slug": {
+    "ro": "masina-de-debitat-geoform-102",
+    "hu": "geoform-102-darabologep",
+    "en": "geoform-102-cut-off-machine"
+  },
+  "category": "sample-prep-petrography",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-debitat-geoform-102-1.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de tăiere cu precizie/ de rectificat pentru îndepărtarea rapidă și precisă a materialului din secțiunile subțiri petrografice, Programabilă cu ecran tactil HMI de 7\" cu unitate de control PLC…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina de tăiere cu precizie/ de rectificat pentru îndepărtarea rapidă și precisă a materialului din secțiunile subțiri petrografice, Programabilă cu ecran tactil HMI de 7\" cu unitate de control PLC, micrometru electronic pentru șlefuirea precisă a materialului din proba de pe lamelă, pentru discuri de tăiere cu diamant de până la 250 mm în diametru, cu viteză variabilă a discului de 500-2000 rpm, mandrină cu vid pentru a menține o varietate de dimensiuni ale lamei, tăiere și compartimente separate de tăiere și șlefuire, capac de protecție din plexiglas atât pentru șlefuire cât și pentru compartimentele de șlefuire și de tăiere, masă de prindere mobilă cu fante în T din din oțel inoxidabil în compartimentul de tăiere, posibilitatea de a fixa mai multe scule de prindere pe masa cu fante în T, iluminare puternică cu LED atât pentru compartimentul de tăiere, cât și pentru cel de compartimentul de șlefuire, bază din aluminiu turnat fără coroziune, capacitatea de a conecta direct apa din oraș sau rezervorul de lichid de răcire cu recirculare.</p><p>Complet și gata de funcționare.</p><p>Fără disc de tăiere cu diamant și disc de rectificat.<br> 230 V, 50/60 Hz, curent alternativ.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de debitat Geoform 102 1",
+      "url": "https://www.grimascontrol.ro/fisiere/geoline%20(3)-1690975450.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-geocut-302"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-debitat-geoform-102.html"
+}

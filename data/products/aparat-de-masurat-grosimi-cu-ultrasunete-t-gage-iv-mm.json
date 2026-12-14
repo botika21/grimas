@@ -1,0 +1,55 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+  "order": 240,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete T-Gage IV MM",
+    "hu": "T-Gage IV MM ultrahangos falvastagságmérő",
+    "en": "T-Gage IV MM ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+    "hu": "t-gage-iv-mm-ultrahangos-falvastagsagmero",
+    "en": "t-gage-iv-mm-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm-1.jpg"
+  ],
+  "short": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete Sonatest T-Gage IV MM Complet cu : - Palpator de 5 MHz, Φ 10 mm cu cablu integrat - Cuplant ultrasonic SONATEST - Baterii - Instrucțiuni de utilizare …",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Aparat de măsurat grosimi cu ultrasunete Sonatest T-Gage IV MM<br>Complet cu :<br> - Palpator de 5 MHz, Φ 10 mm cu cablu integrat<br> - Cuplant ultrasonic SONATEST<br> - Baterii<br> - Instrucțiuni de utilizare<br> - Geantă de protecție din plastic<br> - Certificat de conformitate și garanție<br>TERMEN DE GARANȚIE : 5 ANI !!!!<br>Specificații :<br> - Rezoluție : 0,01 mm<br> - Afișaj : LCD multi funcțional cu iluminare<br> - Viteza sunetului : 1250-10000 m/sec. (reglabil)<br> - Măsurare : mm sau inch<br> - Pulse-Echo Mode : 0,63 – 500 mm<br> - Echo-Echo Mode : 2,54 – 25,4 mm<br> - Alimentare : 2 baterii 1,5 V<br> - Carcasă : din Aluminiu extrudat – foarte rezistent<br> - Greutatea aparatului : 285 g (cu baterii)<br> - Dimensiuni : 63,5 x 114,3 x 31,5 mm<br> - Viteza de măsurare : 4 măsurări/sec.<br> sau 16/sec în modul de scanare<br> - Calibrare : 1 sau 2 puncte</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete T-Gage IV MM 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm-.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-microgage-ii",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage",
+    "aparate-ultrasonice-teletest-focus",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-ct-gagedldl"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm-.html"
+}

@@ -1,0 +1,136 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import Todo from '../components/Todo.astro';
+import FormShell from '../components/forms/FormShell.astro';
+import ContactFields from '../components/forms/ContactFields.astro';
+import Field from '../components/forms/Field.astro';
+import { courses, getProduct, productUrl, getBrand, getCategory, categoryUrl, isTodo, tx, fmtDate } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const tr = ui.training;
+const L = {
+  ro: { title: 'Cursuri și instruiri', desc: 'Cursuri GrimasControl: încercări mecanice, măsurarea grosimii de strat și analize XRF, metalografie. Calendar, nivel, durată și înscriere online.', seats: 'Locuri', calendarNote: 'Datele, locațiile și durata sesiunilor sunt orientative și trebuie confirmate de GrimasControl.', descTodo: 'Descrierea detaliată a cursului urmează.', equipment: 'Echipamente utilizate', none: 'Momentan nu sunt sesiuni programate. Trimiteți o cerere de înscriere și vă contactăm cu următoarea dată.' },
+  hu: { title: 'Képzések és tréningek', desc: 'GrimasControl képzések: mechanikai anyagvizsgálat, rétegvastagság-mérés és XRF-elemzés, metallográfia. Naptár, szint, időtartam és online jelentkezés.', seats: 'Helyek', calendarNote: 'Az időpontok, helyszínek és időtartamok tájékoztató jellegűek, a GrimasControlnak meg kell erősítenie őket.', descTodo: 'A képzés részletes leírása pótolandó.', equipment: 'Használt berendezések', none: 'Jelenleg nincs meghirdetett időpont. Jelentkezés esetén a következő időpontról értesítjük.' },
+  en: { title: 'Training courses', desc: 'GrimasControl training: mechanical testing, coating thickness measurement and XRF analysis, metallography. Calendar, level, duration and online registration.', seats: 'Seats', calendarNote: 'Session dates, locations and durations are indicative and must be confirmed by GrimasControl.', descTodo: 'Detailed course description to follow.', equipment: 'Equipment used', none: 'No sessions are scheduled at the moment. Register your interest and we will let you know the next date.' },
+}[lang];
+const courseById = new Map<string, any>(courses.courses.map((c: any) => [c.id, c]));
+// Sessions are edited in the CMS (data/courses.json). Past sessions and sessions of deleted courses are dropped at build time.
+const today = new Date().toISOString().slice(0, 10);
+const sessions = (courses.sessions ?? [])
+  .filter((s: any) => s?.date && courseById.has(s.course) && String(s.endDate || s.date) >= today)
+  .map((s: any) => ({ ...s, id: s.id || `${s.course}-${s.date}` }))
+  .sort((a: any, b: any) => String(a.date).localeCompare(String(b.date)));
+const kit = courses.kits?.product ? getProduct(courses.kits.product) : undefined;
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.training, href: page(lang, 'training') }];
+const range = (s: any) => (s.endDate && s.endDate !== s.date ? `${fmtDate(s.date, lang)} – ${fmtDate(s.endDate, lang)}` : fmtDate(s.date, lang));
+// Only confirmed sessions go into structured data (placeholders are excluded).
+const eventsLd = sessions.filter((s: any) => !s.placeholder).map((s: any) => ({
+  '@context': 'https://schema.org', '@type': 'EducationEvent', name: tx(courseById.get(s.course).name, lang),
+  startDate: s.date, endDate: s.endDate ?? s.date, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled',
+  location: { '@type': 'Place', name: 'GrimasControl (TODO)', address: 'Sfântu Gheorghe, Covasna, RO' },
+  organizer: { '@type': 'Organization', name: 'S.C. GRIMAS Control S.R.L.' },
+}));
+---
+<Base lang={lang} title={L.title} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs} jsonLd={eventsLd}>
+  <PageHero title={L.title} intro={tx(courses.intro, lang)} breadcrumbs={crumbs}>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="#calendar" class="btn-dark"><Icon name="calendar" class="size-4" />{tr.calendar}</a>
+      <a href="#register" class="btn-outline">{tr.registerTitle}</a>
+    </div>
+  </PageHero>
+
+  <section class="section" aria-labelledby="courses-title">
+    <div class="container-page">
+      <h2 id="courses-title" class="section-title">{tr.list}</h2>
+      <div class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
+        {courses.courses.map((c: any) => {
+          const img = asset(c.image);
+          const cat = c.category ? getCategory(c.category) : null;
+          return (
+            <article class="card flex flex-col overflow-hidden" id={`course-${c.id}`}>
+              {img && <Image src={img} alt="" widths={[400, 640]} sizes="(min-width: 1024px) 380px, 92vw" class="aspect-[16/9] w-full object-cover" />}
+              <div class="flex flex-1 flex-col p-6">
+                <p class="flex flex-wrap gap-2 text-xs">{c.level && <span class="badge bg-zinc-100 text-zinc-700">{tr.level}: {(tr.levels as any)[c.level]}</span>}{getBrand(c.brand) && <span class="badge bg-brand-50 text-brand-700">{getBrand(c.brand)!.name}</span>}</p>
+                <h3 class="mt-3 text-lg leading-snug font-bold">{tx(c.name, lang)}</h3>
+                {!c.description?.[lang] || isTodo(c.description[lang]) ? <div class="mt-3"><Todo text={L.descTodo} /></div> : <p class="mt-3 text-sm text-zinc-700">{c.description[lang]}</p>}
+                {cat && <a class="link mt-auto self-start pt-4 text-sm" href={categoryUrl(lang, cat)}>{L.equipment}: {tx(cat.name, lang)} →</a>}
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar" class="section bg-zinc-50" aria-labelledby="cal-title">
+    <div class="container-page">
+      <h2 id="cal-title" class="section-title">{tr.calendar}</h2>
+      <div class="mt-4"><Todo text={L.calendarNote} /></div>
+      <div class="relative mt-6 overflow-x-auto rounded-xl border border-zinc-200 bg-white">
+        <table class="w-full min-w-[760px] text-left text-sm">
+          <caption class="sr-only">{tr.calendar}</caption>
+          <thead class="bg-zinc-100 text-xs tracking-wide text-zinc-700 uppercase">
+            <tr><th scope="col" class="px-4 py-3">{tr.date}</th><th scope="col" class="px-4 py-3">{tr.course}</th><th scope="col" class="px-4 py-3">{tr.location}</th><th scope="col" class="px-4 py-3">{tr.duration}</th><th scope="col" class="px-4 py-3">{tr.level}</th><th scope="col" class="px-4 py-3">{L.seats}</th><th scope="col" class="px-4 py-3"><span class="sr-only">{tr.register}</span></th></tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-200">
+            {sessions.length === 0 && <tr><td colspan="7" class="px-4 py-6 text-zinc-600">{L.none}</td></tr>}
+            {sessions.map((s: any) => (
+              <tr>
+                <td class="px-4 py-3 font-semibold whitespace-nowrap text-ink-900"><time datetime={s.date}>{range(s)}</time>{s.placeholder && <span class="badge-todo ml-2">TODO</span>}</td>
+                <td class="px-4 py-3">{tx(courseById.get(s.course).name, lang)}</td>
+                <td class="px-4 py-3">{tx(s.location, lang)}</td>
+                <td class="px-4 py-3">{tx(s.duration, lang)}</td>
+                <td class="px-4 py-3">{(tr.levels as any)[s.level] ?? ''}</td>
+                <td class="px-4 py-3">{s.seats}</td>
+                <td class="px-4 py-3 text-right"><a href="#register" class="btn-primary !px-3 !py-1.5 text-xs" data-register-session={s.id}>{tr.register}</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="section" aria-labelledby="reg-title">
+    <div class="container-page grid grid-cols-1 gap-10 lg:grid-cols-[1.4fr_1fr]">
+      <div class="card p-6 sm:p-8">
+        <h2 id="reg-title" class="text-2xl font-bold">{tr.registerTitle}</h2>
+        <FormShell lang={lang} type="course" id="course-form" submit={tr.register} prefill class="mt-6">
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <Field id="crs-course" name="course" label={tr.course} required class="sm:col-span-2">
+              <option value="">—</option>
+              {courses.courses.map((c: any) => <option value={c.id}>{tx(c.name, lang)}</option>)}
+            </Field>
+            <Field id="crs-session" name="session" label={tr.session} required={sessions.length > 0}>
+              <option value="">—</option>
+              {sessions.map((s: any) => <option value={s.id} data-course={s.course}>{range(s)} – {tx(s.location, lang)}</option>)}
+            </Field>
+            <Field id="crs-participants" name="participants" label={tr.participants} type="number" min="1" max="20" value="1" required />
+          </div>
+          <div class="mt-4"><ContactFields lang={lang} prefix="crs" companyRequired /></div>
+          <Field id="crs-msg" name="message" label={ui.forms.notes} textarea rows={3} class="mt-4" />
+        </FormShell>
+      </div>
+      {kit && (
+        <aside class="card self-start overflow-hidden">
+          {asset(courses.kits?.image) && <Image src={asset(courses.kits?.image)!} alt="" width={640} class="aspect-[16/10] w-full object-cover" />}
+          <div class="p-6">
+            <h2 class="text-xl font-bold">{tr.kits}</h2>
+            <p class="mt-2 text-sm text-zinc-700">{tx(courses.kits?.text, lang)}</p>
+            <a href={productUrl(lang, kit)} class="btn-outline mt-4">{tr.viewKit}<Icon name="arrow" class="size-4" /></a>
+          </div>
+        </aside>
+      )}
+    </div>
+  </section>
+</Base>

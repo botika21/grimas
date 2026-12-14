@@ -1,0 +1,58 @@
+{
+  "id": "negatoscop-kowolux-m",
+  "order": 2070,
+  "featured": false,
+  "name": {
+    "ro": "Negatoscop Kowolux M",
+    "hu": "Kowolux M negatoszkóp",
+    "en": "Kowolux M film viewer"
+  },
+  "slug": {
+    "ro": "negatoscop-kowolux-m",
+    "hu": "kowolux-m-negatoszkop",
+    "en": "kowolux-m-film-viewer"
+  },
+  "category": "rt-viewers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-kowolux-m-1.jpg",
+    "products/negatoscop-kowolux-m-2.jpg",
+    "products/negatoscop-kowolux-m-3.jpg"
+  ],
+  "short": {
+    "ro": "Aceasta noua serie de negatoscoape Kowolux M cu LED-uri pentru filme radiografice sunt proiectate pentru aplicații mobile și pentru a fi utilizate în laboratoarele de raze X mobile, unde praful și umezeala pot…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Aceasta noua serie de negatoscoape <strong>Kowolux M</strong> cu LED-uri pentru filme radiografice sunt proiectate pentru aplicații mobile și pentru a fi utilizate în laboratoarele de raze X mobile, unde praful și umezeala pot deveni o problemă. Aceste negatoscoape sunt potrivite pentru vizualizarea filmelor zi cu zi ca o alternativa low-cost la modelele <strong>Kowolux X</strong>.</p><p><strong>Caracteristici: </strong></p><p>- Iluminare 100.000 cd / m² <br> - Utilizabil pina la 4.0 densitate film <br> - Silentios, nu necesită ventilator de răcire<br> - Stabil, cu unghi de vizualizare reglabil <br> - Carcasă din aluminiu sigilat, anti-praf <br> - Opereaza la 220 V / AC sau 12 V / DC</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Negatoscop Kowolux M 1",
+      "url": "https://www.grimascontrol.ro/fisiere/negatoscop-kowolux-m.pdf"
+    }
+  ],
+  "related": [
+    "negatoscop-kowolux-x3-eco-power-led",
+    "negatoscop-kowolux-x3-power-led",
+    "negatoscop-kowolux-4-s",
+    "negatoscop-kowolux-x4-power-led"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-kowolux-m.html"
+}

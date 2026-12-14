@@ -1,0 +1,170 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { LANGS, page, subpage, home, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import { groups, childrenOf, categoryUrl, site, tx, industries } from '../lib/data';
+import { asset } from '../lib/images';
+
+interface Props { lang: Lang; alternates: Partial<Record<Lang, string>> }
+const { lang, alternates } = Astro.props;
+const ui = t(lang);
+const path = Astro.url.pathname;
+const nav = [
+  { href: page(lang, 'services'), label: ui.nav.services },
+  { href: page(lang, 'training'), label: ui.nav.training },
+  { href: page(lang, 'blog'), label: ui.nav.blog },
+  { href: page(lang, 'about'), label: ui.nav.about },
+  { href: page(lang, 'contact'), label: ui.nav.contact },
+];
+const mega = groups().map((g) => ({ g, kids: childrenOf(g.id) }));
+const topIndustries = ['automotive', 'aerospace', 'weld-inspection', 'foundry', 'electronics', 'oil-gas-power'].map((id) => industries.find((i) => i.id === id)!);
+const logo = asset(site.logo)!;
+const active = (href: string) => path.startsWith(href);
+---
+<header class="sticky top-0 z-40 border-b border-zinc-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85" data-header>
+  <div class="hidden bg-ink-900 text-xs text-zinc-300 md:block">
+    <div class="container-page flex h-9 items-center gap-5">
+      <a href={`tel:${site.company.phoneHref}`} class="inline-flex items-center gap-1.5 hover:text-white"><Icon name="phone" class="size-3.5" />{site.company.phone}</a>
+      <a href={`mailto:${site.company.email}`} class="inline-flex items-center gap-1.5 hover:text-white"><Icon name="mail" class="size-3.5" />{site.company.email}</a>
+      <div class="ml-auto flex items-center gap-5">
+        <a href={page(lang, 'downloads')} class="hover:text-white">{ui.nav.downloads}</a>
+        <a href={page(lang, 'references')} class="hover:text-white">{ui.nav.references}</a>
+        <nav aria-label={ui.langLabel} class="flex items-center gap-1 border-l border-ink-700 pl-4">
+          <Icon name="globe" class="size-3.5" />
+          {LANGS.map((l) => (
+            <a
+              href={alternates[l] ?? home(l)}
+              hreflang={l}
+              lang={l}
+              aria-current={l === lang ? 'true' : undefined}
+              class:list={['rounded px-1.5 py-0.5 font-semibold uppercase', l === lang ? 'bg-brand-500 text-ink-900' : 'hover:text-white']}
+              title={ui.langNames[l]}
+            >{l}</a>
+          ))}
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-page relative flex h-16 items-center gap-3 lg:gap-6">
+    <a href={home(lang)} class="flex shrink-0 items-center gap-2" aria-label="GrimasControl – {ui.nav.home}">
+      <Image src={logo} alt="GRIMAS" width={132} height={39} class="h-8 w-auto sm:h-9" loading="eager" />
+      <span class="hidden font-display text-sm leading-tight font-semibold text-ink-900 2xl:block">Control</span>
+    </a>
+    <span class="badge border border-ink-900 bg-brand-500 text-ink-900" title={ui.demoTitle}>{ui.demoBadge}</span>
+
+    <nav aria-label="Main" class="hidden lg:block">
+      <ul class="flex items-center gap-0.5 text-[15px] font-medium whitespace-nowrap">
+        <li>
+          <button
+            type="button"
+            class:list={['inline-flex items-center gap-1 rounded-md px-2.5 py-2 hover:bg-zinc-100 xl:px-3', active(page(lang, 'products')) && 'text-ink-900 underline decoration-brand-500 decoration-2 underline-offset-8']}
+            aria-expanded="false"
+            aria-controls="mega-menu"
+            data-mega-toggle
+          >{ui.nav.products}<Icon name="chevron" class="size-4 transition-transform" /></button>
+        </li>
+        {nav.map((n) => (
+          <li>
+            <a href={n.href} aria-current={active(n.href) ? 'page' : undefined}
+              class:list={['rounded-md px-2.5 py-2 hover:bg-zinc-100 xl:px-3', active(n.href) && 'underline decoration-brand-500 decoration-2 underline-offset-8']}>{n.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="ml-auto flex items-center gap-1.5">
+      <form role="search" action={page(lang, 'search')} method="get" class="relative hidden xl:block" data-search-form>
+        <label for="hdr-search" class="sr-only">{ui.search.label}</label>
+        <input
+          id="hdr-search"
+          name="q"
+          type="search"
+          autocomplete="off"
+          placeholder={ui.search.placeholder}
+          class="field w-52 !py-2 pr-9 transition-[width] focus:w-72 2xl:w-64"
+          data-search-input
+          aria-controls="hdr-search-results"
+          aria-expanded="false"
+          aria-autocomplete="list"
+        />
+        <button type="submit" class="absolute top-1/2 right-2 -translate-y-1/2 text-zinc-500 hover:text-ink-900" aria-label={ui.search.label}><Icon name="search" class="size-4.5" /></button>
+        <div id="hdr-search-results" hidden class="absolute top-full right-0 mt-2 w-[min(28rem,90vw)] overflow-hidden rounded-xl border border-zinc-200 bg-white shadow-2xl" data-search-results></div>
+      </form>
+      <a href={page(lang, 'search')} class="btn-ghost !px-2.5 xl:hidden" aria-label={ui.search.label}><Icon name="search" /></a>
+      <a href={page(lang, 'quote')} class="btn-ghost relative !px-2.5 whitespace-nowrap" data-quote-link>
+        <Icon name="clipboard" />
+        <span class="hidden sm:inline lg:hidden xl:inline">{ui.quote.list}</span>
+        <span class="absolute -top-0.5 -right-0.5 min-w-5 rounded-full bg-brand-500 px-1 text-center text-[11px] leading-5 font-bold text-ink-900 sm:static sm:ml-0.5 lg:absolute lg:ml-0 xl:static xl:ml-0.5" data-quote-count aria-label={ui.quote.items}>0</span>
+      </a>
+      <button type="button" class="btn-ghost !px-2.5 lg:hidden" aria-expanded="false" aria-controls="mobile-nav" data-mobile-toggle>
+        <Icon name="menu" />
+        <span class="sr-only">{ui.menu}</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mega menu: by testing method -->
+  <div id="mega-menu" hidden class="absolute inset-x-0 top-full hidden border-t border-zinc-200 bg-white shadow-2xl lg:block" data-mega>
+    <div class="container-page grid grid-cols-12 gap-8 py-8">
+      <div class="col-span-9 grid grid-cols-4 gap-6">
+        {mega.map(({ g, kids }) => (
+          <div>
+            <a href={categoryUrl(lang, g)} class="mb-3 block border-b-2 border-brand-500 pb-2 font-display text-base font-bold text-ink-900 hover:text-brand-700">{tx(g.name, lang)}</a>
+            <ul class="space-y-1.5 text-sm">
+              {kids.map((k) => (
+                <li><a href={categoryUrl(lang, k)} class="block text-zinc-700 hover:text-ink-900 hover:underline">{tx(k.name, lang)} <span class="text-zinc-400">({k.productCount})</span></a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <div class="col-span-3 rounded-xl bg-zinc-50 p-5">
+        <a href={page(lang, 'products')} class="btn-dark w-full">{ui.nav.allProducts}<Icon name="arrow" class="size-4" /></a>
+        <p class="mt-5 mb-2 text-xs font-semibold tracking-wider text-zinc-500 uppercase">{ui.filters.industry}</p>
+        <ul class="flex flex-wrap gap-1.5">
+          {topIndustries.map((i) => <li><a class="chip !text-xs" href={`${page(lang, 'products')}?industry=${i.id}`}>{tx(i.name, lang)}</a></li>)}
+        </ul>
+        <div class="mt-5 space-y-1 text-sm">
+          <a href={subpage(lang, 'services', 'calibration')} class="flex items-center gap-2 hover:underline"><Icon name="gauge" class="size-4" />{ui.nav.calibration}</a>
+          <a href={page(lang, 'downloads')} class="flex items-center gap-2 hover:underline"><Icon name="download" class="size-4" />{ui.nav.downloads}</a>
+          <a href={page(lang, 'compare')} class="flex items-center gap-2 hover:underline"><Icon name="compare" class="size-4" />{ui.compare.title}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile navigation -->
+  <div id="mobile-nav" hidden class="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-zinc-200 bg-white lg:hidden" data-mobile-nav>
+    <nav aria-label="Mobile" class="container-page py-4">
+      <a href={page(lang, 'products')} class="block rounded-lg px-3 py-3 font-semibold hover:bg-zinc-100">{ui.nav.allProducts}</a>
+      {mega.map(({ g, kids }) => (
+        <details class="group border-b border-zinc-100">
+          <summary class="flex cursor-pointer list-none items-center justify-between px-3 py-3 font-medium">
+            {tx(g.name, lang)}<Icon name="chevron" class="size-4 transition-transform group-open:rotate-180" />
+          </summary>
+          <ul class="pb-3 pl-4 text-sm">
+            <li><a href={categoryUrl(lang, g)} class="block py-1.5 font-semibold">{ui.nav.viewAll}</a></li>
+            {kids.map((k) => <li><a href={categoryUrl(lang, k)} class="block py-1.5 text-zinc-700">{tx(k.name, lang)}</a></li>)}
+          </ul>
+        </details>
+      ))}
+      <ul class="mt-2">
+        {[...nav, { href: page(lang, 'downloads'), label: ui.nav.downloads }, { href: page(lang, 'references'), label: ui.nav.references }].map((n) => (
+          <li><a href={n.href} class="block rounded-lg px-3 py-3 font-medium hover:bg-zinc-100">{n.label}</a></li>
+        ))}
+      </ul>
+      <div class="mt-4 flex items-center gap-2 border-t border-zinc-200 px-3 pt-4" role="group" aria-label={ui.langLabel}>
+        {LANGS.map((l) => (
+          <a href={alternates[l] ?? home(l)} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}
+            class:list={['chip', l === lang && 'is-active']}>{ui.langNames[l]}</a>
+        ))}
+      </div>
+      <div class="mt-4 space-y-2 px-3 text-sm">
+        <a href={`tel:${site.company.phoneHref}`} class="flex items-center gap-2"><Icon name="phone" class="size-4" />{site.company.phone}</a>
+        <a href={`mailto:${site.company.email}`} class="flex items-center gap-2"><Icon name="mail" class="size-4" />{site.company.email}</a>
+      </div>
+    </nav>
+  </div>
+</header>

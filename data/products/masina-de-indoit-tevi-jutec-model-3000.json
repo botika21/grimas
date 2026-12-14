@@ -1,0 +1,49 @@
+{
+  "id": "masina-de-indoit-tevi-jutec-model-3000",
+  "order": 1510,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de îndoit țevi JUTEC model 3000",
+    "hu": "JUTEC 3000 modell csőhajlító gép",
+    "en": "JUTEC Model 3000 pipe bending machine"
+  },
+  "slug": {
+    "ro": "masina-de-indoit-tevi-jutec-model-3000",
+    "hu": "jutec-3000-modell-csohajlito-gep",
+    "en": "jutec-model-3000-pipe-bending-machine"
+  },
+  "category": "pipe-bending-semi",
+  "brand": "jutec",
+  "industries": [],
+  "images": [
+    "products/masina-de-indoit-tevi-jutec-model-3000-1.jpg",
+    "products/masina-de-indoit-tevi-jutec-model-3000-2.jpg",
+    "products/masina-de-indoit-tevi-jutec-model-3000-3.jpg"
+  ],
+  "short": {
+    "ro": "Sistem compact , mobil, facilitează îndoiri precise și repetabile la locul de montaj, Unghi de îndoire ușor de setat cu valori afișate pe un display numeric, Mașina poate fi transportata și stocata într-o…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<ul><li>Sistem compact , mobil, facilitează îndoiri precise și repetabile la locul de montaj,</li><li>Unghi de îndoire ușor de setat cu valori afișate pe un display numeric,</li><li>Mașina poate fi transportata și stocata într-o cutie solida</li><li>Principiul “tub staționar și unelte rotative” permite îndoiri în spații cu cele mai mici dimensiuni,</li><li>Pentru țevi cu peretele subțire, utilizarea de saboti inlatura posibilitatea cutarii țevii în timpul îndoirii sau în cazul țevilor din oțel inoxidabil sau cupru cu cea mai mica posibilitate de deformare,</li><li>Cu adaptorul Model “PB20” se pot indoi plat-benzi, profile pătrate și bare rotunde fără probleme,</li><li>Capacitate de îndoire : ø 6-35 mm, cupru ø 42 depinzand de materialele utilizate,</li><li>Raza de îndoire min/max : 36mm/150mm,</li><li>Unghiul de îndoire maxim 180°,</li><li>Ax hexagonal de 40 mm, pentru schimbare facila a uneltelor,</li><li>Pedala de siguranța cu funcție de “STOP” de urgenta,</li><li>Tensiune de alimentare 220 V,</li><li>Greutate 21 Kg.</li></ul><p><strong>Accesorii opționale:</strong><br> - adaptorul Model “PB20” pt. profile de oțel, de pina la 80x8 mm maxim și bare de oțel de pina la 20 mm maxim</p><p>- baza trepied<br> - cutie transport<br> - cutie de accesorii</p><br> <strong>Aplicații în :</strong><ul><li>Sisteme de țevi hidraulice</li><li>Prototipuri</li><li>Sisteme sanitare și de încălzire</li></ul><p>JUTEC Biegesystem 3000 from JuCad on Vimeo.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de indoit tevi Jutec Model 3000 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-indoit-tevi-jutec-model-.pdf"
+    }
+  ],
+  "related": [
+    "dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel",
+    "masina-de-indoit-tevi-jutec-seria-7000-9000",
+    "masina-de-indoit-tevi-jutec-seria-5000",
+    "masina-de-indoit-tevi-jutec-seria-6000"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-indoit-tevi-jutec-model-3000-.html"
+}

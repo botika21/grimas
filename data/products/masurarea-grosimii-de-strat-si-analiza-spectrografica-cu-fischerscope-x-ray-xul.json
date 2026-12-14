@@ -1,0 +1,51 @@
+{
+  "id": "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul",
+  "order": 1830,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea grosimii de strat și analiza spectrografică cu FISCHERSCOPE X-RAY XUL",
+    "hu": "FISCHERSCOPE X-RAY XUL XRF rétegvastagság-mérő és anyagelemző",
+    "en": "FISCHERSCOPE X-RAY XUL XRF coating thickness & material analyser"
+  },
+  "slug": {
+    "ro": "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul",
+    "hu": "fischerscope-x-ray-xul-xrf-retegvastagsag-mero-es-anyagelemzo",
+    "en": "fischerscope-x-ray-xul-xrf-coating-thickness-and-material-analyser"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul-1.jpg"
+  ],
+  "short": {
+    "ro": "FISCHERSCOPE® X-RAY XUL® Aparat robust \"entry-level\" cu raze X , Roentgen fluorescent (XRF) Aparat pentru măsurarea grosimii de strat acoperitor și analiza materialelor componente.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>FISCHERSCOPE® X-RAY XUL®</strong></p><p>Aparat robust \"entry-level\" cu raze X , Roentgen fluorescent (XRF) Aparat pentru măsurarea grosimii de strat acoperitor și analiza materialelor componente.</p><p><strong>Caracteristici :</strong></p><p>Pentru măsurătorile de grosime de strat în industria de galvanizare;<br> Diafragma și filtru primar fix;<br> Tub de raze X, cu un loc primar puțin mai mare, bine adaptate pentru aplicații cu dimensiuni la fața locului de măsurare începând de la circa 1 mm<br> Componentele fază redus de energie sunt incantati cu eficacitate mai mic, însă pentru aplicații standard de măsurare a grosimii Acoperiri electrochimice tipice, cum ar fi Cr, Ni, Cu, aceasta reprezintă puțin la nici o problema<br> Măsurarea direcție de jos în sus, aceasta permite poziționarea rapidă și ușoară probă<br> Camera de măsurare mare, cu o decupare (C-slot)<br> Tub standard de raze X, tub contra proporțională<br> Domenii tipice de aplicare</p><p>Măsurarea acoperiri cum ar fi Au / Ni / Cu / PCB sau Sn / Cu / PCB în industria PC Board<br> Acoperiri cu privire la conectori și contacte în industria electronică<br> Acoperiri decorative Cr / Ni / Cu / ABS<br> Acoperiri electrochimice, cum ar fi Zn / Fe, ZnNi / Fe ca protecție la coroziune pe piesele de serie (șuruburi și piulițe)<br> Bijuterii și ceasuri industrie<br> Determinarea conținutului de metal al băi de galvanizare</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer",
+    "spectrometru-cu-raze-x-pentru-masurare-si-analiza-fischerscope-x-ray-xdlm-pcb-210",
+    "instrument-pentru-masura-si-analiza-fischerscope-xdal",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-xdv-sdd"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-x-ray-xul.html"
+}

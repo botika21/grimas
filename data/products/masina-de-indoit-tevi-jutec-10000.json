@@ -1,0 +1,49 @@
+{
+  "id": "masina-de-indoit-tevi-jutec-10000",
+  "order": 1500,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de îndoit țevi JUTEC seria 10000",
+    "hu": "JUTEC 10000 sorozat csőhajlító gép",
+    "en": "JUTEC 10000 Series pipe bending machine"
+  },
+  "slug": {
+    "ro": "masina-de-indoit-tevi-jutec-seria-10000",
+    "hu": "jutec-10000-sorozat-csohajlito-gep",
+    "en": "jutec-10000-series-pipe-bending-machine"
+  },
+  "category": "pipe-bending-semi",
+  "brand": "jutec",
+  "industries": [],
+  "images": [
+    "products/masina-de-indoit-tevi-jutec-10000-1.jpg",
+    "products/masina-de-indoit-tevi-jutec-10000-2.jpg",
+    "products/masina-de-indoit-tevi-jutec-10000-3.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de îndoit compactă JUTEC 10000 permite îndoirea precisă și repetabilă până la un diametru exterior de 100 mm, în mod staționar sau direct la locul de asamblare.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina de îndoit compactă <strong>JUTEC 10000</strong> permite îndoirea precisă și repetabilă până la un diametru exterior de 100 mm, în mod staționar sau direct la locul de asamblare. Transportul este posibil cu un transpalet sau cu rolele atasate opționale. Un motor trifazat puternic și o cutie de viteze de mare precizie asigură o antrenare puternică.</p><p>Precizia optimă de îndoire este obținută prin detectarea poziției direct pe axa de îndoire. Unghiul de îndoire este setat ușor și rapid prin intermediul unei interfețe de utilizator convenabile și ghidate prin meniu în 14 limbi, cu control pe ecran tactil, care garantează o operare și mai intuitivă. Pentru aplicații de îndoire mai complexe, pot fi stocate 100 de programe de îndoire, cu o secvență de unghiuri de max. 8 curburi pe geometrie. Controlul multifuncțional permite reglarea variabilă a vitezei de îndoire pentru deplasarea înainte și înapoi și există o funcție de supraîndoire parametrizabilă pentru a compensa revenirea elastică a materialului.</p><p>Cu ajutorul celor patru caracteristici ale materialului, materialul este suprasolicitat automat până la unghiul de îndoire necesar, realizându-se astfel un rezultat exact al îndoirii. Principiul \"tubului staționar și al sculei rotative\" asigură cerințe reduse de spațiu în timpul îndoirii. Pentru tevile cu pereți subțiri, se utilizează glisiere pentru a obține un rezultat de îndoire fără cute și pentru îndoiri cu cele mai mici deformații posibile, de exemplu, tevile din oțel inoxidabil și cupru.</p><p>Cu ajutorul dispozitivului de îndoire a profilelor <strong>PB20</strong>, barele plate, pătrate și rotunde pot fi îndoite fără probleme. Razele de îndoire extrem de mici sunt posibile cu ajutorul dispozitivului de îndoire de dimensiuni mici <strong>KBV.</strong></p><p><strong>Domenii posibile de aplicare:</strong></p><ul><li>Construcția de instalații</li><li>Conducte hidraulice</li><li>Îndoire în meandre</li><li>Construcția de probe</li><li>Instalații sanitare și de încălzire</li><li>Construcții navale</li></ul><p><strong>Date tehnice 10000:</strong></p><ul><li>Capacitate de îndoire: până la 100 x 5 mm, 55 mm material solid</li><li>Curent trifazat 400 V</li><li>Raza de îndoire de până la 500 mm</li><li>Control multifuncțional al mașinii Reglarea unghiului de îndoire (0,1°)</li><li>Unghiul maxim de îndoire 240</li><li>Întrerupător de siguranță la picior cu oprire de urgență</li><li>Greutate 600 kg</li></ul><p><strong>Accesorii opționale:</strong></p><ul><li>Sistem adaptor pentru scule din seria de modele 3000/6000 cu rază de îndoire de la 45 mm, inclusiv ax hexagonal 40 mm.</li><li>Dispozitiv de îndoit profile PB20 - pentru îndoirea barelor plate și pătrate până la max. 100 x 10 mm și bare rotunde până la max. 20 mm</li><li>Dispozitiv de îndoire de mici dimensiuni KBV</li><li>Unealtă specială în funcție de specificații</li><li>Adaptări software pentru aplicații speciale de îndoire.</li></ul><p>JUTEC Biegemaschine_10000 from JuCad on Vimeo.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de indoit tevi Jutec 10000 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Jutec%2010000-Copy-Copy-1712135470.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-indoit-tevi-jutec-seria-6000",
+    "masina-de-indoit-tevi-jutec-seria-4800",
+    "masina-de-rolui-cu-3-role-pentru-tevi-si-profile-jutec-rb60",
+    "dispozitiv-pb-20-pentru-indoit-platbanda-si-bare-de-otel"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-indoit-tevi-jutec-10000.html"
+}

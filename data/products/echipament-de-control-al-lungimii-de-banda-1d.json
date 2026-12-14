@@ -1,0 +1,42 @@
+{
+  "id": "echipament-de-control-al-lungimii-de-banda-1d",
+  "order": 1030,
+  "featured": false,
+  "name": {
+    "ro": "Echipament de control al lungimii de bandă 1D",
+    "hu": "1D szalaghossz-ellenőrző berendezés",
+    "en": "1D strip length control equipment"
+  },
+  "slug": {
+    "ro": "echipament-de-control-al-lungimii-de-banda-1d",
+    "hu": "1d-szalaghossz-ellenorzo-berendezes",
+    "en": "1d-strip-length-control-equipment"
+  },
+  "category": "length-measurement",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/echipament-de-control-al-lungimii-de-banda-1d-1.jpg"
+  ],
+  "short": {
+    "ro": "Dispozitiv de control și calibrare pentru măsurare de bandă Specificații tehnice: · Capacitate de măsurare: 20,000 mm (sau altele la cerere) · Acuratețe ± (0,05 mm + 0,01 mm x L), L= distanța de măsurare în m…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Dispozitiv de control și calibrare pentru măsurare de bandă</p><p>Specificații tehnice:</p><p>· Capacitate de măsurare: 20,000 mm (sau altele la cerere)</p><p>· Acuratețe ± (0,05 mm + 0,01 mm x L), L= distanța de măsurare în m</p><p>· Microscop sau Monitor Video cu cursor</p><p>· Sistem de măsurare Magnescale®</p><p>Opțional Interfață PC/ Imprimantă RS232/USB</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "echipament-de-masurare-1d-heavy-model-stationar",
+    "echipament-de-masurare-3d",
+    "echipament-de-masurare-1d-light",
+    "echipament-de-masurare-1d-heavy-model-de-banc"
+  ],
+  "source": "https://www.grimascontrol.ro/echipament-de-control-al-lungimii-de-banda-1d.html"
+}

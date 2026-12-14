@@ -1,0 +1,61 @@
+{
+  "id": "masina-de-slefuit-forcipol-102-202",
+  "order": 1640,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de șlefuit FORCIPOL 102/202",
+    "hu": "FORCIPOL 102/202 csiszoló-polírozó gép",
+    "en": "FORCIPOL 102/202 grinding & polishing machine"
+  },
+  "slug": {
+    "ro": "masina-de-slefuit-forcipol-102-202",
+    "hu": "forcipol-102-202-csiszolo-polirozo-gep",
+    "en": "forcipol-102-202-grinding-and-polishing-machine"
+  },
+  "category": "sample-prep-grinding",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "mineralogy",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-slefuit-forcipol-102-202-1.jpg",
+    "products/masina-de-slefuit-forcipol-102-202-2.jpg",
+    "products/masina-de-slefuit-forcipol-102-202-3.jpg",
+    "products/masina-de-slefuit-forcipol-102-202-4.jpg"
+  ],
+  "short": {
+    "ro": "Seria de instrumente Forcipol este disponibilă în două variante: cu roata unica și cu roata dublă (dimensiune roata: 200/250/300mm).",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Seria de instrumente Forcipol este disponibilă în două variante: cu roata unica și cu roata dublă (dimensiune roata: 200/250/300mm). Ambele versiuni sunt disponibile cu viteze de rotație variabile cu afișaj digital. Acest lucru permite setarea vitezei optime pentru fiecare proces de pregătire individuală. Când numărul de exemplare care urmează să fie pregătite crește, FORCIPOL poate fi echipat cu FORCIMAT, cap automat pentru automatizare. Forcimat asigura o rata mare de pregătire a probelor și scapa operatorul de procedurile de șlefuire și lustruire manuale. Toate echipamentele din seria Forcipol include în pachetul standard câte un set de consumabile pentru șlefuire și lustruire.</p><p>Este o mașina de lustruit și macinat cu o singura roata, cu diametrul rotii de 300mm, interfata standard pentru Forcimat automation, viteza variabilă între 50-600 rpm, display digital, motor 1 HP cu protectie la suprasarcina. Include un set de consumabile pentru lustruire și șlefuire.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de slefuit FORCIPOL 102 202 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-slefuit-forcipol-102-202.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-polizare-spectral-350",
+    "masina-de-slefuit-eloprep-102",
+    "masina-de-polizare-spectral-250",
+    "masina-de-slefuit-si-polisat-automata-accura-102"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-slefuit-forcipol-102-202.html"
+}

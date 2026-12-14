@@ -1,0 +1,54 @@
+{
+  "id": "masina-sutomata-de-frezat-mm102",
+  "order": 1730,
+  "featured": false,
+  "name": {
+    "ro": "Mașină automată de frezat MM102",
+    "hu": "MM102 automata marógép",
+    "en": "MM102 automatic milling machine"
+  },
+  "slug": {
+    "ro": "masina-automata-de-frezat-mm102",
+    "hu": "mm102-automata-marogep",
+    "en": "mm102-automatic-milling-machine"
+  },
+  "category": "metallography-equipment",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive"
+  ],
+  "images": [
+    "products/masina-sutomata-de-frezat-mm102-1.jpg",
+    "products/masina-sutomata-de-frezat-mm102-2.jpg",
+    "products/masina-sutomata-de-frezat-mm102-3.jpg"
+  ],
+  "short": {
+    "ro": "Mașina automată de frezat pentru suprafețe fine, pentru prepararea probelor neferoaselor ce urmează a fi analizate OES și XRF, masa superioară are o construcție compacta, sistem Siemens PLC, programabilă cu un…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina automată de frezat pentru suprafețe fine, pentru prepararea probelor neferoaselor ce urmează a fi analizate OES și XRF, masa superioară are o construcție compacta, sistem Siemens PLC, programabilă cu un ecran tactil de 7” HMI, carcasa închisă, siguranța maximă asigurata de comutatorul de centralizare, spațiu mare de lucru cu lumina LED, are un container de cip-uri, pentru mostre de până la 70mm diagonala, alimentare automată cu viteze ajustabile, setare digitală pentru adâncime, setare digitală pentru inaltimrea frezei cu o acuratețe de 0,01mm, puterea de a taia este de 3 kW, setare digitală în urma careia se obtine o viteza rotationala pentru a produce suprafețe optime pentru materiale diferite, gata de operațiuni. Fără freza.Fără sistem de prindere. Fără sistem de răcire. 400V, 3-faze, 50Hz</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina sutomata de frezat MM102 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-sutomata-de-frezat-mm102.pdf"
+    }
+  ],
+  "related": [
+    "masina-automata-de-frezat-spectral-mmax",
+    "masina-automata-de-polizare-spectral-ag102",
+    "masina-de-polizare-spectral-pg52"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-sutomata-de-frezat-mm102.html"
+}

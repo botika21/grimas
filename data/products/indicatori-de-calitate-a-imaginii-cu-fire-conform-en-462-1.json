@@ -1,0 +1,52 @@
+{
+  "id": "indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1",
+  "order": 1180,
+  "featured": false,
+  "name": {
+    "ro": "Indicatori de calitate a imaginii cu fire conform EN 462 / 1",
+    "hu": "Huzalos képminőség-jelzők (EN 462-1)",
+    "en": "Wire image quality indicators (EN 462-1)"
+  },
+  "slug": {
+    "ro": "indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1",
+    "hu": "huzalos-kepminoseg-jelzok-en-462-1",
+    "en": "wire-image-quality-indicators-en-462-1"
+  },
+  "category": "rt-accessories",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1-1.jpg"
+  ],
+  "short": {
+    "ro": "Indicatori de calitate a imaginii în radiografie - IQI 1 FE EN 50 mm - IQI 6 FE EN 50 mm - IQI 10 FE EN 50 mm - IQI 13 FE EN 50 mm",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Indicatori de calitate a imaginii în radiografie</p><p>- IQI 1 FE EN 50 mm<br> - IQI 6 FE EN 50 mm<br> - IQI 10 FE EN 50 mm<br> - IQI 13 FE EN 50 mm</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-astm",
+    "rame-de-developare-kowotest",
+    "casete-din-pvc-inchidere-cu-arici-pentru-filme-radiografice-nif",
+    "matrite-caractere-din-plumb"
+  ],
+  "source": "https://www.grimascontrol.ro/indicatori-de-calitate-a-imaginii-cu-fire-conform-en-462-1-.html"
+}

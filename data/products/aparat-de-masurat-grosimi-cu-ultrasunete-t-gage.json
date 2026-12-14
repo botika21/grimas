@@ -1,0 +1,45 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage",
+  "order": 250,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete T-Gage",
+    "hu": "T-Gage ultrahangos falvastagságmérő",
+    "en": "T-Gage ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage",
+    "hu": "t-gage-ultrahangos-falvastagsagmero",
+    "en": "t-gage-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-sonatest",
+  "brand": "sonatest",
+  "industries": [],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-1.jpg"
+  ],
+  "short": {
+    "ro": "Seria T-Gage V oferă cele mai recente tehnologii care vor face inspecția mai ușoară și fiecare model a fost construit pentru a funcționa în cele mai dure condiții din industrie.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Seria T-Gage V oferă cele mai recente tehnologii care vor face inspecția mai ușoară și fiecare model a fost construit pentru a funcționa în cele mai dure condiții din industrie. Instrumentele din această gamă sunt dotate cu afișaje monocrome ca și standard pentru a îmbunătăți funcționalitatea.<br> Opțiuni simple de upgrade sunt disponibile pe parcursul duratei de viață a instrumentului.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete T-Gage 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Sonatest_T-Gage_V_Series-1733213562.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-alphagage",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-microgage"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage.html"
+}

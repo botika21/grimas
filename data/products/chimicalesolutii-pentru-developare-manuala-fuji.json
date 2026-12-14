@@ -1,0 +1,48 @@
+{
+  "id": "chimicalesolutii-pentru-developare-manuala-fuji",
+  "order": 590,
+  "featured": false,
+  "name": {
+    "ro": "Chimicale pentru developare manuală FUJI",
+    "hu": "FUJI vegyszerek kézi előhíváshoz",
+    "en": "FUJI chemicals for manual processing"
+  },
+  "slug": {
+    "ro": "chimicale-pentru-developare-manuala-fuji",
+    "hu": "fuji-vegyszerek-kezi-elohivashoz",
+    "en": "fuji-chemicals-for-manual-processing"
+  },
+  "category": "rt-chemicals-fuji",
+  "brand": "fujifilm",
+  "industries": [],
+  "images": [
+    "products/chimicalesolutii-pentru-developare-manuala-fuji-1.jpg"
+  ],
+  "short": {
+    "ro": "Chimicale/Soluții pentru developare manuală FUJI : Revelator manual - Hi-Rendol - 5 litri de soluție concentrată , ambalată în cutie de carton cu patru bidoane de 1 litru partea A și patru partea B în sticluta…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Chimicale/Soluții pentru developare manuală<strong> FUJI</strong> :</p><p>Revelator manual - <strong>Hi-Rendol</strong> - 5 litri de soluție concentrată , ambalată în cutie de carton cu patru bidoane de 1 litru <strong>partea A </strong>și patru <strong>partea B</strong> în sticluta de plastic de 250 gr. pentru 20 de litri de soluție gata de lucru.</p><p>Fixator manual -<strong> M-Fix - </strong>5 litri de soluție concentrată , ambalată în canistra de 5 litri pentru 25 de litri de soluție gata de lucru.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Chimicale/Solutii pentru developare manuala FUJI 1",
+      "url": "https://www.grimascontrol.ro/fisiere/chimicalesolutii-pentru-developare-manuala-fuji.pdf"
+    },
+    {
+      "title": "Chimicale/Solutii pentru developare manuala FUJI 2",
+      "url": "https://www.grimascontrol.ro/fisiere/chimicalesolutii-pentru-developare-manuala-fuji-1.pdf"
+    }
+  ],
+  "related": [
+    "chimicalesolutii-pentru-developare-automata-fuji"
+  ],
+  "source": "https://www.grimascontrol.ro/chimicalesolutii-pentru-developare-manuala-fuji.html"
+}

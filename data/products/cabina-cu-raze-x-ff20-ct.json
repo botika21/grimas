@@ -1,0 +1,56 @@
+{
+  "id": "cabina-cu-raze-x-ff20-ct",
+  "order": 370,
+  "featured": false,
+  "name": {
+    "ro": "Cabină cu raze X FF20 CT",
+    "hu": "FF20 CT röntgenkabin",
+    "en": "FF20 CT X-ray cabinet"
+  },
+  "slug": {
+    "ro": "cabina-cu-raze-x-ff20-ct",
+    "hu": "ff20-ct-rontgenkabin",
+    "en": "ff20-ct-x-ray-cabinet"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/cabina-cu-raze-x-ff20-ct-1.jpg",
+    "products/cabina-cu-raze-x-ff20-ct-2.jpg",
+    "products/cabina-cu-raze-x-ff20-ct-3.jpg"
+  ],
+  "short": {
+    "ro": "FF20 CT Cu cât componentele devin mai mici, cu atât este mai important să se realizeze scanări cu raze X și CT extrem de precise și fiabile pentru asigurarea calității, controlul proceselor și inspecțiile în…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>FF20 CT</p><p>Cu cât componentele devin mai mici, cu atât este mai important să se realizeze scanări cu raze X și CT extrem de precise și fiabile pentru asigurarea calității, controlul proceselor și inspecțiile în serii mici. Sistemele extrem de compacte de înaltă rezoluție Comet Yxlon FF20 CT și FF20 CT Metrology sunt concepute special pentru inspectarea pieselor foarte fine și a structurilor interne. Cu o energie comparativ ridicată de 190 kV, chiar și elementele dense pot fi analizate până la cel mai mic detaliu.</p><p>Puncte forțe FF20 CT:</p><ul><li>Analize precise ale materialelor în aplicații de laborator</li><li>Vizibilitate a detaliilor 2D de până la 150 nm cu tubul de transmisie de 190 kV</li><li>Manipulare precisă și stabilitate a temperaturii prin baza de granit</li><li>Interfață grafică de utilizator Geminy intuitivă cu ecrane tactile</li><li>Versiune metrologică opțională cu MPESD = 3,9 µm + L/75 [L în mm]</li></ul><p>Echipamente similare: FF35 CT, FF85 CT</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cabina cu raze X FF20 CT 1",
+      "url": "https://www.grimascontrol.ro/fisiere/CY_FF20CT_Brochure_EN_24-04-1720443025.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-xe-l-he",
+    "cabina-cu-raze-x-cougar",
+    "cabina-cu-raze-x-ux20",
+    "cabina-cu-raze-xe-xl"
+  ],
+  "source": "https://www.grimascontrol.ro/cabina-cu-raze-x-ff20-ct.html"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "masina-de-testare-universala-inspekt-table-250-kn",
+  "order": 1710,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de testare universală INSPEKT TABLE 250 kN",
+    "hu": "INSPEKT TABLE 250 kN univerzális anyagvizsgáló gép",
+    "en": "INSPEKT TABLE 250 kN universal testing machine"
+  },
+  "slug": {
+    "ro": "masina-de-testare-universala-inspekt-table-250-kn",
+    "hu": "inspekt-table-250-kn-univerzalis-anyagvizsgalo-gep",
+    "en": "inspekt-table-250-kn-universal-testing-machine"
+  },
+  "category": "mechanical-universal",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/masina-de-testare-universala-inspekt-table-250-kn-1.jpg"
+  ],
+  "short": {
+    "ro": "Mașini de testare a materialelor de până la 250 kN Mașina de testare Inspekt Table au fost proiectate pentru aplicații universale în multiple sectoare ale industriei.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașini de testare a materialelor de până la 250 kN</p><p>Mașina de testare Inspekt Table au fost proiectate pentru aplicații universale în multiple sectoare ale industriei. De obicei, acestea sunt în departamentele de recepție intrare și ieșire, cercetare și dezvoltare, precum și laboratoare de testare a materialelor. Hegewald &amp; Peschke MPT GmbH acordă o mare importanță pentru fiabilitatea și flexibilitatea mașinilor sale. Astfel, Hegewald &amp; Peschke MPT GmbH utilizează numai componente de înaltă calitate.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina De Testare Universala INSPEKT TABLE 250 kN 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-table.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-testare-universala-inspekt-solo",
+    "masina-de-testare-universala-inspekt-100-kn-la-1500-kn",
+    "masina-de-testare-universala-inspekt-table-duo"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-testare-universala-inspekt-table-250-kn.html"
+}

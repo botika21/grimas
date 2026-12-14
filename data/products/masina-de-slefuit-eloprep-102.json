@@ -1,0 +1,60 @@
+{
+  "id": "masina-de-slefuit-eloprep-102",
+  "order": 1630,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de șlefuit Eloprep 102",
+    "hu": "Eloprep 102 csiszoló-polírozó gép",
+    "en": "Eloprep 102 grinding & polishing machine"
+  },
+  "slug": {
+    "ro": "masina-de-slefuit-eloprep-102",
+    "hu": "eloprep-102-csiszolo-polirozo-gep",
+    "en": "eloprep-102-grinding-and-polishing-machine"
+  },
+  "category": "sample-prep-grinding",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "mineralogy",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-slefuit-eloprep-102-1.jpg",
+    "products/masina-de-slefuit-eloprep-102-2.jpg",
+    "products/masina-de-slefuit-eloprep-102-3.jpg"
+  ],
+  "short": {
+    "ro": "Lustruire electrolitica și sistem automat de gravutra,cu lustruirea electrolitica programabilă și gravarea specimenelor metalografice, cu sistem de control Siemens PLC;ecran tactil ,color, LCD de 7”; timp…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Lustruire electrolitica și sistem automat de gravutra,cu lustruirea electrolitica programabilă și gravarea specimenelor metalografice, cu sistem de control Siemens PLC;ecran tactil ,color, LCD de 7”; timp scurt de lustruire și reproductibilitate, unitatea de lustruire este separată și este echipată cu țevi de scurgere și cu un sistem de răcire integrat, opțional se poate adauga o unitate externa de gravura, 0-100V tensiunea de ieșire pentru lustruire, 0-25V pentru gravare și 0-25V pentru gravare folosind unitatea externa. Timpul și intensitatea lustruirii sunt variabile, intensitatea curentului poate fi limitata; dispune de opțiuni de siguranța,de exemplu: controlul continu al electrolitilor; funcție de scanare pentru determinarea ușoară a parametrilor,viteza pompei este variabilă și este controlată cu un agitator magnetic pentru fluxul de electroliti. Gata de operațiuni 230V, faza 1, 50Hz</p><p>Include 1 pachet de catod realizat din oțel inoxidabil.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de slefuit Eloprep 102 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-slefuit-eloprep-102.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-polizare-spectral-350",
+    "masina-de-slefuit-si-polisat-automata-accura-102",
+    "masina-de-polizare-spectral-250",
+    "masina-de-slefuit-forcipol-102-202"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-slefuit-eloprep-102.html"
+}

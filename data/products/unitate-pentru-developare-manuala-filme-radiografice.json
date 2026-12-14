@@ -1,0 +1,44 @@
+{
+  "id": "unitate-pentru-developare-manuala-filme-radiografice",
+  "order": 2560,
+  "featured": false,
+  "name": {
+    "ro": "Unitate pentru developarea manuală a filmelor radiografice",
+    "hu": "Kézi röntgenfilm-előhívó egység",
+    "en": "Manual X-ray film processing unit"
+  },
+  "slug": {
+    "ro": "unitate-pentru-developarea-manuala-a-filmelor-radiografice",
+    "hu": "kezi-rontgenfilm-elohivo-egyseg",
+    "en": "manual-x-ray-film-processing-unit"
+  },
+  "category": "rt-processors",
+  "brand": null,
+  "industries": [
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/unitate-pentru-developare-manuala-filme-radiografice-1.jpg"
+  ],
+  "short": {
+    "ro": "Unitate staționară - Confecționat din PVC sudat, grosimea 7 mm - Încălzitor 800 W din oțel inoxidabil pentru revelator, fixator și spălare - Termostat digital pentru încălzire - Senzor pentru…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>- Unitate staționară<br> - Confecționat din PVC sudat, grosimea 7 mm<br> - Încălzitor 800 W din oțel inoxidabil pentru revelator, fixator și spălare<br> - Termostat digital pentru încălzire<br> - Senzor pentru nivelul apei în bazinul încălzit<br> - Robinete de apă și preaplin<br> - Racorduri pentru apă, de scurgere, și curent electric<br> - Capac pentru revelator și fixator<br> - Tancurile pentru revelator, fixator și prespălare sunt de același mărime<br> - Tancurile pentru revelator și pentru fixator pot fi scoase din instalație în vederea curățirii<br> - Tancul pentru prespălare și tancul final de spălare sunt echipate cu preaplin deschis<br> - Dimensiuni : 960 x 680 x 920 cm (LxAxÎ)<br>Revelator: 22,5 ltr. 120 x 330 x 570 mm<br> Prespălare: 22,5 ltr. 120 x 330 x 570 mm<br> Fixator: 22,5 ltr. 120 x 330 x 570 mm<br> Baia finală: cca. 120 ltr.<br> - Greutate, gol: 70 kg</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b",
+    "sistem-digital-radiografic-fuji-dynamix-hr2-dynamix-vu",
+    "instalatie-automata-pentru-developare-filme-radiografice-indx-900"
+  ],
+  "source": "https://www.grimascontrol.ro/unitate-pentru-developare-manuala-filme-radiografice-.html"
+}

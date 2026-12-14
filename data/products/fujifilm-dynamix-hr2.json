@@ -1,0 +1,88 @@
+{
+  "id": "fujifilm-dynamix-hr2",
+  "order": 1130,
+  "featured": true,
+  "name": {
+    "ro": "FUJIFILM Dynamix HR2",
+    "hu": "FUJIFILM DynamIx HR2 CR rendszer",
+    "en": "FUJIFILM DynamIx HR2 CR system"
+  },
+  "slug": {
+    "ro": "fujifilm-dynamix-hr2",
+    "hu": "fujifilm-dynamix-hr2-cr-rendszer",
+    "en": "fujifilm-dynamix-hr2-cr-system"
+  },
+  "category": "rt-digital",
+  "brand": "fujifilm",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/fujifilm-dynamix-hr2-1.jpg"
+  ],
+  "short": {
+    "ro": "Sistem de radiografie digitală computerizată (CR) FUJIFILM, cu cititor, software și plăci de imagine optimizate pentru calitate maximă a imaginii în NDT.",
+    "hu": "FUJIFILM számítógépes radiográfiai (CR) rendszer, NDT-re optimalizált olvasóval, szoftverrel és képlemezekkel a lehető legjobb képminőségért.",
+    "en": "FUJIFILM computed radiography (CR) system with reader, software and imaging plates optimised for the best NDT image quality."
+  },
+  "description": {
+    "ro": "<h3>Sistem de Radiografiere Digitală Computerizată FUJIFILM Dynamix HR2</h3><p>Fuziunea tehnologiilor avansate ale Fujifilm utilizate în cititorul de imagini, software-ul și IP-ul realizează imagini de cea mai bună calitate posibilă, conform așteptărilor în imagistica digitală.</p><p>Caracteristici noi și ingenioase pentru a satisface nevoile versatile din industria NDT.</p><p>Măsurarea grosimii cu DynamIx VU.</p><p>Normalizare contrast/densitate computerizată, conform standardelor ASTM.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Măsurarea grosimii cu DynamIx VU",
+      "Normalizare contrast/densitate conform ASTM",
+      "Tehnologii Fujifilm de procesare a imaginii"
+    ],
+    "hu": [
+      "Falvastagság-mérés a DynamIx VU szoftverrel",
+      "Kontraszt/denzitás normalizálás ASTM szerint",
+      "Fujifilm képfeldolgozási technológiák"
+    ],
+    "en": [
+      "Wall thickness measurement with DynamIx VU",
+      "ASTM-compliant contrast/density normalisation",
+      "Fujifilm image processing technologies"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Inspecția sudurilor",
+      "Coroziunea conductelor",
+      "Piese turnate"
+    ],
+    "hu": [
+      "Hegesztési varratok",
+      "Csővezeték-korrózió",
+      "Öntvények"
+    ],
+    "en": [
+      "Weld inspection",
+      "Pipeline corrosion",
+      "Castings"
+    ]
+  },
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "FUJIFILM Dynamix HR2 1",
+      "url": "https://www.grimascontrol.ro/fisiere/fujifilm-dynamix-hr2.pdf"
+    }
+  ],
+  "related": [
+    "fujifilm-dynamix-fxr-pad"
+  ],
+  "source": "https://www.grimascontrol.ro/fujifilm-dynamix-hr2.html"
+}

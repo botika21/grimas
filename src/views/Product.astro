@@ -1,0 +1,211 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Gallery from '../components/Gallery.astro';
+import ProductCard from '../components/ProductCard.astro';
+import Icon from '../components/Icon.astro';
+import Todo from '../components/Todo.astro';
+import {
+  getProduct, getCategory, getBrand, getIndustry, ancestry, categoryUrl, productUrl, productName, productSummary,
+  missing, tx, products, productsIn, methodOf, sortProducts, type Product,
+} from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import { posts, postUrl, type Route } from '../lib/pages';
+import { productLd, abs } from '../lib/seo';
+import { getImage } from 'astro:assets';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const base = Astro.site ?? Astro.url;
+const p = getProduct(route.id!)!;
+const name = productName(p, lang);
+const cat = getCategory(p.category);
+const brand = getBrand(p.brand);
+const url = productUrl(lang, p);
+const summary = productSummary(p, lang);
+const summaryMissing = missing(p.short, lang);
+const descMissing = missing(p.description, lang);
+const features = p.features?.[lang] ?? null;
+const applications = p.applications?.[lang] ?? null;
+const inds = p.industries.map(getIndustry).filter(Boolean);
+
+const crumbs = [
+  { name: ui.breadcrumbHome, href: home(lang) },
+  { name: ui.nav.products, href: page(lang, 'products') },
+  ...ancestry(p.category).map((c) => ({ name: tx(c.name, lang), href: categoryUrl(lang, c) })),
+  { name, href: url },
+];
+
+// Related: "Produse asemănătoare" from the original site, otherwise same category
+const relatedIds = new Set(p.related);
+let related = p.related.map(getProduct).filter(Boolean) as Product[];
+if (related.length < 4) related = [...related, ...sortProducts(productsIn(p.category)).filter((x) => x.id !== p.id && !relatedIds.has(x.id))].slice(0, 4);
+// Accessories: accessory / probe / consumable categories within the same method
+const accCats = new Set(productsIn(methodOf(p)).map((x) => x.category).filter((c) => /accessor|probe|consumable|standard|chemical|particles/.test(c)));
+const accessories = accCats.has(p.category) ? [] : products.filter((x) => accCats.has(x.category) && x.id !== p.id).slice(0, 4);
+
+const articles = (await posts()).filter((a) => a.data.lang === lang && a.data.relatedProducts.includes(p.id));
+const ogImg = asset(p.images[0]);
+const ldImages = await Promise.all(p.images.slice(0, 3).map(async (i) => abs(base, (await getImage({ src: asset(i)!, width: 1200, format: 'jpg' })).src)));
+const quoteHref = page(lang, 'quote');
+const clip = (s: string) => (s.length > 158 ? s.slice(0, 155).replace(/\s+\S*$/, '') + '…' : s);
+// Unique meta description: real summary when translated, otherwise product name + category + brand (no invented facts)
+const named = (s: string) => (s.toLowerCase().includes(name.toLowerCase().slice(0, 14)) ? s : `${name} – ${s}`);
+// Same summary on another product (e.g. one item listed in two categories) → lead with the category name
+const sharedSummary = !summaryMissing && products.some((x) => x.id !== p.id && !missing(x.short, lang) && productSummary(x, lang).slice(0, 120) === summary.slice(0, 120));
+const metaDesc = clip(!summaryMissing ? (sharedSummary ? `${tx(cat.name, lang)}: ${named(summary)}` : named(summary)) : {
+  ro: `${name}${brand ? ` (${brand.name})` : ''} – ${tx(cat.name, lang)}. Ofertă, service și calibrare de la GrimasControl.`,
+  hu: `${name}${brand ? ` (${brand.name})` : ''} – ${tx(cat.name, lang)}. Ajánlat, szerviz és kalibrálás a GrimasControltól.`,
+  en: `${name}${brand ? ` (${brand.name})` : ''} – ${tx(cat.name, lang)}. Quotation, service and calibration from GrimasControl.`,
+}[lang]);
+const contact = page(lang, 'contact');
+const L = {
+  ro: { facts: 'Pe scurt', country: 'Țara producătorului', translationNote: 'Rezumat generat din categorie și brand – descrierea tradusă urmează (TODO).', docs: 'Documentații', original: 'Pagina sursă pe grimascontrol.ro', accessories: 'Accesorii și consumabile', articles: 'Articole din baza de cunoștințe', share: 'Distribuie' },
+  hu: { facts: 'Röviden', country: 'Gyártó országa', translationNote: 'A kategóriából és márkából összeállított összefoglaló – a lefordított leírás pótolandó (TODO).', docs: 'Dokumentációk', original: 'Forrásoldal a grimascontrol.ro-n', accessories: 'Tartozékok és fogyóanyagok', articles: 'Kapcsolódó tudástár-cikkek', share: 'Megosztás' },
+  en: { facts: 'At a glance', country: 'Manufacturer country', translationNote: 'Summary generated from category and brand – translated description to follow (TODO).', docs: 'Documentation', original: 'Source page on grimascontrol.ro', accessories: 'Accessories & consumables', articles: 'Related knowledge base articles', share: 'Share' },
+}[lang];
+---
+<Base
+  lang={lang}
+  title={brand && !name.toLowerCase().includes(brand.name.toLowerCase()) ? `${name} – ${brand.name}` : name}
+  description={metaDesc}
+  alternates={route.alternates}
+  breadcrumbs={crumbs}
+  ogImage={ogImg}
+  ogType="product"
+  jsonLd={[productLd(base, lang, p, url, ldImages)]}
+>
+  <div class="border-b border-zinc-200 bg-zinc-50">
+    <div class="container-page py-4"><Breadcrumbs items={crumbs} /></div>
+  </div>
+
+  <section class="container-page grid grid-cols-1 gap-10 py-10 lg:grid-cols-2 lg:gap-14">
+    <Gallery images={p.images} alt={name} lang={lang} />
+
+    <div>
+      <p class="eyebrow">{brand?.name ?? tx(cat.name, lang)}</p>
+      <h1 class="mt-2 text-3xl leading-tight font-bold sm:text-4xl">{name}</h1>
+      <p class="mt-4 text-lg text-zinc-700">{summary}</p>
+      {summaryMissing && lang !== 'ro' && <div class="mt-3"><Todo text={L.translationNote} /></div>}
+
+      <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <button type="button" class="btn-primary btn-lg" data-quote-add={p.id} data-toggle="false" data-go={quoteHref}><Icon name="clipboard" />{ui.product.requestQuote}</button>
+        <a href={`${contact}?subject=question&product=${p.id}`} class="btn-outline btn-lg"><Icon name="mail" />{ui.product.askQuestion}</a>
+        <a href={`${contact}?subject=demo&product=${p.id}`} class="btn-outline btn-lg"><Icon name="play" class="size-4" />{ui.product.requestDemo}</a>
+      </div>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <button type="button" class="btn-ghost !px-3 text-sm aria-pressed:bg-brand-50" data-quote-add={p.id} aria-pressed="false" data-label-on={ui.quote.added} data-label-off={ui.quote.add} data-toast={ui.quote.toast}><Icon name="plus" class="size-4" /><span data-label>{ui.quote.add}</span></button>
+        <button type="button" class="btn-ghost !px-3 text-sm aria-pressed:bg-zinc-100" data-compare-add={p.id} aria-pressed="false" data-label-on={ui.compare.added} data-label-off={ui.compare.add} data-max={ui.compare.max}><Icon name="compare" class="size-4" /><span data-label>{ui.compare.add}</span></button>
+        {p.datasheets[0]
+          ? <a href={p.datasheets[0].url} class="btn-ghost !px-3 text-sm" target="_blank" rel="noopener"><Icon name="download" class="size-4" />{ui.product.datasheet}</a>
+          : <span class="btn-ghost !px-3 text-sm text-zinc-500" title={ui.product.datasheetPlaceholder}><Icon name="file" class="size-4" />{ui.product.datasheet} <span class="badge-todo">TODO</span></span>}
+      </div>
+
+      <dl class="mt-8 divide-y divide-zinc-200 rounded-xl border border-zinc-200 text-sm">
+        <div class="grid grid-cols-3 gap-3 px-4 py-3"><dt class="font-semibold text-ink-900">{ui.product.category}</dt><dd class="col-span-2"><a class="link" href={categoryUrl(lang, cat)}>{tx(cat.name, lang)}</a></dd></div>
+        <div class="grid grid-cols-3 gap-3 px-4 py-3"><dt class="font-semibold text-ink-900">{ui.product.brand}</dt><dd class="col-span-2">{brand ? <a class="link" href={`${page(lang, 'products')}?brand=${brand.id}`}>{brand.name}</a> : ui.product.unbranded}{brand?.country && <span class="text-zinc-600"> · {tx(brand.country, lang)}</span>}</dd></div>
+        {inds.length > 0 && (
+          <div class="grid grid-cols-3 gap-3 px-4 py-3"><dt class="font-semibold text-ink-900">{ui.product.industries}</dt>
+            <dd class="col-span-2 flex flex-wrap gap-1.5">{inds.map((i) => <a class="chip !py-0.5 !text-xs" href={`${page(lang, 'products')}?industry=${i!.id}`}>{tx(i!.name, lang)}</a>)}</dd></div>
+        )}
+      </dl>
+    </div>
+  </section>
+
+  <div class="border-t border-zinc-200 bg-zinc-50/60">
+    <div class="container-page grid grid-cols-1 gap-10 py-12 lg:grid-cols-[1fr_22rem]">
+      <div class="min-w-0 space-y-12">
+        {features && (
+          <section aria-labelledby="h-features">
+            <h2 id="h-features" class="text-2xl font-bold">{ui.product.features}</h2>
+            <ul class="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+              {features.map((f) => <li class="flex gap-2 rounded-lg bg-white p-3 text-sm ring-1 ring-zinc-200"><Icon name="check" class="mt-0.5 size-4 shrink-0 text-brand-700" />{f}</li>)}
+            </ul>
+          </section>
+        )}
+
+        <section aria-labelledby="h-desc">
+          <h2 id="h-desc" class="text-2xl font-bold">{ui.product.description}</h2>
+          {!descMissing ? (
+            <div class="prose-product mt-4" set:html={p.description[lang]} />
+          ) : (
+            <div class="mt-4 space-y-3">
+              <Todo text={ui.product.translationTodo} />
+              {lang !== 'ro' && !missing(p.description, 'ro') && (
+                <details class="rounded-xl border border-zinc-200 bg-white p-4" lang="ro">
+                  <summary class="cursor-pointer font-semibold text-ink-900">{ui.product.originalRo}</summary>
+                  <div class="prose-product mt-3" set:html={p.description.ro} />
+                </details>
+              )}
+            </div>
+          )}
+        </section>
+
+        <section aria-labelledby="h-specs">
+          <h2 id="h-specs" class="text-2xl font-bold">{ui.product.specs}</h2>
+          {p.specs.length ? (
+            <div class="relative mt-4 overflow-hidden rounded-xl border border-zinc-200 bg-white">
+              <table class="w-full text-sm">
+                <caption class="sr-only">{ui.product.specs} – {name}</caption>
+                <tbody class="divide-y divide-zinc-200">
+                  {p.specs.map((s) => (
+                    <tr><th scope="row" class="w-2/5 bg-zinc-50 px-4 py-3 text-left font-semibold text-ink-900">{tx(s.label, lang)}</th><td class="px-4 py-3">{typeof s.value === 'string' ? s.value : tx(s.value, lang)}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : <div class="mt-4"><Todo text={ui.product.specsTodo} /></div>}
+        </section>
+
+        {applications && (
+          <section aria-labelledby="h-apps">
+            <h2 id="h-apps" class="text-2xl font-bold">{ui.product.applications}</h2>
+            <ul class="mt-4 space-y-2">{applications.map((a) => <li class="flex gap-2 text-zinc-800"><Icon name="arrow" class="mt-1 size-4 shrink-0 text-brand-700" />{a}</li>)}</ul>
+          </section>
+        )}
+      </div>
+
+      <aside class="space-y-6">
+        <section class="card p-5" aria-labelledby="h-docs">
+          <h2 id="h-docs" class="text-lg font-bold">{L.docs}</h2>
+          {p.datasheets.length ? (
+            <ul class="mt-3 space-y-2 text-sm">
+              {p.datasheets.map((d, i) => (
+                <li><a href={d.url} target="_blank" rel="noopener" class="flex items-start gap-2 hover:underline"><Icon name="file" class="mt-0.5 size-4 shrink-0" />{ui.product.datasheet}{p.datasheets.length > 1 ? ` ${i + 1}` : ''}</a></li>
+              ))}
+            </ul>
+          ) : <p class="mt-3 text-sm text-zinc-600"><span class="badge-todo mr-1">TODO</span>{ui.product.datasheetPlaceholder}</p>}
+          <p class="mt-4 border-t border-zinc-200 pt-3 text-xs text-zinc-500">{ui.downloads.external} · <a href={p.source} class="underline" target="_blank" rel="noopener">{L.original}</a></p>
+        </section>
+        <section class="rounded-xl bg-ink-900 p-5 text-white" aria-labelledby="h-help">
+          <h2 id="h-help" class="text-lg font-bold !text-white">{ui.home.ctaTitle}</h2>
+          <p class="mt-2 text-sm text-zinc-300">{ui.home.ctaText}</p>
+          <button type="button" class="btn-primary mt-4 w-full" data-quote-add={p.id} data-toggle="false" data-go={quoteHref}><Icon name="clipboard" class="size-4" />{ui.product.requestQuote}</button>
+        </section>
+        {articles.length > 0 && (
+          <section class="card p-5" aria-labelledby="h-art">
+            <h2 id="h-art" class="text-lg font-bold">{L.articles}</h2>
+            <ul class="mt-3 space-y-2 text-sm">{articles.map((a) => <li><a class="link" href={postUrl(a)}>{a.data.title}</a></li>)}</ul>
+          </section>
+        )}
+      </aside>
+    </div>
+  </div>
+
+  {accessories.length > 0 && (
+    <section class="container-page py-12" aria-labelledby="h-acc">
+      <h2 id="h-acc" class="text-2xl font-bold">{L.accessories}</h2>
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">{accessories.map((x) => <ProductCard p={x} lang={lang} />)}</div>
+    </section>
+  )}
+  {related.length > 0 && (
+    <section class="container-page border-t border-zinc-200 py-12" aria-labelledby="h-rel">
+      <h2 id="h-rel" class="text-2xl font-bold">{ui.product.related}</h2>
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">{related.map((x) => <ProductCard p={x} lang={lang} />)}</div>
+    </section>
+  )}
+</Base>

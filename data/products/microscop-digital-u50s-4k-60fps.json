@@ -1,0 +1,48 @@
+{
+  "id": "microscop-digital-u50s-4k-60fps",
+  "order": 1930,
+  "featured": false,
+  "name": {
+    "ro": "Microscop digital U50s 4K 60 fps",
+    "hu": "U50s 4K 60 fps digitális mikroszkóp",
+    "en": "U50s 4K 60 fps digital microscope"
+  },
+  "slug": {
+    "ro": "microscop-digital-u50s-4k-60-fps",
+    "hu": "u50s-4k-60-fps-digitalis-mikroszkop",
+    "en": "u50s-4k-60-fps-digital-microscope"
+  },
+  "category": "microscopes-inspectis",
+  "brand": "inspectis",
+  "industries": [
+    "materials-analysis",
+    "research-development"
+  ],
+  "images": [
+    "products/microscop-digital-u50s-4k-60fps-1.jpg"
+  ],
+  "short": {
+    "ro": "U50s 4k 60fps Digital Microscope System Package Pachet complet, care include microscopul digital de ultimă generație, premiat, Ultra U50s, cu zoom 50:1, funcție de autofocus rapid, stativ Fine Focusing Track…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>U50s 4k 60fps Digital Microscope System Package</strong></p><p>Pachet complet, care include microscopul digital de ultimă generație, premiat, Ultra U50s, cu zoom 50:1, funcție de autofocus rapid, stativ Fine Focusing Track Stand, iluminare LED Ring Light, masă de lucru XY-Floating Board cu suprafață generoasă și puternicul software INSPECTIS© Pro Utility and Metrology pentru inspecție, măsurare și metrologie.</p><p>Sistemul optic de înaltă rezoluție al modelului U50s menține claritatea și rezoluția imaginii atât la măriri mari, cât și la micșorarea zoomului pentru un câmp vizual extins.</p><p>Rata ridicată de reîmprospătare a imaginii video asigură fluiditate și stabilitate, reduce efectul de blur la mișcare și oferă imagini clare, dinamice și fără întreruperi, inclusiv în cazul obiectelor aflate în mișcare rapid</p><p>Detalii sistem</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Microscop dIGITAL U50s 4k 60fps 1",
+      "url": "https://www.grimascontrol.ro/fisiere/U50s%204k%2060fps%20Digital%20Microscope-1789985763.pdf"
+    }
+  ],
+  "related": [
+    "microscop-digital-weldinspect-4k-inverted",
+    "microscop-premium-bga-solder-joints-inspection"
+  ],
+  "source": "https://www.grimascontrol.ro/microscop-digital-u50s-4k-60fps-.html"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "micrometre-de-dimensiuni-mari",
+  "order": 1880,
+  "featured": false,
+  "name": {
+    "ro": "Micrometre de dimensiuni mari",
+    "hu": "Nagy méréstartományú mikrométerek",
+    "en": "Large-range micrometers"
+  },
+  "slug": {
+    "ro": "micrometre-de-dimensiuni-mari",
+    "hu": "nagy-merestartomanyu-mikrometerek",
+    "en": "large-range-micrometers"
+  },
+  "category": "micrometers-special",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/micrometre-de-dimensiuni-mari-1.jpg"
+  ],
+  "short": {
+    "ro": "Micrometre de dimensiuni mari : Exemple: - 300-400 mm - 500-600 mm - 900-1000 mm - 1800- 2000 mm - etc.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Micrometre de dimensiuni mari :</p><p>Exemple:</p><p>- 300-400 mm</p><p>- 500-600 mm</p><p>- 900-1000 mm</p><p>- 1800- 2000 mm</p><p>- etc.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Micrometre de dimensiuni mari 1",
+      "url": "https://www.grimascontrol.ro/fisiere/micrometre-de-dimensiuni-mari.pdf"
+    }
+  ],
+  "related": [
+    "micrometru-alezometru-in-trei-puncte"
+  ],
+  "source": "https://www.grimascontrol.ro/micrometre-de-dimensiuni-mari.html"
+}

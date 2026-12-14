@@ -1,0 +1,130 @@
+{
+  "id": "durimetru-digital-portabil-ernst-computest-scx",
+  "order": 830,
+  "featured": true,
+  "name": {
+    "ro": "Durimetru digital portabil Ernst Computest SCX",
+    "hu": "Ernst Computest SCX hordozható digitális keménységmérő",
+    "en": "Ernst Computest SCX portable digital hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-digital-portabil-ernst-computest-scx",
+    "hu": "ernst-computest-scx-hordozhato-digitalis-kemenysegmero",
+    "en": "ernst-computest-scx-portable-digital-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-digital-portabil-ernst-computest-scx-1.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru digital portabil cu principiu dinamic și imprimantă termică integrată, pentru orice metal cu masa minimă de 2 kg.",
+    "hu": "Dinamikus elvű hordozható digitális keménységmérő beépített hőnyomtatóval, bármely legalább 2 kg tömegű fémhez.",
+    "en": "Portable digital hardness tester using the dynamic principle with a built-in thermal printer, for any metal part of at least 2 kg."
+  },
+  "description": {
+    "ro": "<h3>Durimetru digital Computest SCX</h3><p>Se poate utiliza la orice metal, cu masa minimă de 2 kg, sau pentru piesele mai mici, cu fixarea piesei în menghină.</p><p>Valorile măsurate apar imediat pe afișajul LCD, care este încorporat în aparat iar cu ajutorul imprimantei termo pot fi imprimate pe hârtie</p><p>Date tehnice:</p><ul><li>Principiul de funcționare dinamic</li><li>Sondă de măsurare tip D separată de aparat</li><li>Domeniu larg de măsurare</li><li>Durități afișabile: Rockwell HRA, HRB, HRC; Vickers HV; Brinell HB; Shore HS, HL</li><li>Precizie 0,5%</li><li>Afișaj LCD de unde imediat pot fi citite rezultatele</li><li>Imprimantă termo incorporată în aparat: se pot imprima rezultate, setări și diagrame</li><li>Statistică: valoare medie, min-max, limite inferioare superioare</li><li>Greutatea piesei: 2-5 kg, utilizând cuplant 0,05-2 kg</li><li>Acumulator reincărcabil.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Sondă de măsurare tip D separată",
+      "Scale HRA, HRB, HRC, HV, HB, HS, HL",
+      "Imprimantă termică integrată",
+      "Statistică: medie, min–max, limite"
+    ],
+    "hu": [
+      "Különálló D típusú mérőszonda",
+      "HRA, HRB, HRC, HV, HB, HS, HL skálák",
+      "Beépített hőnyomtató",
+      "Statisztika: átlag, min–max, határértékek"
+    ],
+    "en": [
+      "Separate D-type impact probe",
+      "HRA, HRB, HRC, HV, HB, HS, HL scales",
+      "Built-in thermal printer",
+      "Statistics: mean, min–max, limits"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Piese mari și grele",
+      "Controlul recepției",
+      "Mentenanță"
+    ],
+    "hu": [
+      "Nagy és nehéz alkatrészek",
+      "Átvételi ellenőrzés",
+      "Karbantartás"
+    ],
+    "en": [
+      "Large, heavy parts",
+      "Incoming inspection",
+      "Maintenance"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Principiu",
+        "hu": "Elv",
+        "en": "Principle"
+      },
+      "value": {
+        "ro": "Dinamic",
+        "hu": "Dinamikus",
+        "en": "Dynamic"
+      }
+    },
+    {
+      "label": {
+        "ro": "Precizie",
+        "hu": "Pontosság",
+        "en": "Accuracy"
+      },
+      "value": {
+        "ro": "0,5 %"
+      }
+    },
+    {
+      "label": {
+        "ro": "Greutatea piesei",
+        "hu": "Munkadarab tömege",
+        "en": "Workpiece weight"
+      },
+      "value": {
+        "ro": "2–5 kg (0,05–2 kg cu cuplant)",
+        "hu": "2–5 kg (0,05–2 kg csatolóközeggel)",
+        "en": "2–5 kg (0.05–2 kg with couplant)"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Durimetru digital portabil Ernst Computest SCX 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-digital-portabil-ernst---computest-sc.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-digital-portabil-ernst-esatest-handy",
+    "durimetru-digital-portabil-th170",
+    "durimetru-portabil-dinamic-tip-th-110",
+    "durimetru-portabil-ernst-ste-poldi"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-digital-portabil-ernst-computest-scx.html"
+}

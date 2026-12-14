@@ -1,0 +1,47 @@
+{
+  "id": "masina-de-slefuit-lustruit-semiautomat-forcipol-352",
+  "order": 1670,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de șlefuit-lustruit semiautomat Forcipol 352",
+    "hu": "Forcipol 352 félautomata csiszoló-polírozó gép",
+    "en": "Forcipol 352 semi-automatic grinding & polishing machine"
+  },
+  "slug": {
+    "ro": "masina-de-slefuit-lustruit-semiautomat-forcipol-352",
+    "hu": "forcipol-352-felautomata-csiszolo-polirozo-gep",
+    "en": "forcipol-352-semi-automatic-grinding-and-polishing-machine"
+  },
+  "category": "sample-prep-high-capacity",
+  "brand": "metkon",
+  "industries": [],
+  "images": [
+    "products/masina-de-slefuit-lustruit-semiautomat-forcipol-352-1.jpg"
+  ],
+  "short": {
+    "ro": "Forcipol 352 mașină de șlefuit-lustruit semiautomat de capacitate foarte mare Echipamentul reduce drastic timpul total de pregătire (pentru volume mari de probe!).",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Forcipol 352 mașină de șlefuit-lustruit semiautomat de capacitate foarte mare</p><p>Echipamentul reduce drastic timpul total de pregătire (pentru volume mari de probe!). Suporturile pentru probe sunt compatibile cu polizorul plat FORCIPLAN 352.</p><p>Dimensiunea maximă a suporturilor pentru probe este d=210 mm, ceea ce permite menținerea simultană a 10 probe. Dimensiunea roții de lucru d=300/350 mm.</p><p>Caracteristici principale:</p><p>-Capacitate de până la două ori mai mare decât cea a tehnologiilor anterioare,<br> -ideală pentru probe de dimensiuni mari sau pentru un număr mare de probe,<br> -suprafețe ale probelor perfect lustruite și plane,<br> -construcție robustă,<br> -evitați contaminarea cu ajutorul stației automate integrate de curățare și uscare,<br> -operare sigură cu o zonă de lucru complet închisă.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Mașină de șlefuit-lustruit semiautomat Forcipol 352 1",
+      "url": "https://www.grimascontrol.ro/fisiere/FORCIPOL_352-1719563236.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-slefuit-lustruit-automat-forciplan-352",
+    "sistem-complet-automat-de-slefuire-lustruire-velox-102-jr",
+    "masina-de-debitat-automat-servocut-602",
+    "masina-de-slefuit-lustruit-complet-automat-velox-102"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-slefuit-lustruit-semiautomat-forcipol-352.html"
+}

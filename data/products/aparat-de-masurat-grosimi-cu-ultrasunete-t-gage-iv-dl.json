@@ -1,0 +1,55 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl",
+  "order": 230,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete T-Gage IV DL",
+    "hu": "T-Gage IV DL ultrahangos falvastagságmérő",
+    "en": "T-Gage IV DL ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl",
+    "hu": "t-gage-iv-dl-ultrahangos-falvastagsagmero",
+    "en": "t-gage-iv-dl-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl-1.jpg"
+  ],
+  "short": {
+    "ro": "Aparatul ultrasonic de măsurat grosimi Sonatest T-GAGE IV DL : au caracteristici care fac munca mai ușoară și au fost construite pentru a efectua măsurători în cele mai dure condiții din industrie .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Aparatul ultrasonic de măsurat grosimi Sonatest T-GAGE IV DL : </strong><br> au caracteristici care fac munca mai ușoară și au fost construite pentru a efectua măsurători în cele mai dure condiții din industrie . <br> Aceste aparate ultrasonice de măsurare a grosimii au capacitatea de a selecta o varietate mare de materiale diferite folosind una sau două puncte de calibrare. <br> T-GAGE IV + are următoarele caracteristici: <br> • Modul de alarmă <br> • Modul diferențial <br> • Scanarea de mare viteză <br> • Ieșire RS232 &amp; opțiuni de date<br> T-GAGE IV DL include toate caracteristicile lui T-GAGE IV +, precum și de memorie internă \"Data Logger\"(DL). Memoria de date stochează 1000 citiri, în 10 fisiere, cu 100 de citiri în fiecare. <br> T-GAGE IV DL este însoțit de de software și cablu de transfer.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete T-Gage IV DL 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl.pdf"
+    }
+  ],
+  "related": [
+    "aparate-ultrasonice-teletest-focus",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-ct-gagedldl",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-dl.html"
+}

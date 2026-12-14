@@ -1,0 +1,46 @@
+{
+  "id": "consumabile-metkon",
+  "order": 610,
+  "featured": false,
+  "name": {
+    "ro": "Consumabile Metkon",
+    "hu": "Metkon fogyóanyagok",
+    "en": "Metkon consumables"
+  },
+  "slug": {
+    "ro": "consumabile-metkon",
+    "hu": "metkon-fogyoanyagok",
+    "en": "metkon-consumables"
+  },
+  "category": "metallography-consumables",
+  "brand": "metkon",
+  "industries": [],
+  "images": [
+    "products/consumabile-metkon-1.jpg",
+    "products/consumabile-metkon-2.jpg",
+    "products/consumabile-metkon-3.jpg"
+  ],
+  "short": {
+    "ro": "Calitatea superioară a gamei de consumabile metalografice oferite de Metkon Instruments le recomandă a fi integrate în toate tipurile de aplicații metalografice, compatibile cu echipamente noi sau vechi de la…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Calitatea superioară a gamei de consumabile metalografice oferite de<strong> Metkon Instruments </strong>le recomandă a fi integrate în toate tipurile de aplicații metalografice, compatibile cu echipamente noi sau vechi de la oricare producător.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Consumabile Metkon 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Catalog%20Metkon%202024-1704718359.pdf"
+    }
+  ],
+  "related": [
+    "consumabile-akasel"
+  ],
+  "source": "https://www.grimascontrol.ro/consumabile-metkon.html"
+}

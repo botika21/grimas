@@ -1,0 +1,112 @@
+{
+  "id": "analiza-metalelor-pretioase-cu-goldscope",
+  "order": 60,
+  "featured": true,
+  "name": {
+    "ro": "Analiza metalelor prețioase cu GOLDSCOPE",
+    "hu": "GOLDSCOPE – nemesfém-elemzés",
+    "en": "GOLDSCOPE – precious metal analysis"
+  },
+  "slug": {
+    "ro": "analiza-metalelor-pretioase-cu-goldscope",
+    "hu": "goldscope-nemesfem-elemzes",
+    "en": "goldscope-precious-metal-analysis"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/analiza-metalelor-pretioase-cu-goldscope-1.jpg",
+    "products/analiza-metalelor-pretioase-cu-goldscope-2.jpg",
+    "products/analiza-metalelor-pretioase-cu-goldscope-3.jpg",
+    "products/analiza-metalelor-pretioase-cu-goldscope-4.jpg"
+  ],
+  "short": {
+    "ro": "Seria Fischer GOLDSCOPE – instrumente XRF de birou, compacte și robuste, pentru testarea nedistructivă a bijuteriilor, aurului, monedelor și metalelor prețioase.",
+    "hu": "Fischer GOLDSCOPE sorozat – kompakt, robusztus asztali XRF műszerek ékszerek, arany, érmék és nemesfémek roncsolásmentes vizsgálatához.",
+    "en": "Fischer GOLDSCOPE series – compact, rugged benchtop XRF instruments for non-destructive testing of jewellery, gold, coins and precious metals."
+  },
+  "description": {
+    "ro": "<p>Cu seria GOLDSCOPE, Fischer vă oferă o soluție adaptată pentru testarea nedistructivă a bijuteriilor, aurului și a altor metale prețioase. Dotarile și programul acestor instrumente robuste de fluorescență cu raze X sunt adaptate cerințelor unice ale pietei bijuteriilor și aurului. Concentrarea pe cele mai importante funcții a făcut posibilă scăderea costurilor și încorporează numai componente de înaltă calitate pentru măsurarea rentabilă, rapidă și nedistructivă a bijuteriilor, monedelor și metalelor prețioase.<br><strong>Caracteristici:</strong></p><ul><li>Instrument desktop compact și robust pentru analiza materialelor nedistructive cu fluorescență cu raze X</li><li>Hardware și software speciale aplicațiilor de măsurare a aurului și a metalelor prețioase.</li><li>Poziționarea usoară a probelor în camera spațioasă de măsurare cu direcția de măsurare de jos în sus.</li><li>Echipamentele sunt conforme normelor: EN 61010, DIN ISO 3497 și ASTM B 568</li></ul><p>Sunt disponibile 4 modele pentru orice aplicație de măsurare:</p><p><strong>- GOLDSCOPE SD® 515<br> - GOLDSCOPE SD® 520<br> - GOLDSCOPE SD® 550</strong></p><ul><li>Echipamentele SD sunt dotate cu un modern silicon PIN detector,</li><li>Echipamentele SDD au Silicon Drift Detector (SDD) pentru o rezoluție mai mare a elementelor care sunt asemanatoare cu celelalte</li><li>Programul <strong>FISCHER WinFTM®</strong> are funcții predefinite de măsurare pentru analiza metalelor prețioase.</li></ul><p><strong>Aplicații:</strong></p><ul><li>Analiza nedistructivă a bijuteriilor, a monedelor și a metalelor prețioase în laboratoarele de testare;</li><li>Achiziția și comercializarea aurului;</li><li>Analiza metalelor prețioase și a aliajelor dentare;</li><li>Productia de bijuterii;</li><li>Certificare: soluții pentru rafinării, laboratoare de testare și marcare;</li><li>Măsurarea grosimii de strat de acoperire pe argint, acoperiri cu rodiu sau aliaje de aur.</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Cameră de măsurare spațioasă, măsurare de jos în sus",
+      "Modele GOLDSCOPE SD® 515, 520, 550 (detector PIN sau SDD)",
+      "Software WinFTM® cu funcții predefinite pentru metale prețioase",
+      "Conform EN 61010, DIN ISO 3497, ASTM B 568"
+    ],
+    "hu": [
+      "Tágas mérőkamra, alulról felfelé mérés",
+      "GOLDSCOPE SD® 515, 520, 550 modellek (PIN vagy SDD detektor)",
+      "WinFTM® szoftver előre beállított nemesfém-funkciókkal",
+      "Megfelel: EN 61010, DIN ISO 3497, ASTM B 568"
+    ],
+    "en": [
+      "Spacious measuring chamber, bottom-up measurement",
+      "GOLDSCOPE SD® 515, 520, 550 models (PIN or SDD detector)",
+      "WinFTM® software with predefined precious metal functions",
+      "Complies with EN 61010, DIN ISO 3497, ASTM B 568"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Laboratoare de testare și marcare",
+      "Achiziția și comerțul cu aur",
+      "Aliaje dentare",
+      "Producția de bijuterii"
+    ],
+    "hu": [
+      "Vizsgáló- és fémjelző laborok",
+      "Aranyfelvásárlás és -kereskedelem",
+      "Fogászati ötvözetek",
+      "Ékszergyártás"
+    ],
+    "en": [
+      "Testing and hallmarking labs",
+      "Gold buying and trading",
+      "Dental alloys",
+      "Jewellery production"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Standarde",
+        "hu": "Szabványok",
+        "en": "Standards"
+      },
+      "value": {
+        "ro": "EN 61010, DIN ISO 3497, ASTM B 568"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Analiza metalelor pretioase cu - GOLDSCOPE 1",
+      "url": "https://www.grimascontrol.ro/fisiere/TDS_GOLDSCOPE_952-107_RO-1603715391.pdf"
+    },
+    {
+      "title": "Analiza metalelor pretioase cu - GOLDSCOPE 2",
+      "url": "https://www.grimascontrol.ro/fisiere/BROC_goldscope%20und%20sigma_992-085_en_WEB-1603715433.pdf"
+    }
+  ],
+  "related": [
+    "analiza-metalelor-pretioase-cu-fischerscope-xan-220",
+    "analiza-bailor-de-galvanizare-cu-fischerscope-xan-liquid-analyzer",
+    "instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-xdv-sdd"
+  ],
+  "source": "https://www.grimascontrol.ro/analiza-metalelor-pretioase-cu---goldscope.html"
+}

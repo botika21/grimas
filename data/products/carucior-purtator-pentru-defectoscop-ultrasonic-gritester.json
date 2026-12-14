@@ -1,0 +1,52 @@
+{
+  "id": "carucior-purtator-pentru-defectoscop-ultrasonic-gritester",
+  "order": 500,
+  "featured": false,
+  "name": {
+    "ro": "Cărucior GRITESTER pentru defectoscop ultrasonic",
+    "hu": "GRITESTER kocsi ultrahangos hibakeresőhöz",
+    "en": "GRITESTER trolley for ultrasonic flaw detectors"
+  },
+  "slug": {
+    "ro": "carucior-gritester-pentru-defectoscop-ultrasonic",
+    "hu": "gritester-kocsi-ultrahangos-hibakeresohoz",
+    "en": "gritester-trolley-for-ultrasonic-flaw-detectors"
+  },
+  "category": "ut-accessories",
+  "brand": null,
+  "industries": [
+    "metrology"
+  ],
+  "images": [
+    "products/carucior-purtator-pentru-defectoscop-ultrasonic-gritester-1.jpg",
+    "products/carucior-purtator-pentru-defectoscop-ultrasonic-gritester-2.jpg",
+    "products/carucior-purtator-pentru-defectoscop-ultrasonic-gritester-3.jpg",
+    "products/carucior-purtator-pentru-defectoscop-ultrasonic-gritester-4.jpg"
+  ],
+  "short": {
+    "ro": "Pentru siguranța transportului cu trenul, șinele de cale ferata trebuie testate în mod regulat pentru detectarea posibilelor defecte.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Pentru siguranța transportului cu trenul, șinele de cale ferata trebuie testate în mod regulat pentru detectarea posibilelor defecte.<br> În acest scop caruciorul purtator \"Gritester\" a fost dezvoltat în mai multe modele adaptabile diferitelor cerințe din teren și din partea utilizatorilor.<br> Cărucioarele noastre pentru control nedistructiv sunt concepute cu aportul extins și informații de la operatorii de inspecție feroviară cu experiență pentru a asigura ușurința în exploatare și comoditate în utilizare.<br> Cutia de comutare este încorporată în căruciorul nostru \"Gritester\".<br> Sonda este suspendată în partea inferioara a caruciorului Gritester, pentru a putea fi controlată și ridicată de pe sina cu ajutorul unui fir Bowden.<br> Control complet al sistemului de cuplaj cu apă și posibilitatea de contorizare a distanței.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Carucior purtator pentru defectoscop ultrasonic GRITESTER 1",
+      "url": "https://www.grimascontrol.ro/fisiere/carucior-purtator-pentru-defectoscop-ultrasonic-gritester-07070.pdf"
+    }
+  ],
+  "related": [
+    "traductoare-sirius-thm4-10z",
+    "cuplant-sonagel-w",
+    "cablu-ultrasonic-bifilar-tpc-lz",
+    "cuplant-sonagel-ltht"
+  ],
+  "source": "https://www.grimascontrol.ro/carucior-purtator-pentru-defectoscop-ultrasonic-gritester.html"
+}

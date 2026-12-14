@@ -1,0 +1,45 @@
+{
+  "id": "lupa-digitala-ash-ion-43",
+  "order": 1360,
+  "featured": false,
+  "name": {
+    "ro": "Lupă digitală ASH Ion 4,3\"",
+    "hu": "ASH Ion 4,3\" digitális nagyító",
+    "en": "ASH Ion 4.3\" digital magnifier"
+  },
+  "slug": {
+    "ro": "lupa-digitala-ash-ion-4-3",
+    "hu": "ash-ion-4-3-digitalis-nagyito",
+    "en": "ash-ion-4-3-digital-magnifier"
+  },
+  "category": "magnifiers-digital",
+  "brand": "ash",
+  "industries": [],
+  "images": [
+    "products/lupa-digitala-ash-ion-43-1.jpg",
+    "products/lupa-digitala-ash-ion-43-2.jpg",
+    "products/lupa-digitala-ash-ion-43-3.jpg",
+    "products/lupa-digitala-ash-ion-43-4.jpg"
+  ],
+  "short": {
+    "ro": "Ash Ion 4.3\" este o lupa inteligenta și inovatoare care ofera o imagine clară utilizatorului. Sunt aparate ce au fost dezvoltate pentru utilizare confortabilă, rapidă-imediată , și foarte ușor de utilizat.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Ash Ion 4.3\" este o lupa inteligenta și inovatoare care ofera o imagine clară utilizatorului. Sunt aparate ce au fost dezvoltate pentru utilizare confortabilă, rapidă-imediată , și foarte ușor de utilizat. Cei care sunt deja familiarizați cu traditionalele lupe optice, vor accepta trecerea la lupa digitală ușor. Produsul este proiectat sa semene cat mai mult cu o lupa optica și menține linia aspectului și a greutății. Afișajul Ion AMOLED furnizeaza date unice clare, luminoase și imagini cu contrast mare. Display-ul este de o calitate uimitoare, a imaginii, în termeni de culoare, și un unghi larg de vizualizare pentru o utilizare ușoară și confortabil, în condiții de luminozitate scăzută. Instrumentul are posibilitatea de a efectua măsurători și capturi foto cu imprimarea datei și a orei pentru documentarea inspecțiilor vizuale.</p><p>Dimensiune afișaj:</p><p>- Ion 4.3: 4.3” afișaj AMOLED Resolutie = 480x272</p><p>Senzor 3MP CMOS, ieșire video RGB565 la 30 fps</p><p>Nivele de magnificare - Ion 4.3” x3.5 – x8* and x7.4 – x14**</p><p>Acumulator Li-ion integrat - 2,5 ore de funcționare în mod full color<br> Micro USB - pt. încărcare ușoară de la incarcatoare de telefon<br> Autostop inteligent cu senzor de mișcare<br> Suport Flip-out - pentru operare ușoară<br> Focus reglabil - pt.vizualizare larga sau în detaliu <br> Adincime camp - 3,5 cm în vizualizare larga***<br> - 1,5 cm în vizualizare detaliu***<br> Iluminare LED integrată cu funcție pornit/oprit, funcție de „inghetare” a imaginii<br> Greutate: Ion 4.3” = 200 grame</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Lupa digitala Ash Ion 4,3 1",
+      "url": "https://www.grimascontrol.ro/fisiere/lupa-digitala-ash-ion-43.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/lupa-digitala-ash-ion-43.html"
+}

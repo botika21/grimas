@@ -1,0 +1,44 @@
+{
+  "id": "calibru-inel-filetat",
+  "order": 470,
+  "featured": false,
+  "name": {
+    "ro": "Calibru inel filetat",
+    "hu": "Menetes gyűrűs idomszer",
+    "en": "Threaded ring gauge"
+  },
+  "slug": {
+    "ro": "calibru-inel-filetat",
+    "hu": "menetes-gyurus-idomszer",
+    "en": "threaded-ring-gauge"
+  },
+  "category": "gauges",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/calibru-inel-filetat-1.jpg"
+  ],
+  "short": {
+    "ro": "Calibru inel , filetat",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Calibru inel , filetat</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Calibru Inel filetat 1",
+      "url": "https://www.grimascontrol.ro/fisiere/calibru-inel-filetat.pdf"
+    }
+  ],
+  "related": [
+    "cale-paralele"
+  ],
+  "source": "https://www.grimascontrol.ro/calibru-inel-filetat.html"
+}

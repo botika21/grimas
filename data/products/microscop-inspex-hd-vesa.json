@@ -1,0 +1,40 @@
+{
+  "id": "microscop-inspex-hd-vesa",
+  "order": 1960,
+  "featured": false,
+  "name": {
+    "ro": "Microscop Inspex HD Vesa",
+    "hu": "Inspex HD Vesa mikroszkóp",
+    "en": "Inspex HD Vesa microscope"
+  },
+  "slug": {
+    "ro": "microscop-inspex-hd-vesa",
+    "hu": "inspex-hd-vesa-mikroszkop",
+    "en": "inspex-hd-vesa-microscope"
+  },
+  "category": "microscopes-ash",
+  "brand": "ash",
+  "industries": [],
+  "images": [
+    "products/microscop-inspex-hd-vesa-1.jpg"
+  ],
+  "short": {
+    "ro": "HD Inspex Vesa este un sistem de control cu o camera de înaltă rezoluție care oferă o calitate excepțională a imaginii și reproducere superbă a culorilor, măriri, contrastului și a definiției.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>HD Inspex Vesa este un sistem de control cu o camera de înaltă rezoluție care oferă o calitate excepțională a imaginii și reproducere superbă a culorilor, măriri, contrastului și a definiției.<br> Extrem de versatil, cu compatibilitate de montaj VESA și o varietate de componente avansate, care sunt adaptabile la toate mediile industriale. Zona de lucru mare și reglare pe înălțime îl face ideal pentru post-producție , inspecție și reparații. Sistemul este ultra-portabil datorita greutății scăzute și al designului compact. Designul ergonomic permite utilizatorului să se așeze sau să lucreze în picioare într-o poziție confortabilă a corpului și în condiții de siguranță în timpul testului, prevenind astfel pozițiile incorecte ale spatelui , gatului și a ochilor, care apar la utilizarea de microscoape convenționale. HD Inspex vă permite să urmăriți mai multe persoane aceeași imagine și poate fi utilizat la pregatiri profesionale, instructaje, precum și în procesele de control al calității.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "omni-microscop-digital-sistem-de-masurare",
+    "microscop-inspex-hd-table"
+  ],
+  "source": "https://www.grimascontrol.ro/microscop-inspex-hd-vesa.html"
+}

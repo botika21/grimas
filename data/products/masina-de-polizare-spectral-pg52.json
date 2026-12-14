@@ -1,0 +1,53 @@
+{
+  "id": "masina-de-polizare-spectral-pg52",
+  "order": 1610,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de polizare Spectral PG52",
+    "hu": "Spectral PG52 köszörűgép",
+    "en": "Spectral PG52 grinding machine"
+  },
+  "slug": {
+    "ro": "masina-de-polizare-spectral-pg52",
+    "hu": "spectral-pg52-koszorugep",
+    "en": "spectral-pg52-grinding-machine"
+  },
+  "category": "metallography-equipment",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive"
+  ],
+  "images": [
+    "products/masina-de-polizare-spectral-pg52-1.jpg",
+    "products/masina-de-polizare-spectral-pg52-2.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de polizare, pentru o spectroscopie rapidă a probelor din fier și oțel, partea superioară prezintă un design compact, carcasa închisă, siguranța maximă asigurata de comutatorul de centralizare, coloana…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina de polizare, pentru o spectroscopie rapidă a probelor din fier și oțel, partea superioară prezintă un design compact, carcasa închisă, siguranța maximă asigurata de comutatorul de centralizare, coloana robustă montata în lagare cu role conice, motor silentios 3 kW , viteza de 2800rpm , mostrele se manevreaza ușor printr-o mișcare de balansare , precizie pozitionarii verticale a capului de polizare are acuratețe de 0,01mm, spațiu mare de lucru cu lumina LED, priza standart pentru exhaustor, complet și gata de operații. Impachetarea standard incluse. Fără prindere. Fără sistem de răcire. 400V, 3 faze ,50Hz</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de polizare Spectral PG52 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-polizare-spectral-pg52.pdf"
+    }
+  ],
+  "related": [
+    "masina-sutomata-de-frezat-mm102",
+    "masina-automata-de-polizare-spectral-ag102",
+    "masina-automata-de-frezat-spectral-mmax"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-polizare-spectral-pg52.html"
+}

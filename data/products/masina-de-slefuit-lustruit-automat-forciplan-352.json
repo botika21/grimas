@@ -1,0 +1,52 @@
+{
+  "id": "masina-de-slefuit-lustruit-automat-forciplan-352",
+  "order": 1650,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de șlefuit-lustruit automat Forciplan 352",
+    "hu": "Forciplan 352 automata csiszoló-polírozó gép",
+    "en": "Forciplan 352 automatic grinding & polishing machine"
+  },
+  "slug": {
+    "ro": "masina-de-slefuit-lustruit-automat-forciplan-352",
+    "hu": "forciplan-352-automata-csiszolo-polirozo-gep",
+    "en": "forciplan-352-automatic-grinding-and-polishing-machine"
+  },
+  "category": "sample-prep-high-capacity",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "education",
+    "foundry"
+  ],
+  "images": [
+    "products/masina-de-slefuit-lustruit-automat-forciplan-352-1.jpg"
+  ],
+  "short": {
+    "ro": "Oferă rapid și eficient o suprafață plană de înaltă calitate, economisind timp pentru etapele ulterioare de șlefuire și lustruire.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Oferă rapid și eficient o suprafață plană de înaltă calitate, economisind timp pentru etapele ulterioare de șlefuire și lustruire.</p><p>Suporturile pentru probe de până la d=210 mm potrivite până la 10 probe (cu o piatră de șlefuit cu diametrul de 350 mm). Șlefuirea plană se finalizează în mai puțin de un minut.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Mașină de șlefuit-lustruit automat Forciplan 352 1",
+      "url": "https://www.grimascontrol.ro/fisiere/forciplan-352-1719560319.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-slefuit-lustruit-semiautomat-forcipol-352",
+    "masina-de-slefuit-lustruit-complet-automat-velox-102",
+    "sistem-complet-automat-de-slefuire-lustruire-velox-102-jr",
+    "masina-de-debitat-automat-servocut-602"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-slefuit-lustruit-automat-forciplan-352.html"
+}

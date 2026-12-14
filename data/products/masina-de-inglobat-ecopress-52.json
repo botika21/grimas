@@ -1,0 +1,61 @@
+{
+  "id": "masina-de-inglobat-ecopress-52",
+  "order": 1580,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de înglobat Ecopress 52",
+    "hu": "Ecopress 52 beágyazó prés",
+    "en": "Ecopress 52 mounting press"
+  },
+  "slug": {
+    "ro": "masina-de-inglobat-ecopress-52",
+    "hu": "ecopress-52-beagyazo-pres",
+    "en": "ecopress-52-mounting-press"
+  },
+  "category": "sample-prep-mounting",
+  "brand": "metkon",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "weld-inspection",
+    "mineralogy",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/masina-de-inglobat-ecopress-52-1.jpg",
+    "products/masina-de-inglobat-ecopress-52-2.jpg",
+    "products/masina-de-inglobat-ecopress-52-3.jpg"
+  ],
+  "short": {
+    "ro": "Modelele ECOPRESS au acționare electrohidraulică ce nu necesită aer comprimat. Proba este eliminate foarte repede și foarte lin.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Modelele ECOPRESS au acționare electrohidraulică ce nu necesită aer comprimat.</p><p>Proba este eliminate foarte repede și foarte lin. Toate componentele hidraulice sunt adapostite într-o cutie ergonomica și foarte rezistenta .</p><p>Presa automată cu un cilindru, operatie complet automată controloata de microprocesoare, cu acționare electrohidraulică ( nu necesită aer) , cu touch pad pe panou de control și ecran digital ce poate afișa: timpul de încălzire, temperature de răcire, ciclu start/stop, capabilitatea de memorarea a ultimul parametru, indicator de presiune, controlul puterii de încălzire(până la 1650w), ciclu automat de răcire, selectarea matritei (25- 50mm), semnal audio când operatia este gata. Matritele nu sunt incluse în pachet și trebuiesc comandate separate</p><p>Pachetul standard cuprinde 3 compozitii diferite a câte 1 kg fiecare.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de inglobat Ecopress 52 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-inglobat-ecopress-52.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-inglobat-ecopress-202",
+    "masina-de-inglobat-ecopress-102-103"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-inglobat-ecopress-52.html"
+}

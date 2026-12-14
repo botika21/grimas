@@ -1,0 +1,42 @@
+{
+  "id": "echipament-de-masurare-1d-heavy-model-de-banc",
+  "order": 1040,
+  "featured": false,
+  "name": {
+    "ro": "Echipament de măsurare 1D HEAVY (model de banc)",
+    "hu": "1D HEAVY mérőberendezés (asztali)",
+    "en": "1D HEAVY measuring equipment (bench model)"
+  },
+  "slug": {
+    "ro": "echipament-de-masurare-1d-heavy-model-de-banc",
+    "hu": "1d-heavy-meroberendezes-asztali",
+    "en": "1d-heavy-measuring-equipment-bench-model"
+  },
+  "category": "length-measurement",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/echipament-de-masurare-1d-heavy-model-de-banc-1.jpg"
+  ],
+  "short": {
+    "ro": "Instrument robust de măsurare digitală din oțel pentru piese, tuburi, profile, tije, bare, tăieturi ...",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrument robust de măsurare digitală din oțel pentru piese, tuburi, profile, tije, bare, tăieturi ...</p><p>Specificatii tehnice:</p><p>Capacitate de măsurare 1250 mm, 1600 mm, 2200 mm<br> Acuratețe ± (0,05 mm + 0,02 mm x L), L= distanța de măsurare în m<br> Opțional acuratețe îmbunătățită: ± (0,02 mm + 0,01 mm x L), L= distanța de măsurare în m<br> Posibilitate de configurare specială<br> Sistem de măsurare Magnescale®<br> Opțional Interfață PC/ Imprimantă RS232/USB<br> Opțional Banc de lucru (mobil)</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "echipament-de-control-al-lungimii-de-banda-1d",
+    "echipament-de-masurare-3d",
+    "echipament-de-masurare-1d-heavy-model-stationar",
+    "echipament-de-masurare-1d-light"
+  ],
+  "source": "https://www.grimascontrol.ro/echipament-de-masurare-1d-heavy-model-de-banc.html"
+}

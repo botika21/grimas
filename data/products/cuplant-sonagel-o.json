@@ -1,0 +1,53 @@
+{
+  "id": "cuplant-sonagel-o",
+  "order": 630,
+  "featured": false,
+  "name": {
+    "ro": "Cuplant Sonagel O",
+    "hu": "Sonagel O csatolóközeg",
+    "en": "Sonagel O couplant"
+  },
+  "slug": {
+    "ro": "cuplant-sonagel-o",
+    "hu": "sonagel-o-csatolokozeg",
+    "en": "sonagel-o-couplant"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cuplant-sonagel-o-1.jpg"
+  ],
+  "short": {
+    "ro": "Sonagel O, Cuplant ultrasonic pe baza de ulei. Produs proiectat pentru utilizare pe toate tipurile de suprafețe metalice, potrivit mai ales pentru suprafețe aspre, denivelate, permițând o mișcare a sondei lină…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Sonagel O,</strong></p><p>Cuplant ultrasonic pe baza de ulei.</p><p>Produs proiectat pentru utilizare pe toate tipurile de suprafețe metalice, potrivit mai ales pentru suprafețe aspre, denivelate, permițând o mișcare a sondei lină în timpul testării. Proprietățile tixotropice ale acestui cuplant da umectare excelentă și transmisie acustica și nu permite produsului să se prelinga peste tot pe zona de testare. Acest lucru il face foarte economic și este adecvat în special pentru suprafețe verticale și suspendate.</p><p>\"Sonagel O\" încorporează substanțe chimice care permit uscarea foarte lenta, chiar și la temperaturi ridicate, în același timp fără sa contina alte materiale periculoase, conține un colorant special, trasor, pentru a permite verificarea acoperirii, foarte ușor de indepartat, spălare cu apă, sau servetele cu solvent.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cuplant Sonagel O 1",
+      "url": "https://www.grimascontrol.ro/fisiere/sonagel-o.pdf"
+    }
+  ],
+  "related": [
+    "traductoare-sirius-thm4-10z",
+    "cablu-ultrasonic-monofilar-pc-lz",
+    "carucior-purtator-pentru-defectoscop-ultrasonic-gritester",
+    "cablu-ultrasonic-monofilar-pc-ll"
+  ],
+  "source": "https://www.grimascontrol.ro/cuplant-sonagel-o.html"
+}

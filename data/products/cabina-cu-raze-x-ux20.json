@@ -1,0 +1,103 @@
+{
+  "id": "cabina-cu-raze-x-ux20",
+  "order": 380,
+  "featured": true,
+  "name": {
+    "ro": "Cabină cu raze X UX20",
+    "hu": "UX20 röntgenkabin",
+    "en": "UX20 X-ray cabinet"
+  },
+  "slug": {
+    "ro": "cabina-cu-raze-x-ux20",
+    "hu": "ux20-rontgenkabin",
+    "en": "ux20-x-ray-cabinet"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/cabina-cu-raze-x-ux20-1.jpg"
+  ],
+  "short": {
+    "ro": "Cabină cu raze X pentru inspecția rapidă și precisă a pieselor turnate mari și complexe, cu pachetele ADR „Casting Insights”.",
+    "hu": "Röntgenkabin nagy és összetett öntvények gyors, pontos vizsgálatához, „Casting Insights” ADR csomagokkal.",
+    "en": "X-ray cabinet for fast, precise inspection of large and complex castings, with “Casting Insights” ADR packages."
+  },
+  "description": {
+    "ro": "<p>UX20</p><p>Datorită trecerii la mobilitatea electrică, turnătoriile produc din ce în ce mai multe componente mai mari și mai complexe. Cu pachetul său excepțional de inspecție și pachetele inteligente ADR \"Casting Insights\", UX20 facilitează inspecțiile rapide și precise ale pieselor turnate și contribuie la creșterea eficienței generale a producției.</p><p>UX20 se evidențiază prin:<br> Software superioară a imaginii<br> Rezultate rapide în 2D și 3D<br> Tub MesoFocus opțional de 225 kV<br> Optimizarea imaginii cu ScatterFix 2.0<br> Transfer automatizat de date<br> Protecție SmartGuard împotriva accidentelor</p><p>Design robust</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Rezultate rapide 2D și 3D",
+      "Tub MesoFocus de 225 kV opțional",
+      "Optimizarea imaginii cu ScatterFix 2.0",
+      "Protecție SmartGuard împotriva coliziunilor",
+      "Transfer automat de date"
+    ],
+    "hu": [
+      "Gyors 2D és 3D eredmények",
+      "Opcionális 225 kV-os MesoFocus cső",
+      "Képoptimalizálás ScatterFix 2.0-val",
+      "SmartGuard ütközésvédelem",
+      "Automatikus adatátvitel"
+    ],
+    "en": [
+      "Fast 2D and 3D results",
+      "Optional 225 kV MesoFocus tube",
+      "Image optimisation with ScatterFix 2.0",
+      "SmartGuard collision protection",
+      "Automated data transfer"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Turnătorii",
+      "Componente pentru mobilitate electrică",
+      "Industria auto"
+    ],
+    "hu": [
+      "Öntödék",
+      "Elektromobilitási alkatrészek",
+      "Autóipar"
+    ],
+    "en": [
+      "Foundries",
+      "E-mobility components",
+      "Automotive"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Tub (opțional)",
+        "hu": "Cső (opcionális)",
+        "en": "Tube (optional)"
+      },
+      "value": {
+        "ro": "MesoFocus 225 kV"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Cabina cu raze X UX20 1",
+      "url": "https://www.grimascontrol.ro/fisiere/UX20_Product-brochure_eng-LR-1720442134.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-xe-l-he",
+    "cabina-cu-raze-x-cheetah",
+    "cabina-cu-raze-xe-xl",
+    "ndt-scanner"
+  ],
+  "source": "https://www.grimascontrol.ro/cabina-cu-raze-x-ux20.html"
+}

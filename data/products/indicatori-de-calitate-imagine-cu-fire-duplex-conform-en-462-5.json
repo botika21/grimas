@@ -1,0 +1,53 @@
+{
+  "id": "indicatori-de-calitate-imagine-cu-fire-duplex-conform-en-462-5",
+  "order": 1190,
+  "featured": false,
+  "name": {
+    "ro": "Indicatori de calitate imagine cu fire duplex conform EN 462-5",
+    "hu": "Duplex huzalos képminőség-jelzők (EN 462-5)",
+    "en": "Duplex wire image quality indicators (EN 462-5)"
+  },
+  "slug": {
+    "ro": "indicatori-de-calitate-imagine-cu-fire-duplex-conform-en-462-5",
+    "hu": "duplex-huzalos-kepminoseg-jelzok-en-462-5",
+    "en": "duplex-wire-image-quality-indicators-en-462-5"
+  },
+  "category": "rt-accessories",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/indicatori-de-calitate-imagine-cu-fire-duplex-conform-en-462-5-1.jpg",
+    "products/indicatori-de-calitate-imagine-cu-fire-duplex-conform-en-462-5-2.jpg"
+  ],
+  "short": {
+    "ro": "ICI cu fire tip DUPLEX conf. EN 462-5",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>ICI cu fire tip DUPLEX conf. EN 462-5</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "indicatori-de-calitate-a-imaginii-cu-fire-conform-astm",
+    "rame-de-developare-kowotest",
+    "metre-rulete-radiografice-cu-cifre-din-plumb",
+    "trusa-operator-gamma-cu-cifre-si-litere-de-pb"
+  ],
+  "source": "https://www.grimascontrol.ro/indicatori-de-calitate-imagine-cu-fire-duplex-conform-en-462-5-.html"
+}

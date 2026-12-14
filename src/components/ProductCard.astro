@@ -1,0 +1,29 @@
+---
+/** Server-side product card. Client twin: src/scripts/cards.ts – keep markup in sync. */
+import Icon from './Icon.astro';
+import { productName, productSummary, productUrl, brandName, getCategory, tx, type Product } from '../lib/data';
+import { thumb } from '../lib/images';
+import { t } from '../lib/i18n';
+import type { Lang } from '../lib/routes';
+
+interface Props { p: Product; lang: Lang; heading?: 'h2' | 'h3' }
+const { p, lang, heading = 'h3' } = Astro.props;
+const ui = t(lang);
+const H = heading;
+const src = await thumb(p.images[0]);
+const meta = [brandName(p), tx(getCategory(p.category).name, lang)].filter(Boolean).join(' · ');
+---
+<article class="card group relative flex flex-col overflow-hidden transition hover:shadow-lg">
+  <div class="relative aspect-[4/3] bg-white p-4">
+    {src && <img src={src} alt="" loading="lazy" decoding="async" width="400" height="300" class="h-full w-full object-contain transition group-hover:scale-[1.03]" />}
+  </div>
+  <div class="flex flex-1 flex-col gap-1.5 border-t border-zinc-100 p-4">
+    <p class="text-xs text-zinc-600">{meta}</p>
+    <H class="text-[15px] leading-snug font-semibold"><a href={productUrl(lang, p)} class="after:absolute after:inset-0 hover:underline">{productName(p, lang)}</a></H>
+    <p class="line-clamp-2 text-sm text-zinc-600">{productSummary(p, lang)}</p>
+    <div class="relative z-10 mt-auto flex flex-wrap gap-2 pt-3">
+      <button type="button" class="btn-outline !px-3 !py-1.5 text-xs aria-pressed:border-ink-900 aria-pressed:bg-brand-50" data-quote-add={p.id} aria-pressed="false" data-label-on={ui.quote.added} data-label-off={ui.quote.add} data-toast={ui.quote.toast}><Icon name="clipboard" class="size-4" /><span data-label>{ui.quote.add}</span></button>
+      <button type="button" class="btn-ghost !px-3 !py-1.5 text-xs aria-pressed:bg-zinc-100" data-compare-add={p.id} aria-pressed="false" data-label-on={ui.compare.added} data-label-off={ui.compare.add} data-max={ui.compare.max}><Icon name="compare" class="size-4" /><span data-label>{ui.compare.add}</span></button>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,51 @@
+{
+  "id": "filme-radiografice-industriale-fuji",
+  "order": 1100,
+  "featured": false,
+  "name": {
+    "ro": "Filme radiografice industriale Fuji",
+    "hu": "Fuji ipari röntgenfilmek",
+    "en": "Fuji industrial radiographic films"
+  },
+  "slug": {
+    "ro": "filme-radiografice-industriale-fuji",
+    "hu": "fuji-ipari-rontgenfilmek",
+    "en": "fuji-industrial-radiographic-films"
+  },
+  "category": "rt-films",
+  "brand": "fujifilm",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/filme-radiografice-industriale-fuji-1.jpg",
+    "products/filme-radiografice-industriale-fuji-2.jpg"
+  ],
+  "short": {
+    "ro": "Produse pentru controlul nedistructiv cu radiatii penetrante (X, gamma) ambalate vrac NIF pentru camera obscură (100 filme/ cutie) sau EP/PB în folie de plumb, rezistent la apa (50 filme pe…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Produse pentru controlul nedistructiv cu radiatii penetrante (X, gamma) ambalate vrac NIF pentru camera obscură (100 filme/ cutie) sau EP/PB în folie de plumb, rezistent la apa (50 filme pe cutie).<br>Avantajele filmelor:<br>1. Performanță constantă<br> Prin combinația ultimelor realizări privind emulsia filmelor cu noua tehnologie revoluționară de fabricație computerizată, filmele radiografice FUJI sunt caracterizate de o performață constantă de la lot la lot. Din această cauză condițiile de expunere nu variază de la lot la lot, asigurând astfel o productivitate sporită.<br>2. Calitate de imagine superioară<br> Familia de filme FUJI încorporează o viteză și tehnologii de granulație unice ca urmare prezintă o recunoaștere sporită defectelor.<br>3. Uniformitate a densității<br> Stratul de emulsie FUJI este atât de uniform încât evită neuniformitățiile de densitate ce sunt întâlnite la alte produse în cazul procesărilor manuale și automate.<br>Modul de ambalare Ep/Pb FUJI prezintă următoarele avantaje:<br> - fiecare film este ambalat individual în folie vid, rezistent la apă, cu folie de plumb, IDEAL PENTRU CONDIȚII GRELE DE ȘANTIER<br> - filmul ambalat Ep/Pb este foarte flexibil ca urmare poate fi utilizat oriunde (ex. țevi cu diametre mici)<br> - ambalajul poate fi deschis în camera obscură foarte ușor , dintr-o singură mișcare (ambalajul fiind pregătit - perforat - din fabricație pentru o deschidere foarte ușoară)<br> - ambalajul desfăcut poate fi reutilizat pentru arhivarea filmului<br> - folia de plumb din interiorul ambalajului este îndoit dintr-o bucată deci nu este sensibil la dislocare<br>Dimensiuni livrabile: 6x10, 6x16, 6x24, 6x36, 6x48, 6x72, 9x12,10x12, 10x16, 10x24, 10x40, 10x48,10x72, 13x18, 15x40, 18x24, 18x43, 24x30, 30x40, 35x43, 40x70, 40x80</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Filme radiografice industriale Fuji 1",
+      "url": "https://www.grimascontrol.ro/fisiere/filme-radiografice-industriale-fuji-.pdf"
+    }
+  ],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/filme-radiografice-industriale-fuji-.html"
+}

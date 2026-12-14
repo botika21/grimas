@@ -1,0 +1,47 @@
+{
+  "id": "set-de-masura-cu-28-piese-in-cutie-de-aluminiu",
+  "order": 2180,
+  "featured": false,
+  "name": {
+    "ro": "Set de măsură cu 28 piese în cutie de aluminiu",
+    "hu": "28 részes mérőeszköz-készlet alumínium dobozban",
+    "en": "28-piece measuring tool set in aluminium case"
+  },
+  "slug": {
+    "ro": "set-de-masura-cu-28-piese-in-cutie-de-aluminiu",
+    "hu": "28-reszes-meroeszkoz-keszlet-aluminium-dobozban",
+    "en": "28-piece-measuring-tool-set-in-aluminium-case"
+  },
+  "category": "measuring-sets",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/set-de-masura-cu-28-piese-in-cutie-de-aluminiu-1.jpg"
+  ],
+  "short": {
+    "ro": "Set de măsura cu 28 piese în cutie de aluminiu",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Set de măsura cu 28 piese în cutie de aluminiu</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Set de masura cu 28 piese in cutie de aluminiu 1",
+      "url": "https://www.grimascontrol.ro/fisiere/set-de-masura-cu-28-piese-in-cutie-de-aluminiu.pdf"
+    }
+  ],
+  "related": [
+    "set-de-masura-cu-9-piese-in-geanta-de-aluminiu",
+    "set-de-masura-cu-9-piese-in-cutie-de-aluminiu",
+    "set-de-masura-cu-6-piese",
+    "set-de-masura-cu-4-piese"
+  ],
+  "source": "https://www.grimascontrol.ro/set-de-masura-cu-28-piese-in-cutie-de-aluminiu.html"
+}

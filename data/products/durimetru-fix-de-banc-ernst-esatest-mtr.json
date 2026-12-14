@@ -1,0 +1,58 @@
+{
+  "id": "durimetru-fix-de-banc-ernst-esatest-mtr",
+  "order": 900,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru de banc ERNST Esatest MTR",
+    "hu": "ERNST Esatest MTR asztali keménységmérő",
+    "en": "ERNST Esatest MTR benchtop hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-de-banc-ernst-esatest-mtr",
+    "hu": "ernst-esatest-mtr-asztali-kemenysegmero",
+    "en": "ernst-esatest-mtr-benchtop-hardness-tester"
+  },
+  "category": "hardness-lab",
+  "brand": "ernst",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "education",
+    "aerospace",
+    "automotive",
+    "furniture",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/durimetru-fix-de-banc-ernst-esatest-mtr-1.jpg",
+    "products/durimetru-fix-de-banc-ernst-esatest-mtr-2.jpg",
+    "products/durimetru-fix-de-banc-ernst-esatest-mtr-3.jpg"
+  ],
+  "short": {
+    "ro": "ESATEST MTR Durimetru motorizat cu aplicare a sarcinii progresivă, permite vizualizarea durităților pe toata gama sarcinilor aplicate.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong> ESATEST MTR</strong></p><p>Durimetru <em>motorizat</em> cu aplicare a sarcinii progresivă, permite vizualizarea durităților pe toata gama sarcinilor aplicate. Acest aparat este perfect pentru testarea pieselor mari și cu forme neregulate, interioare și dinti de pinioane în poziții diferite.</p><p>Principiu revolutionar, pe baza testelor de rezistență electrică cu sarcina redusă (progresivă de la 9.8N la 98N, 1KP la 10KP) .</p><p>Mod de testare VICKERS cu conversia la alte scale de duritate</p><p>Pentru testarea în locuri greu accesibile ca interioare, gauri, spații între dintii unui pinion etc.</p><p><strong>Caracteristici tehnice :</strong></p><ul><li>Principiul de funcționare : <em>ERNST Patent</em>, Sarcina de testare MTR cu aplicare progresivă 9.8-98N (1-10 kp)</li></ul><p>- MTR / B aplicare progresiv de la 4,9 la 98 N (0,5-10 kp)</p><p>- MTR / C aplicare progresiv de la 1,96 la19,6 N (0.2 la 2 kp)</p><ul><li>Aplicare a sarcinii motorizată, progresivă, posibilitatea de a seta sarcina maximă din tastatură.</li><li>Penetrator Semiconductor diamant</li><li>Scala de duritate incorporata: HV, HRC, HRB, HRA, HB30, ZN / mm ², HRF.</li><li>Alte scale la cerere !</li><li>Pretensionare 29.4N (3 Kp)</li><li>Citirea datelor pe ecran LCD cu iluminare din spate, 107x57mm</li><li>Testarea în interiorul suprafețe de până la 200 mm adâncime (cu extensie penetrator opționala)</li><li>Alimentare: 230 V, 50 Hz</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru fix de banc Ernst - Esatest MTR 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-fix-de-banc-ernst---esatest-mtr.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-universal-kb-3000",
+    "durimetru-fix-de-banc-ernst-nr3d",
+    "durimetru-fix-de-banc-ernst-at130-d",
+    "durimetru-universal-kb-150-r"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-fix-de-banc-ernst---esatest-mtr.html"
+}

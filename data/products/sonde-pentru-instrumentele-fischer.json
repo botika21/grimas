@@ -1,0 +1,60 @@
+{
+  "id": "sonde-pentru-instrumentele-fischer",
+  "order": 2320,
+  "featured": false,
+  "name": {
+    "ro": "Sonde pentru instrumentele Fischer",
+    "hu": "Mérőszondák Fischer műszerekhez",
+    "en": "Probes for Fischer instruments"
+  },
+  "slug": {
+    "ro": "sonde-pentru-instrumentele-fischer",
+    "hu": "meroszondak-fischer-muszerekhez",
+    "en": "probes-for-fischer-instruments"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/sonde-pentru-instrumentele-fischer-1.jpg",
+    "products/sonde-pentru-instrumentele-fischer-2.jpg",
+    "products/sonde-pentru-instrumentele-fischer-3.jpg",
+    "products/sonde-pentru-instrumentele-fischer-4.jpg"
+  ],
+  "short": {
+    "ro": "Sonde de mare precizie Fischer Inima oricărui sistem de măsurare electromagnetic este sonda; calitatea semnalului său determină în ultimă instanță calitatea generală a masuratorii metrologice.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Sonde de mare precizie Fischer</strong></p><p>Inima oricărui sistem de măsurare electromagnetic este sonda; calitatea semnalului său determină în ultimă instanță calitatea generală a masuratorii metrologice. După ani de dezvoltare continuă și inovatii, programul sondelor FISCHER cuprinde acum aproximativ 100 de sonde concepute pentru a asigura rezultate optime pentru o mare varietate de aplicații și măsuratori.</p><p><strong>Selectarea corectă a sondei :</strong></p><p>Cel mai important criteriu pentru selectarea corectă a sondei este combinația de acoperiri și materiale din substrat. Alte aspecte care se iau în considerare includ grosimea de strat de acoperire și a materialelor din substrat, dimensiunea zonei de măsurare, precum și forma și suprafeța specimenului.</p><p>Desigur \"<strong>Grimas Control\" </strong> vă oferă consultanță completă, pentru a vă ajuta în alegerea sondei potrivite pentru orice aplicație dorita.</p><p><strong>Caracteristici :</strong></p><p>Sondele FISCHER sunt extrem de robuste și rezistente la uzură - dau măsurători precise pe o perioadă lungă de timp, chiar pe pe suprafețe dure și după utilizare indelungata.<br> Toate sondele sunt dezvoltate și fabricate in-house conform unor standarde foarte stricte de calitate.<br> Fiecare sondă este calibrat individual din fabrică în mai multe puncte de referință, cu cea mai mare grijă, pentru a asigura cel mai înalt grad posibil de precizie.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Sonde pentru instrumentele Fischer 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Catalog%20BROC_ProbeCatalog_902-112_en%202022.1.5Mb-1705481169.pdf"
+    }
+  ],
+  "related": [
+    "masurarea-grosimii-de-strat-cu-fischer-mp0r-fp-series",
+    "masurarea-grosimii-de-strat-de-vopsea-si-zinc-fischer-phascope-pmp10-duplex",
+    "software-fischer-data-center",
+    "tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp"
+  ],
+  "source": "https://www.grimascontrol.ro/sonde-pentru-instrumentele-fischer.html"
+}

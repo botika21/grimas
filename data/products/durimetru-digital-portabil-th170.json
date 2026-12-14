@@ -1,0 +1,60 @@
+{
+  "id": "durimetru-digital-portabil-th170",
+  "order": 870,
+  "featured": false,
+  "name": {
+    "ro": "Durimetru digital portabil TH170",
+    "hu": "TH170 hordozható digitális keménységmérő",
+    "en": "TH170 portable digital hardness tester"
+  },
+  "slug": {
+    "ro": "durimetru-digital-portabil-th170",
+    "hu": "th170-hordozhato-digitalis-kemenysegmero",
+    "en": "th170-portable-digital-hardness-tester"
+  },
+  "category": "hardness-portable",
+  "brand": null,
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "furniture",
+    "goods-inspection",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/durimetru-digital-portabil-th170-1.jpg"
+  ],
+  "short": {
+    "ro": "Durimetru digital TH 170 Aparat universal, care se poate utiliza la toate tipurile de metale Date tehnice: • Procedură dinamică de măsurare • Unitate de percuție tip D • Domeniu larg de măsurare • Durități…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<h3>Durimetru digital TH 170</h3><p>Aparat universal, care se poate utiliza la toate tipurile de metale<br>Date tehnice:<br> • Procedură dinamică de măsurare<br> • Unitate de percuție tip D<br> • Domeniu larg de măsurare<br> • Durități afișabile : Rockwell HRB, HRC; Vickers HV; Brinell HB; Shore HS, HL<br> • Precizie 0,5%<br> • Datele obținute pot fi citie imediat de pe afișajul digital LCD<br> • Interfață USB<br> • Corespunde prescripților ASTM A 956 și DIN 50156<br> • Domenii de măsurare în cazul oțelurilor:<br> HRC 20-68<br> HRB 60-100<br> HB 80-650<br> HV 80-940<br> HS 32-100<br> • Alimentare de la baterii<br> • Dimensiuni: 155 x 24 x 55 mm<br> • Greutate : 180 g</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Durimetru digital portabil TH170 1",
+      "url": "https://www.grimascontrol.ro/fisiere/durimetru-digital-portabil-th170-.pdf"
+    }
+  ],
+  "related": [
+    "durimetru-digital-portabil-ernst-dynatest-sc",
+    "durimetru-digital-portabil-ernst-computest-scx",
+    "durimetru-digital-portabil-ernst-esatest-handy",
+    "durimetru-portabil-dynatest-e"
+  ],
+  "source": "https://www.grimascontrol.ro/durimetru-digital-portabil-th170-.html"
+}

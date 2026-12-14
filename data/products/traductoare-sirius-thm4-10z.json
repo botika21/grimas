@@ -1,0 +1,53 @@
+{
+  "id": "traductoare-sirius-thm4-10z",
+  "order": 2520,
+  "featured": false,
+  "name": {
+    "ro": "Traductoare Sirius THM4-10Z",
+    "hu": "Sirius THM4-10Z ultrahangos vizsgálófej",
+    "en": "Sirius THM4-10Z ultrasonic transducer"
+  },
+  "slug": {
+    "ro": "traductoare-sirius-thm4-10z",
+    "hu": "sirius-thm4-10z-ultrahangos-vizsgalofej",
+    "en": "sirius-thm4-10z-ultrasonic-transducer"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/traductoare-sirius-thm4-10z-1.jpg"
+  ],
+  "short": {
+    "ro": "Traductor tip SIRIUS THM4-10Z (Dual Element Compression Transducers) Frecvență : 4.0 MHz Diametru : 10 mm Conectare : LEMO 00 Echivalent : MSEB4",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Traductor tip SIRIUS THM4-10Z (Dual Element Compression Transducers)<br>Frecvență : 4.0 MHz<br> Diametru : 10 mm<br> Conectare : LEMO 00<br> Echivalent : MSEB4</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Traductoare Sirius THM4-10Z 1",
+      "url": "https://www.grimascontrol.ro/fisiere/traductoare-sirius-thm4-10z-.pdf"
+    }
+  ],
+  "related": [
+    "cablu-ultrasonic-monofilar-pc-ll",
+    "carucior-purtator-pentru-defectoscop-ultrasonic-gritester",
+    "traductoare-sirius-sma4-45",
+    "cuplant-ultrasonic-sonatest-5w-recipient-metalic"
+  ],
+  "source": "https://www.grimascontrol.ro/traductoare-sirius-thm4-10z-.html"
+}

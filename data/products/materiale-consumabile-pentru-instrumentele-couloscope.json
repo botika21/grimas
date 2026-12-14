@@ -1,0 +1,46 @@
+{
+  "id": "materiale-consumabile-pentru-instrumentele-couloscope",
+  "order": 1850,
+  "featured": false,
+  "name": {
+    "ro": "Materiale consumabile pentru instrumentele Couloscope",
+    "hu": "Fogyóanyagok Couloscope műszerekhez",
+    "en": "Consumables for Couloscope instruments"
+  },
+  "slug": {
+    "ro": "materiale-consumabile-pentru-instrumentele-couloscope",
+    "hu": "fogyoanyagok-couloscope-muszerekhez",
+    "en": "consumables-for-couloscope-instruments"
+  },
+  "category": "coating-coulometric",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "metrology"
+  ],
+  "images": [
+    "products/materiale-consumabile-pentru-instrumentele-couloscope-1.jpg"
+  ],
+  "short": {
+    "ro": "1. Electroliti : Electrolyte F1, - Pt. straturi de : Cr/ Fe, Ni, Al, Nc Electrolyte F4, - Pt. straturi de : Ag / Fe, Ni, Al, Nc Electrolyte F5, - Pt.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>1. </strong><strong>Electroliti </strong>:</p><ul><li>Electrolyte F1, - Pt. straturi de : Cr/ Fe, Ni, Al, Nc</li><li>Electrolyte F4, - Pt. straturi de : Ag / Fe, Ni, Al, Nc</li><li>Electrolyte F5, - Pt. straturi de : Cu / CuZn*, Zn, Zn turnat sub presiune</li><li>Electrolyte F6, - Pt. straturi de : Ni / Fe, Al, Cu, CuZn*, Nc</li><li>Electrolyte F7, - Pt straturi de : NiP (Ni fără curent) / Fe, Al</li><li>Electrolyte F8, - Pt straturi de : Ag / fir de Cu</li><li>Electrolyte F9, - Pt straturi de : Sn / Fe, Ni, Cu, CuZn*, Nc</li><li>Electrolyte F10, - Pt straturi de : Zn / Cu, CuZn*</li><li>Electrolyte F11, - Pt straturi de : Zn / Fe, Ni, Al</li><li>Electrolyte F12, - Pt straturi de : Sn / Fe, Ni, Cu, CuZn*, Nc</li><li>Electrolyte F22, - Pt straturi de : Ni-Step / Fe, Al, Cu, CuZn* (numai pentru măsurători STEP)</li></ul><p>- <strong>* = CuZn (alamă), Terminologie în conformitate cu recomandarea ISO</strong></p><p>2. <strong>Garnituri :</strong></p><ul><li>Garnituri albastre - 3,2 mm</li><li>Garnituri verzi - 2,2 mm</li><li>Garnituri galbene - 1,5 mm</li><li>Garnituri rosii - 0,6 mm</li></ul><p>3. <strong>Electrozi :</strong></p><ul><li>electrod pentru standuri V24 / V26</li><li>electrod celula pentru standul V18</li></ul><p><strong>4. Celule de măsurare :</strong></p><ul><li>celule de măsurare pt stand V24</li><li>celule de măsurare pt stand V18~~</li></ul><p><strong>5.</strong> <strong>Cabluri de conectare :</strong></p><ul><li>cablu contact celule STEP</li><li>cablu contact de masa (lungimi diferite)</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms",
+    "aparate-stationare-pentru-masurarea-grosimii-de-strat-couloscope-cms-step"
+  ],
+  "source": "https://www.grimascontrol.ro/materiale-consumabile-pentru-instrumentele-couloscope.html"
+}

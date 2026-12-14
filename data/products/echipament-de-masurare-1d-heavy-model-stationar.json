@@ -1,0 +1,42 @@
+{
+  "id": "echipament-de-masurare-1d-heavy-model-stationar",
+  "order": 1050,
+  "featured": false,
+  "name": {
+    "ro": "Echipament de măsurare 1D HEAVY (model staționar)",
+    "hu": "1D HEAVY mérőberendezés (álló)",
+    "en": "1D HEAVY measuring equipment (stationary model)"
+  },
+  "slug": {
+    "ro": "echipament-de-masurare-1d-heavy-model-stationar",
+    "hu": "1d-heavy-meroberendezes-allo",
+    "en": "1d-heavy-measuring-equipment-stationary-model"
+  },
+  "category": "length-measurement",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/echipament-de-masurare-1d-heavy-model-stationar-1.jpg"
+  ],
+  "short": {
+    "ro": "Dispozitiv de măsurare foarte robust din oțel, fixat pe podea Specificații tehnice: Capacitate de măsurare 4000 mm (mai mult la cerere) Acuratețe ± (0,05 mm + 0,02 mm x L), L= distanța de măsurare în m Pentru…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Dispozitiv de măsurare foarte robust din oțel, fixat pe podea</p><p>Specificații tehnice:</p><p>Capacitate de măsurare 4000 mm (mai mult la cerere)<br> Acuratețe ± (0,05 mm + 0,02 mm x L), L= distanța de măsurare în m<br> Pentru secțiuni până la 230 x 1500 mm<br> Schimbarea cu ușurință a fălcilor de măsurare<br> Sistem de măsurare Magnescale®<br> Opțional Interfață PC/ Imprimantă RS232/USB</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "echipament-de-masurare-1d-light",
+    "echipament-de-masurare-3d",
+    "echipament-de-masurare-1d-heavy-model-de-banc",
+    "echipament-de-control-al-lungimii-de-banda-1d"
+  ],
+  "source": "https://www.grimascontrol.ro/echipament-de-masurare-1d-heavy-model-stationar.html"
+}

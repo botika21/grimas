@@ -1,0 +1,54 @@
+{
+  "id": "mms-inspection-dft-masurarea-grosimii-de-strat-anticoroziune",
+  "order": 2000,
+  "featured": false,
+  "name": {
+    "ro": "MMS Inspection DFT – măsurarea grosimii straturilor anticorozive",
+    "hu": "MMS Inspection DFT – korrózióvédő bevonatok vastagságmérése",
+    "en": "MMS Inspection DFT – anti-corrosion coating thickness"
+  },
+  "slug": {
+    "ro": "mms-inspection-dft-masurarea-grosimii-straturilor-anticorozive",
+    "hu": "mms-inspection-dft-korroziovedo-bevonatok-vastagsagmerese",
+    "en": "mms-inspection-dft-anti-corrosion-coating-thickness"
+  },
+  "category": "coating-mms",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance"
+  ],
+  "images": [
+    "products/mms-inspection-dft-masurarea-grosimii-de-strat-anticoroziune-1.jpg"
+  ],
+  "short": {
+    "ro": "Modelele de instrumente ​​MMS Inspection DFT măsoară grosimile acoperirii ușor, rapid, nedistructiv și cu precizia care este tipică pentru toate instrumentele Fischer.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Modelele de instrumente ​​MMS Inspection DFT măsoară grosimile acoperirii ușor, rapid, nedistructiv<br> și cu precizia care este tipică pentru toate instrumentele Fischer.<br> • Ideal pentru aplicații la fața locului (exterior și interior) datorită dimensiunilor compacte, a greutății ușoare și designul robust și durabil al instrumentului;<br> • Sondă integrată în dispozitiv pentru utilizare cu o singură mână;<br> • IP65, rezistent la praf și la apă/ impermeabil;<br> • Suportul în 3 puncte asigură o poziționare stabilă și sigură pe suprafața de măsurare;<br> • Funcționarea intuitivă a navigării prin meniu și afișare grafică;<br> • Afișarea măsurătorilor se întoarce automat, astfel permite citirea optimă în diferite poziții de măsurare;<br> • Selectarea diferitelor limbi;<br> • Selectarea automată a metodei de măsurare conform materialului de bază (numai pentru instrumentele FE + NF)<br> • Compensarea brevetată a conductivității pentru măsurători pe materiale de bază nemagnetice;<br> • Diversitatea modelelor constructive; Puteți selecta instrumentul potrivit în funcție de cerințele dvs.<br> din 2 variante cu caracteristici diferite. Veți găsi o imagine de ansamblu a acestora în secțiunile \"Variante\" și „Informații despre comandă” din fisa tehnica.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "MMS Inspection DFT - masurarea grosimii de strat anticoroziune 1",
+      "url": "https://www.grimascontrol.ro/fisiere/mms.pdf"
+    }
+  ],
+  "related": [
+    "mms-inspection-spg-masurarea-adancimilor-pe-suprafete",
+    "kit-bresle-de-testare-salina-a-suprafetelor",
+    "mms-inspection-dpm-monitorizarea-condi"
+  ],
+  "source": "https://www.grimascontrol.ro/mms-inspection-dft---masurarea-grosimii-de-strat-anticoroziune.html"
+}

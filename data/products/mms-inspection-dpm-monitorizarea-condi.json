@@ -1,0 +1,54 @@
+{
+  "id": "mms-inspection-dpm-monitorizarea-condi",
+  "order": 2010,
+  "featured": false,
+  "name": {
+    "ro": "MMS Inspection DPM – monitorizarea condițiilor climatice",
+    "hu": "MMS Inspection DPM – klimatikus környezeti feltételek mérése",
+    "en": "MMS Inspection DPM – climatic condition monitoring"
+  },
+  "slug": {
+    "ro": "mms-inspection-dpm-monitorizarea-conditiilor-climatice",
+    "hu": "mms-inspection-dpm-klimatikus-kornyezeti-feltetelek-merese",
+    "en": "mms-inspection-dpm-climatic-condition-monitoring"
+  },
+  "category": "coating-mms",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance"
+  ],
+  "images": [
+    "products/mms-inspection-dpm-monitorizarea-condi-1.jpg"
+  ],
+  "short": {
+    "ro": "Instrumentele MMS Inspection DPM măsoară toate variabilele climatice relevante, cum ar fi : umiditatea relativa, temperatura suprafeței și a aerului, determină punctul de rouă și diferența de temperatura între…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrumentele MMS Inspection DPM măsoară toate variabilele climatice relevante, cum ar fi :<br> umiditatea relativa, temperatura suprafeței și a aerului, determină punctul de rouă și diferența de temperatura între punctul de rouă și temperatura suprafeței față de aceste variabile. Toate aceste variabilele pot fi monitorizate și înregistrate continuu cu ajutorul funcției Jurnal (Log).<br> • Ideal pentru aplicații on-site (exterior și interior) datorită dimensiunilor compacte, a greutății ușoare și designului robust și rezistent al instrumentului;<br> • Toți senzorii de măsurare (umiditatea, aerul, temperatura suprafeței) sunt integrați în instrument, pentru operare ușoară cu o singură mână;<br> • Senzorul de temperatură suplimentar poate fi conectat la instrument, de ex.senzor cu suport magnetic pentru măsurarea continuă a temperaturii suprafaței;<br> • IP65, rezistent la praf și rezistent la apă;<br> • Funcționarea intuitivă a navigării prin meniu și afișarea grafică;<br> • Prezentarea măsurătorilor se întoarce automat, astfel permite citirea optimă în diferite<br> poziții de măsurare<br> • Selectarea diferitelor limbi.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "MMS Inspection DPM - Monitorizarea condițiilor climatice de mediu 1",
+      "url": "https://www.grimascontrol.ro/fisiere/mms1.pdf"
+    }
+  ],
+  "related": [
+    "mms-inspection-spg-masurarea-adancimilor-pe-suprafete",
+    "kit-bresle-de-testare-salina-a-suprafetelor",
+    "mms-inspection-dft-masurarea-grosimii-de-strat-anticoroziune"
+  ],
+  "source": "https://www.grimascontrol.ro/mms-inspection-dpm---monitorizarea-condi.html"
+}

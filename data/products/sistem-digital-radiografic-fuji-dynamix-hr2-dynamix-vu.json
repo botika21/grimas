@@ -1,0 +1,51 @@
+{
+  "id": "sistem-digital-radiografic-fuji-dynamix-hr2-dynamix-vu",
+  "order": 2240,
+  "featured": false,
+  "name": {
+    "ro": "Sistem digital radiografic Fuji DynamIx HR2 / DynamIx VU",
+    "hu": "Fuji DynamIx HR2 / DynamIx VU digitális radiográfiai rendszer",
+    "en": "Fuji DynamIx HR2 / DynamIx VU digital radiography system"
+  },
+  "slug": {
+    "ro": "sistem-digital-radiografic-fuji-dynamix-hr2-dynamix-vu",
+    "hu": "fuji-dynamix-hr2-dynamix-vu-digitalis-radiografiai-rendszer",
+    "en": "fuji-dynamix-hr2-dynamix-vu-digital-radiography-system"
+  },
+  "category": "rt-processors",
+  "brand": "fujifilm",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/sistem-digital-radiografic-fuji-dynamix-hr2-dynamix-vu-1.jpg"
+  ],
+  "short": {
+    "ro": "De la introducerea primului sistem digital din lume de diagnosticare și imagistica cu raze X , \"FCR\" în 1983, Fujifilm a dezvoltat tehnologii de procesare a imaginii, potrivite testarilor NDT.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>De la introducerea primului sistem digital din lume de diagnosticare și imagistica cu raze X , \"FCR\" în 1983, Fujifilm a dezvoltat tehnologii de procesare a imaginii, potrivite testarilor NDT. Pentru \"<strong>Dynamix VU\"</strong>, am adoptat Exposure Data Recognizer (EDR) pentru a ajusta în mod automat densitatea și tehnologie proprietatea de procesare a imaginii Fuji Image Processing (FIP). Cu aceasta tehnologie, este posibil să furnizeze imagini optimizate a oricarui obiect testat. Mai mult decât atât, utilizatorii pot personaliza presetări ale parametrilor de procesare a imaginii. Oricine poate efectua cu ușurință ajustarea imaginii potrivită pentru orice situatie.</p><p>Aparatul este rapid pentru detectarea defectelor, și foarte prietenos pentru utilizatori.</p><p>Clasă de top în lume , rezoluție spațială și de înaltă densitate, semnal excelent de zgomot (SNR), produce o calitate superbă a imaginii .</p><p>Fuziunea de tehnologii avansate \"Fuji\" utilizate în cititorul de imagine, software-ul și IP-ul realizează imagini de cea mai buna calitate posibilă în imaginile digitale.</p><p>Înaltă rezoluție la citire cu un pas de 25 μm, procesarea imaginii unica și gama dinamică largă aduce o mai mare precizie a fiecarei inspecții !</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b",
+    "instalatie-automata-pentru-developare-filme-radiografice-indx-900",
+    "unitate-pentru-developare-manuala-filme-radiografice"
+  ],
+  "source": "https://www.grimascontrol.ro/sistem-digital-radiografic-fuji-dynamix-hr2-dynamix-vu.html"
+}

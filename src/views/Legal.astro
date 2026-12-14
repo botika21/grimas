@@ -1,0 +1,174 @@
+---
+/** Privacy policy, terms & conditions and cookie policy – structure with placeholders (legal texts must be supplied/approved by GrimasControl). */
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Todo from '../components/Todo.astro';
+import { site } from '../lib/data';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const c = site.company;
+const view = route.view as 'privacy' | 'terms' | 'cookies';
+const operator = `${c.legalName}, ${c.office.street}, ${c.office.postalCode} ${c.office.city}, ${c.office.county}, ${ui.contact.reg} ${c.tradeRegister}, ${ui.contact.vat} ${c.vatId}, ${c.email}, ${c.phone}`;
+
+type Sec = { h: string; p?: string; todo?: string; list?: string[] };
+const T: Record<Lang, Record<typeof view, { title: string; desc: string; note: string; sections: Sec[] }>> = {
+  ro: {
+    privacy: {
+      title: 'Politica de confidențialitate', desc: 'Informații despre prelucrarea datelor personale de către GRIMAS Control S.R.L. conform Regulamentului (UE) 2016/679 (GDPR).',
+      note: 'Text-cadru pentru site-ul demonstrativ. Conținutul juridic final trebuie redactat/aprobat de GrimasControl (eventual DPO/consultant juridic).',
+      sections: [
+        { h: '1. Operatorul de date', p: operator },
+        { h: '2. Ce date prelucrăm', list: ['Date transmise prin formulare: nume, firmă, e-mail, telefon, mesaj, produse selectate (cerere de ofertă, întrebări, programare calibrare, înscriere la cursuri).', 'Adresa de e-mail și subiectele de interes pentru newsletter (numai cu acord explicit).', 'Date tehnice stocate local în browser (lista de ofertă, comparație, preferințe cookie) – nu sunt transmise către server.'] },
+        { h: '3. Scopuri și temeiuri legale', list: ['Soluționarea cererilor și ofertare – art. 6 alin. (1) lit. b) GDPR (demersuri precontractuale).', 'Newsletter – art. 6 alin. (1) lit. a) GDPR (consimțământ, retras oricând).', 'Securitatea site-ului – art. 6 alin. (1) lit. f) GDPR (interes legitim).'] },
+        { h: '4. Destinatari', todo: 'Furnizorul serviciului de formulare (ex. Formspree), furnizorul de găzduire, furnizorul de newsletter – de completat cu denumiri, țări și garanții pentru transferuri.' },
+        { h: '5. Durata stocării', todo: 'Perioade de păstrare pentru fiecare categorie de date.' },
+        { h: '6. Drepturile dumneavoastră', p: 'Acces, rectificare, ștergere, restricționare, portabilitate, opoziție, retragerea consimțământului, precum și dreptul de a depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP, www.dataprotection.ro).' },
+        { h: '7. Contact pentru protecția datelor', p: `${c.email} · ${c.phone}` },
+      ],
+    },
+    terms: {
+      title: 'Termeni și condiții', desc: 'Termenii și condițiile de utilizare a site-ului GrimasControl și condițiile generale de vânzare.',
+      note: 'Structură-cadru. Condițiile generale de vânzare, livrare, garanție și plată trebuie furnizate de GrimasControl.',
+      sections: [
+        { h: '1. Informații despre companie', p: operator },
+        { h: '2. Utilizarea site-ului', p: 'Informațiile de pe site au caracter informativ. Datele tehnice și imaginile pot diferi de configurația livrată; oferta fermă este transmisă în scris.' },
+        { h: '3. Oferte și comenzi', todo: 'Modul de ofertare, valabilitatea ofertelor, confirmarea comenzilor.' },
+        { h: '4. Prețuri și plată', todo: 'Monedă, termene și modalități de plată.' },
+        { h: '5. Livrare', todo: 'Termene, Incoterms, transferul riscului.' },
+        { h: '6. Garanție și service', todo: 'Perioada de garanție, condiții, excluderi.' },
+        { h: '7. Proprietate intelectuală', p: 'Mărcile și logourile aparțin deținătorilor lor. Conținutul site-ului nu poate fi reprodus fără acordul GrimasControl.' },
+        { h: '8. Soluționarea litigiilor', p: 'Pentru consumatori: ANPC (anpc.ro) și platforma SOL a Comisiei Europene.', todo: 'Instanța competentă și legea aplicabilă.' },
+      ],
+    },
+    cookies: {
+      title: 'Politica de cookie-uri', desc: 'Ce cookie-uri și tehnologii de stocare locală folosește site-ul GrimasControl și cum vă puteți gestiona preferințele.',
+      note: 'Lista trebuie actualizată la go-live (instrumentul de analiză ales, furnizorul de formulare, eventuale pixeli).',
+      sections: [
+        { h: 'Ce sunt cookie-urile', p: 'Fișiere mici sau intrări de stocare locală salvate în browser, folosite pentru funcționarea site-ului și – cu acordul dumneavoastră – pentru statistici și conținut extern.' },
+        { h: 'Gestionarea preferințelor', p: 'Puteți modifica oricând alegerea folosind linkul „Setări cookie-uri” din subsolul paginii.' },
+      ],
+    },
+  },
+  hu: {
+    privacy: {
+      title: 'Adatvédelmi tájékoztató', desc: 'Tájékoztatás a személyes adatok GRIMAS Control S.R.L. általi kezeléséről az (EU) 2016/679 rendelet (GDPR) szerint.',
+      note: 'Keretszöveg a bemutató oldalhoz. A végleges jogi szöveget a GrimasControlnak kell elkészítenie/jóváhagynia (adatvédelmi tisztviselő/jogász).',
+      sections: [
+        { h: '1. Adatkezelő', p: operator },
+        { h: '2. Kezelt adatok', list: ['Űrlapokon megadott adatok: név, cég, e-mail, telefon, üzenet, kiválasztott termékek (ajánlatkérés, kérdés, kalibrálási időpont, képzésre jelentkezés).', 'Hírlevélhez e-mail-cím és érdeklődési témák (kizárólag kifejezett hozzájárulással).', 'A böngészőben helyben tárolt technikai adatok (ajánlatlista, összehasonlítás, süti-beállítások) – ezek nem kerülnek a szerverre.'] },
+        { h: '3. Célok és jogalapok', list: ['Megkeresések megválaszolása, ajánlatadás – GDPR 6. cikk (1) b) (szerződés előtti lépések).', 'Hírlevél – GDPR 6. cikk (1) a) (hozzájárulás, bármikor visszavonható).', 'A weboldal biztonsága – GDPR 6. cikk (1) f) (jogos érdek).'] },
+        { h: '4. Címzettek', todo: 'Űrlapszolgáltató (pl. Formspree), tárhelyszolgáltató, hírlevélszolgáltató – név, ország és adattovábbítási garanciák megadása.' },
+        { h: '5. Megőrzési idő', todo: 'Adatkategóriánkénti megőrzési idők.' },
+        { h: '6. Az Ön jogai', p: 'Hozzáférés, helyesbítés, törlés, korlátozás, adathordozhatóság, tiltakozás, a hozzájárulás visszavonása, valamint panasz benyújtása a román adatvédelmi hatósághoz (ANSPDCP, www.dataprotection.ro).' },
+        { h: '7. Adatvédelmi kapcsolattartás', p: `${c.email} · ${c.phone}` },
+      ],
+    },
+    terms: {
+      title: 'Általános Szerződési Feltételek (ÁSZF)', desc: 'A GrimasControl weboldal használatának feltételei és általános értékesítési feltételek.',
+      note: 'Keretstruktúra. Az általános értékesítési, szállítási, garanciális és fizetési feltételeket a GrimasControlnak kell megadnia.',
+      sections: [
+        { h: '1. Cégadatok', p: operator },
+        { h: '2. A weboldal használata', p: 'A weboldalon szereplő információk tájékoztató jellegűek. A műszaki adatok és képek eltérhetnek a szállított kiviteltől; kötelező érvényű ajánlatot írásban adunk.' },
+        { h: '3. Ajánlatok és megrendelések', todo: 'Ajánlatadás módja, ajánlatok érvényessége, megrendelés visszaigazolása.' },
+        { h: '4. Árak és fizetés', todo: 'Pénznem, fizetési határidők és módok.' },
+        { h: '5. Szállítás', todo: 'Határidők, Incoterms, kárveszély átszállása.' },
+        { h: '6. Garancia és szerviz', todo: 'Garanciaidő, feltételek, kizárások.' },
+        { h: '7. Szellemi tulajdon', p: 'A védjegyek és logók tulajdonosaik tulajdonát képezik. A weboldal tartalma a GrimasControl engedélye nélkül nem másolható.' },
+        { h: '8. Jogviták rendezése', p: 'Fogyasztók számára: ANPC (anpc.ro) és az Európai Bizottság online vitarendezési platformja.', todo: 'Illetékes bíróság és alkalmazandó jog.' },
+      ],
+    },
+    cookies: {
+      title: 'Süti szabályzat', desc: 'Milyen sütiket és helyi tárolási technológiákat használ a GrimasControl weboldala, és hogyan módosíthatja beállításait.',
+      note: 'A listát élesítéskor frissíteni kell (választott analitika, űrlapszolgáltató, esetleges pixelek).',
+      sections: [
+        { h: 'Mik azok a sütik?', p: 'A böngészőben tárolt kis fájlok vagy helyi tárolási bejegyzések, amelyek az oldal működéséhez – és az Ön hozzájárulásával statisztikához és külső tartalmakhoz – szükségesek.' },
+        { h: 'Beállítások kezelése', p: 'Döntését bármikor módosíthatja a lábléc „Süti beállítások” linkjével.' },
+      ],
+    },
+  },
+  en: {
+    privacy: {
+      title: 'Privacy policy', desc: 'Information on the processing of personal data by GRIMAS Control S.R.L. under Regulation (EU) 2016/679 (GDPR).',
+      note: 'Framework text for the demo site. The final legal text must be drafted/approved by GrimasControl (DPO/legal adviser).',
+      sections: [
+        { h: '1. Data controller', p: operator },
+        { h: '2. Data we process', list: ['Data submitted via forms: name, company, email, phone, message, selected products (quote requests, questions, calibration bookings, course registrations).', 'Email address and topics of interest for the newsletter (only with explicit consent).', 'Technical data stored locally in your browser (quote list, comparison, cookie preferences) – not sent to any server.'] },
+        { h: '3. Purposes and legal bases', list: ['Handling enquiries and quotations – Art. 6(1)(b) GDPR (pre-contractual steps).', 'Newsletter – Art. 6(1)(a) GDPR (consent, can be withdrawn at any time).', 'Website security – Art. 6(1)(f) GDPR (legitimate interest).'] },
+        { h: '4. Recipients', todo: 'Form service provider (e.g. Formspree), hosting provider, newsletter provider – names, countries and transfer safeguards to be added.' },
+        { h: '5. Retention', todo: 'Retention periods per data category.' },
+        { h: '6. Your rights', p: 'Access, rectification, erasure, restriction, portability, objection, withdrawal of consent, and the right to lodge a complaint with the Romanian supervisory authority (ANSPDCP, www.dataprotection.ro).' },
+        { h: '7. Data protection contact', p: `${c.email} · ${c.phone}` },
+      ],
+    },
+    terms: {
+      title: 'Terms and conditions', desc: 'Terms of use of the GrimasControl website and general terms of sale.',
+      note: 'Framework structure. General terms of sale, delivery, warranty and payment must be supplied by GrimasControl.',
+      sections: [
+        { h: '1. Company information', p: operator },
+        { h: '2. Use of the website', p: 'Information on this website is for guidance only. Technical data and images may differ from the delivered configuration; binding offers are made in writing.' },
+        { h: '3. Quotations and orders', todo: 'How quotations are made, validity, order confirmation.' },
+        { h: '4. Prices and payment', todo: 'Currency, payment terms and methods.' },
+        { h: '5. Delivery', todo: 'Lead times, Incoterms, transfer of risk.' },
+        { h: '6. Warranty and service', todo: 'Warranty period, conditions, exclusions.' },
+        { h: '7. Intellectual property', p: 'Trademarks and logos belong to their respective owners. Website content may not be reproduced without GrimasControl\'s permission.' },
+        { h: '8. Dispute resolution', p: 'For consumers: ANPC (anpc.ro) and the European Commission\'s ODR platform.', todo: 'Competent court and governing law.' },
+      ],
+    },
+    cookies: {
+      title: 'Cookie policy', desc: 'Which cookies and local storage technologies the GrimasControl website uses and how to manage your preferences.',
+      note: 'The list must be updated at go-live (chosen analytics tool, form provider, any pixels).',
+      sections: [
+        { h: 'What are cookies?', p: 'Small files or local storage entries saved in your browser, used to run the website and – with your consent – for statistics and external content.' },
+        { h: 'Managing your preferences', p: 'You can change your choice at any time using the "Cookie settings" link in the footer.' },
+      ],
+    },
+  },
+};
+const doc = T[lang][view];
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: doc.title, href: page(lang, view) }];
+const H = { ro: ['Nume', 'Tip', 'Scop', 'Durată', 'Categorie'], hu: ['Név', 'Típus', 'Cél', 'Időtartam', 'Kategória'], en: ['Name', 'Type', 'Purpose', 'Duration', 'Category'] }[lang];
+const P = {
+  ro: { quote: 'Lista de ofertă', compare: 'Produse de comparat', consent: 'Preferințe cookie', sub: 'Rezumatul ultimei solicitări (pagina de mulțumire)', gate: 'Descărcări deblocate', maps: 'Hartă Google Maps (doar după click/acord)', persistent: 'până la ștergere', session: 'sesiune', google: 'conform Google' },
+  hu: { quote: 'Ajánlatlista', compare: 'Összehasonlítandó termékek', consent: 'Süti-beállítások', sub: 'Az utolsó megkeresés összefoglalója (köszönőoldal)', gate: 'Feloldott letöltések', maps: 'Google Maps térkép (csak kattintás/hozzájárulás után)', persistent: 'törlésig', session: 'munkamenet', google: 'a Google szerint' },
+  en: { quote: 'Quote list', compare: 'Products to compare', consent: 'Cookie preferences', sub: 'Summary of the last request (thank-you page)', gate: 'Unlocked downloads', maps: 'Google Maps (only after click/consent)', persistent: 'until deleted', session: 'session', google: 'per Google' },
+}[lang];
+const rows = [
+  ['gc:quote', 'localStorage', P.quote, P.persistent, ui.cookie.necessary],
+  ['gc:compare', 'localStorage', P.compare, P.persistent, ui.cookie.necessary],
+  ['gc:consent', 'localStorage', P.consent, P.persistent, ui.cookie.necessary],
+  ['gc:submission', 'sessionStorage', P.sub, P.session, ui.cookie.necessary],
+  ['gc:gate', 'sessionStorage', P.gate, P.session, ui.cookie.necessary],
+  ['NID, …', 'Cookie (google.com)', P.maps, P.google, ui.cookie.media],
+];
+---
+<Base lang={lang} title={doc.title} description={doc.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={doc.title} breadcrumbs={crumbs} />
+  <div class="container-page max-w-4xl py-12">
+    <Todo text={doc.note} />
+    <div class="prose prose-zinc mt-8 max-w-none prose-headings:font-display">
+      {doc.sections.map((s) => (
+        <>
+          <h2>{s.h}</h2>
+          {s.p && <p>{s.p}</p>}
+          {s.list && <ul>{s.list.map((li) => <li>{li}</li>)}</ul>}
+          {s.todo && <p class="not-prose"><span class="badge-todo mr-2">TODO</span><span class="text-sm text-zinc-700">{s.todo}</span></p>}
+        </>
+      ))}
+    </div>
+    {view === 'cookies' && (
+      <div class="relative mt-8 overflow-x-auto rounded-xl border border-zinc-200">
+        <table class="w-full min-w-[640px] text-left text-sm">
+          <thead class="bg-zinc-100"><tr>{H.map((h) => <th scope="col" class="px-4 py-3">{h}</th>)}</tr></thead>
+          <tbody class="divide-y divide-zinc-200">{rows.map((r) => <tr>{r.map((cell, i) => i === 0 ? <th scope="row" class="px-4 py-3 font-mono text-xs">{cell}</th> : <td class="px-4 py-3">{cell}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+    )}
+    {view === 'cookies' && <button type="button" class="btn-dark mt-6" data-cookie-open>{ui.footer.cookieSettings}</button>}
+  </div>
+</Base>

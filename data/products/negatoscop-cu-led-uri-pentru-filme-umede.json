@@ -1,0 +1,52 @@
+{
+  "id": "negatoscop-cu-led-uri-pentru-filme-umede",
+  "order": 2040,
+  "featured": false,
+  "name": {
+    "ro": "Negatoscop cu LED-uri pentru filme umede",
+    "hu": "LED-es negatoszkóp nedves filmekhez",
+    "en": "LED film viewer for wet films"
+  },
+  "slug": {
+    "ro": "negatoscop-cu-led-uri-pentru-filme-umede",
+    "hu": "led-es-negatoszkop-nedves-filmekhez",
+    "en": "led-film-viewer-for-wet-films"
+  },
+  "category": "rt-mobile-lab",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-cu-led-uri-pentru-filme-umede-1.jpg"
+  ],
+  "short": {
+    "ro": "KOWOWET X - este un negatoscop foarte luminos, rezistent la apa și filme umede fără probleme de coroziune.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>KOWOWET X</strong> - este un negatoscop foarte luminos, rezistent la apa și filme umede fără probleme de coroziune.</p><p>Utilizat pentru vizualizarea de filme abia developate direct de la unitatea de procesare (montare pe perete, deasupra procesorului de film).</p><p>Ecran de sticlă, rezistent la apa cimentat în carcasa din plastic, previne pătrunderea apei și a substanțelor chimice în interiorul a aparatului.</p><p>Cu ajutorul comutatorului basculant sigilat negatoscopul poate oferi lumină continuă. Sigilate funcția Push Button poate fi folosit pentru iluminarea de moment.</p><p>Carcasa non-coroziva și impermeabila din plastic, LED-urile promit un indelungat timp de funcționare fără probleme.</p><p>Ecran vizare: 35 x 80 mm - sticla calita, rezistent la apa cimentat în carcasă <br> Suprafața suport: 155 x 100 mm <br> Luminanta: 6.800 cd / m² <br> Putere: 8 W <br> Voltaj: 9 ... 34 V DC <br> Alimentator: 240 V/AC <br> Comutator: Basculant izolat cu apăsare de moment<br> Carcasă: Plastic / sticlă - IP 66 conform EN 60529 <br> Montare: pe perete <br> Dimensiuni: 8 x 4.4 x 2.4 inch, 200 x 110 x 60 mm (L x H x D)</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "lampa-inactinica-cu-led-uri-pentru-camera-obscura",
+    "uscator-pentru-filme-radiografice-developate",
+    "negatoscop-kowolux-x4-eco-power-led-lumina-rece",
+    "unitate-manuala-de-procesare-a-filmelor-radiografice-kowotest-te-22-pk"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-cu-led-uri-pentru-filme-umede-.html"
+}

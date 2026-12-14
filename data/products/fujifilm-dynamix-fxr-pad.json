@@ -1,0 +1,56 @@
+{
+  "id": "fujifilm-dynamix-fxr-pad",
+  "order": 1120,
+  "featured": false,
+  "name": {
+    "ro": "FUJIFILM Dynamix FXR Pad",
+    "hu": "FUJIFILM DynamIx FXR Pad",
+    "en": "FUJIFILM DynamIx FXR Pad"
+  },
+  "slug": {
+    "ro": "fujifilm-dynamix-fxr-pad",
+    "hu": "fujifilm-dynamix-fxr-pad",
+    "en": "fujifilm-dynamix-fxr-pad"
+  },
+  "category": "rt-digital",
+  "brand": "fujifilm",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/fujifilm-dynamix-fxr-pad-1.jpg"
+  ],
+  "short": {
+    "ro": "DynamIx FXR Pad, este un detector portabil cu greutate redusa din gama sistemelor DDA de înaltă rezoluție al familiei FUJIFILM FXR.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>DynamIx FXR Pad, este un detector portabil cu greutate redusa din gama sistemelor DDA de înaltă rezoluție al familiei FUJIFILM FXR.<br> Constructia robustă respectiv rezistenta ridicată la apa, permite examinare în orice locatie.</p><p>Toleranța deincarcare:<br> * Distribuit uniform pe detector 150 kg/100 kg</p><p>Greutate: 1.8 kg (3025) / 3.1 kg (4336)</p><p>Rezistenta la apa: IPX4</p><p>Conectare: Cu sau fără cablu</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "FUJIFILM Dynamix FXR Pad 1",
+      "url": "https://www.grimascontrol.ro/fisiere/fujifilm-dynamix-fxr-pad.pdf"
+    }
+  ],
+  "related": [
+    "fujifilm-dynamix-hr2"
+  ],
+  "source": "https://www.grimascontrol.ro/fujifilm-dynamix-fxr-pad.html"
+}

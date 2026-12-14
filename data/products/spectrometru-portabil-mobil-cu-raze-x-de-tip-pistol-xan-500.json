@@ -1,0 +1,124 @@
+{
+  "id": "spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500",
+  "order": 2360,
+  "featured": true,
+  "name": {
+    "ro": "Spectrometru XRF portabil tip pistol FISCHERSCOPE X-RAY XAN 500",
+    "hu": "FISCHERSCOPE X-RAY XAN 500 kézi (pisztoly típusú) XRF spektrométer",
+    "en": "FISCHERSCOPE X-RAY XAN 500 handheld XRF spectrometer"
+  },
+  "slug": {
+    "ro": "spectrometru-xrf-portabil-tip-pistol-fischerscope-x-ray-xan-500",
+    "hu": "fischerscope-x-ray-xan-500-kezi-pisztoly-tipusu-xrf-spektrometer",
+    "en": "fischerscope-x-ray-xan-500-handheld-xrf-spectrometer"
+  },
+  "category": "coating-xrf",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "metrology",
+    "heat-treatment",
+    "foundry"
+  ],
+  "images": [
+    "products/spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500-1.jpg",
+    "products/spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500-2.jpg",
+    "products/spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500-3.jpg",
+    "products/spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol-xan-500-4.jpg"
+  ],
+  "short": {
+    "ro": "Spectrometru XRF portabil cu dispersie de energie pentru măsurarea nedistructivă a grosimii de strat și analiza materialelor – ideal pentru inspecția la recepție și controlul procesului.",
+    "hu": "Hordozható energiadiszperzív XRF spektrométer roncsolásmentes rétegvastagság-méréshez és anyagelemzéshez – ideális beérkező áru ellenőrzéshez és folyamatszabályozáshoz.",
+    "en": "Portable energy-dispersive XRF spectrometer for non-destructive coating thickness measurement and material analysis – ideal for incoming inspection and process control."
+  },
+  "description": {
+    "ro": "<h3><strong>FISCHERSCOPE X-RAY XAN 500</strong></h3><p>este un instrument (spectrometru) mobil de măsurare a fluorescenței cu dispersie de energie portabil universal. Este potrivit pentru măsurarea grosimii de strat, nedistructiv și pentru analiza spectrală a materialelor. Instrumentul este perfect pentru măsurători în asigurarea calității, inspecție la intrare și control al procesului. Datorită dimensiunilor mici, puteți măsura chiar și pe piese cu geometrii complexe.</p><p><strong>Domenii tipice de aplicare:</strong><br> • Determinarea grosimii stratului de acoperire și a compoziției unui strat de acoperire cu un o singura masuratoare;<br> • Măsurători pe piese masive cu straturi acoperitoare, cum ar fi componentele și caroseriile auto;<br> • Măsurători în atelierele de galvanizare;<br> • Măsurători ale metalelor prețioase;<br> • Determinarea conținutului de metal al băilor de galvanizare (analiza soluției);<br> Performanța excelentă și stabilitatea pe termen lung sunt caracteristicile tuturor sistemelor FISCHERSCOPE X-RAY. Necesitatea recalibrării este considerabil redusă, economisind timp și efort.<br> Detectorul modern de derivație din siliciu (Silicon Drift Detector -SDD) atinge o precizie ridicată și o foarte bună sensibilitate la detecție.<br> Metoda fundamentală a parametrilor FISCHER permite analiza probelor solide și lichide, precum și a sistemelor de acoperire fără o calibrare prealabilă.</p><p><strong>Cutia de măsurare compactă opțională</strong> (vezi figura 6) permite măsurători sigure și precise pe piese mici transformând echipamentul dintr-un instrument portabil într-unul mobil de banc (vezi figura 8), permițând măsurători pe piese mari și voluminoase cu un instrument portabil și transportul simplu al sistemul complet de măsurare. Cu cutia de măsurare compactă veți obține o mai bună siguranță la radiații și rezultate de măsurare de calitate superioară pe piesele foarte mici. Întreaga operațiune și evaluarea măsurătorilor, precum și prezentarea clară a datelor de măsurare se efectuează pe o tableta, utilizând software-ul WinFTM® puternic și ușor de utilizat. Astfel, în ciuda compactității instrumentului, este disponibilă întreaga gamă de caracteristici oferite de software.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": {
+    "ro": [
+      "Detector SDD pentru precizie și sensibilitate ridicate",
+      "Metoda parametrilor fundamentali – fără calibrare prealabilă",
+      "Cutie de măsurare compactă opțională – transformă instrumentul într-unul de banc",
+      "Stabilitate pe termen lung, recalibrare redusă"
+    ],
+    "hu": [
+      "SDD detektor a nagy pontosságért és érzékenységért",
+      "Alapparaméteres módszer – előzetes kalibrálás nélkül",
+      "Opcionális kompakt mérődoboz – asztali műszerré alakítható",
+      "Hosszú távú stabilitás, ritkább újrakalibrálás"
+    ],
+    "en": [
+      "SDD detector for high precision and sensitivity",
+      "Fundamental parameter method – no prior calibration needed",
+      "Optional compact measuring box turns it into a bench unit",
+      "Long-term stability, reduced recalibration"
+    ]
+  },
+  "applications": {
+    "ro": [
+      "Componente și caroserii auto",
+      "Ateliere de galvanizare",
+      "Metale prețioase",
+      "Analiza soluțiilor de galvanizare"
+    ],
+    "hu": [
+      "Autóipari alkatrészek és karosszériák",
+      "Galvanizáló üzemek",
+      "Nemesfémek",
+      "Galvánoldatok elemzése"
+    ],
+    "en": [
+      "Automotive parts and car bodies",
+      "Plating shops",
+      "Precious metals",
+      "Plating solution analysis"
+    ]
+  },
+  "specs": [
+    {
+      "label": {
+        "ro": "Detector",
+        "hu": "Detektor",
+        "en": "Detector"
+      },
+      "value": {
+        "ro": "SDD"
+      }
+    },
+    {
+      "label": {
+        "ro": "Tip",
+        "hu": "Kivitel",
+        "en": "Type"
+      },
+      "value": {
+        "ro": "Portabil, tip pistol",
+        "hu": "Kézi, pisztoly típusú",
+        "en": "Handheld, gun-type"
+      }
+    }
+  ],
+  "datasheets": [
+    {
+      "title": "Spectrometru portabil-mobil cu raze X de tip pistol - XAN 500 1",
+      "url": "https://www.grimascontrol.ro/fisiere/dispozitiv-mobil-de-fluorescen.pdf"
+    },
+    {
+      "title": "Spectrometru portabil-mobil cu raze X de tip pistol - XAN 500 2",
+      "url": "https://www.grimascontrol.ro/fisiere/dispozitiv-mobil-de-fluorescen1.pdf"
+    }
+  ],
+  "related": [
+    "instrumente-de-masura-pentru-placi-imprimate-de-circuit-pcb-si-placi-de-testare",
+    "masurarea-grosimii-de-strat-si-analiza-spectrografica-cu-fischerscope-xdv-sdd",
+    "analiza-metalelor-pretioase-cu-goldscope",
+    "spectrometru-pentru-masurare-si-analiza-fischerscope-x-ray-xulm-pcb"
+  ],
+  "source": "https://www.grimascontrol.ro/spectrometru-portabil-mobil-cu-raze-x-de-tip-pistol---xan-500.html"
+}

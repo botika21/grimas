@@ -1,0 +1,47 @@
+{
+  "id": "set-de-masura-cu-9-piese-in-geanta-de-aluminiu",
+  "order": 2220,
+  "featured": false,
+  "name": {
+    "ro": "Set de măsură cu 9 piese în geantă de aluminiu",
+    "hu": "9 részes mérőeszköz-készlet alumínium táskában",
+    "en": "9-piece measuring tool set in aluminium bag"
+  },
+  "slug": {
+    "ro": "set-de-masura-cu-9-piese-in-geanta-de-aluminiu",
+    "hu": "9-reszes-meroeszkoz-keszlet-aluminium-taskaban",
+    "en": "9-piece-measuring-tool-set-in-aluminium-bag"
+  },
+  "category": "measuring-sets",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/set-de-masura-cu-9-piese-in-geanta-de-aluminiu-1.jpg"
+  ],
+  "short": {
+    "ro": "Set cu 9 piese , în geanta de transport din aluminiu. Toate piesele sunt analogice.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Set cu 9 piese , în geanta de transport din aluminiu.</p><p>Toate piesele sunt analogice.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Set de masura cu 9 piese in geanta de aluminiu 1",
+      "url": "https://www.grimascontrol.ro/fisiere/set-de-masura-cu-9-piese-in-geanta-de-aluminiu.pdf"
+    }
+  ],
+  "related": [
+    "set-de-masura-cu-9-piese-in-cutie-de-aluminiu",
+    "set-de-masura-cu-6-piese",
+    "set-de-masura-cu-28-piese-in-cutie-de-aluminiu",
+    "set-de-masura-cu-4-piese"
+  ],
+  "source": "https://www.grimascontrol.ro/set-de-masura-cu-9-piese-in-geanta-de-aluminiu.html"
+}

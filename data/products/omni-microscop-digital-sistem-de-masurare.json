@@ -1,0 +1,48 @@
+{
+  "id": "omni-microscop-digital-sistem-de-masurare",
+  "order": 2140,
+  "featured": false,
+  "name": {
+    "ro": "OMNI – microscop digital și sistem de măsurare",
+    "hu": "OMNI – digitális mikroszkóp és mérőrendszer",
+    "en": "OMNI – digital microscope and measuring system"
+  },
+  "slug": {
+    "ro": "omni-microscop-digital-si-sistem-de-masurare",
+    "hu": "omni-digitalis-mikroszkop-es-merorendszer",
+    "en": "omni-digital-microscope-and-measuring-system"
+  },
+  "category": "microscopes-ash",
+  "brand": "ash",
+  "industries": [],
+  "images": [
+    "products/omni-microscop-digital-sistem-de-masurare-1.jpg",
+    "products/omni-microscop-digital-sistem-de-masurare-2.jpg",
+    "products/omni-microscop-digital-sistem-de-masurare-3.jpg",
+    "products/omni-microscop-digital-sistem-de-masurare-4.jpg"
+  ],
+  "short": {
+    "ro": "Microscopul digital cu sistem de măsurare Omni este un sistem cu camera full HD integrată (1080p) care funcționează fără PC.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Microscopul digital cu sistem de măsurare Omni este un sistem cu camera full HD integrată (1080p) care funcționează<br> fără PC. Platforma personalizată Omni încorporează un set extrem de configurabil și actualizabil de aplicații de inspecție și măsurare, cum ar fi focus, suprapunere, măsurare 2D, imagini una lângă alta și compararea cu suprapunere de imagine,</p><p>Platforma Omni dispune de un motor de procesare și control a imaginii puternic, care oferă o imagine superbă în direct și o calitate video Full HD la 60 de cadre pe secundă, permițând ca acesta să fie utilizat ca o soluție într-o gamă largă a controlului de calitate, reprelucrare, asamblare, inspecție și documentarea sarcinilor.</p><p>Omni GUI (Graphical User Interface) este o interfață controlată din mouse, personalizat proiectata pentru operarea și controlul suitei complete de aplicații intuitive și eficiente.</p><p>Capacitatea sa unica de a menține calibrarea pe întregul interval de zoom este una dintre multele caracteristici care diferențiază Omni de alte sisteme de control digital.</p><p>Funcțiile de control al camerei (focus manual și automat, expunere, câștig, luminozitate, balansul la alb) asigură o formare a imaginii cu contrast ridicat.</p><p>Modulele de iluminare Omni fără cablu, cu eliberare rapidă, interschimbabile, cu control de intensitate și cadran<br> asigură o iluminare liberă fără umbre și reducerea strălucirii.</p><p><strong>Domenii de utilizare :</strong></p><ul><li>Automotive</li><li>Aviație</li><li>Clinic</li><li>Electronică</li><li>Inginerie</li><li>Criminalistica</li><li>Dispozitive medicale</li><li>Ambalare și Etichetare</li><li>Produse farmaceutice</li><li>Restaurare/Conservare</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Omni - Microscop digital & Sistem de masurare 1",
+      "url": "https://www.grimascontrol.ro/fisiere/omni---microscop-digital-sistem-de-masurare.pdf"
+    }
+  ],
+  "related": [
+    "microscop-inspex-hd-vesa",
+    "microscop-inspex-hd-table"
+  ],
+  "source": "https://www.grimascontrol.ro/omni---microscop-digital-sistem-de-masurare.html"
+}

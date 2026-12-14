@@ -1,0 +1,44 @@
+{
+  "id": "sublere-de-inaltime",
+  "order": 2430,
+  "featured": false,
+  "name": {
+    "ro": "Șublere de înălțime",
+    "hu": "Magasságmérő tolómérők",
+    "en": "Height gauges"
+  },
+  "slug": {
+    "ro": "sublere-de-inaltime",
+    "hu": "magassagmero-tolomerok",
+    "en": "height-gauges"
+  },
+  "category": "calipers",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/sublere-de-inaltime-1.jpg"
+  ],
+  "short": {
+    "ro": "Diferite șublere de înălțime , vă rugăm sa capitolul cu șublere de înălțime din catalogul nostru !",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Diferite șublere de înălțime , vă rugăm sa capitolul cu șublere de înălțime din catalogul nostru !</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Sublere de inaltime 1",
+      "url": "https://www.grimascontrol.ro/fisiere/sublere-de-inaltime.pdf"
+    }
+  ],
+  "related": [
+    "sublere-de-adincime"
+  ],
+  "source": "https://www.grimascontrol.ro/sublere-de-inaltime.html"
+}

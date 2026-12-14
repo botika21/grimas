@@ -1,0 +1,63 @@
+{
+  "_note": "Two PLACEHOLDER case-study templates (problem – solution – result). Replace every TODO with real, client-approved content before publishing.",
+  "items": [
+    {
+      "id": "weld-ferrite",
+      "slug": { "ro": "studiu-de-caz-control-ferita-suduri", "hu": "esettanulmany-ferrittartalom-hegesztes", "en": "case-study-ferrite-weld-inspection" },
+      "placeholder": true,
+      "client": "TODO – nume client",
+      "logo": null,
+      "industry": "weld-inspection",
+      "products": ["instrument-pentru-masurarea-continutului-de-ferita-feritometru-feritscope-dmp30", "sonda-fgab13-fe"],
+      "title": {
+        "ro": "[Șablon] Controlul conținutului de ferită la suduri din oțel duplex",
+        "hu": "[Sablon] Ferrittartalom-ellenőrzés duplex acél hegesztési varratain",
+        "en": "[Template] Ferrite content control on duplex steel welds"
+      },
+      "problem": {
+        "ro": "TODO: Descrieți situația inițială a clientului – ce trebuia măsurat, ce cerințe/standarde trebuiau respectate și ce probleme existau (ex. timp, trasabilitate, reclamații).",
+        "hu": "TODO: Írja le az ügyfél kiinduló helyzetét – mit kellett mérni, milyen követelményeknek/szabványoknak kellett megfelelni, és milyen problémák voltak (pl. idő, nyomonkövethetőség, reklamációk).",
+        "en": "TODO: Describe the client's starting point – what had to be measured, which requirements/standards applied and what problems existed (e.g. time, traceability, complaints)."
+      },
+      "solution": {
+        "ro": "TODO: Ce soluție a propus GrimasControl (echipament, sonde, instruire, calibrare) și cum a fost implementată.",
+        "hu": "TODO: Milyen megoldást javasolt a GrimasControl (műszer, szondák, képzés, kalibrálás), és hogyan valósult meg.",
+        "en": "TODO: Which solution GrimasControl proposed (instrument, probes, training, calibration) and how it was implemented."
+      },
+      "result": {
+        "ro": "TODO: Rezultate măsurabile (ex. timp de inspecție redus cu X%, zero reclamații, audit trecut). Doar cifre aprobate de client.",
+        "hu": "TODO: Mérhető eredmények (pl. X%-kal rövidebb vizsgálati idő, nulla reklamáció, sikeres audit). Csak az ügyfél által jóváhagyott számok.",
+        "en": "TODO: Measurable results (e.g. inspection time reduced by X%, zero complaints, audit passed). Client-approved figures only."
+      }
+    },
+    {
+      "id": "metallography-lab",
+      "slug": { "ro": "studiu-de-caz-laborator-metalografie", "hu": "esettanulmany-metallografiai-labor", "en": "case-study-metallography-lab" },
+      "placeholder": true,
+      "client": "TODO – nume client",
+      "logo": null,
+      "industry": "foundry",
+      "products": ["masina-de-debitat-servocut-302", "masina-de-inglobat-ecopress-52", "masina-de-slefuit-forcipol-102-202"],
+      "title": {
+        "ro": "[Șablon] Echiparea unui laborator de metalografie într-o turnătorie",
+        "hu": "[Sablon] Metallográfiai labor felszerelése egy öntödében",
+        "en": "[Template] Equipping a metallography lab in a foundry"
+      },
+      "problem": {
+        "ro": "TODO: Volumul de probe, timpul de pregătire, calitatea suprafeței, cerințele de raportare înainte de proiect.",
+        "hu": "TODO: Mintamennyiség, előkészítési idő, felületminőség és jelentési követelmények a projekt előtt.",
+        "en": "TODO: Sample volume, preparation time, surface quality and reporting requirements before the project."
+      },
+      "solution": {
+        "ro": "TODO: Configurația livrată (debitare, înglobare, șlefuire/lustruire, consumabile), instalare și cursul de metalografie pentru operatori.",
+        "hu": "TODO: A leszállított konfiguráció (darabolás, beágyazás, csiszolás/polírozás, fogyóanyagok), telepítés és metallográfiai képzés a kezelőknek.",
+        "en": "TODO: Delivered configuration (cutting, mounting, grinding/polishing, consumables), installation and metallography training for operators."
+      },
+      "result": {
+        "ro": "TODO: Productivitate, reproductibilitate, feedback-ul clientului (citat aprobat).",
+        "hu": "TODO: Termelékenység, reprodukálhatóság, ügyfél-visszajelzés (jóváhagyott idézet).",
+        "en": "TODO: Productivity, reproducibility, client feedback (approved quote)."
+      }
+    }
+  ]
+}

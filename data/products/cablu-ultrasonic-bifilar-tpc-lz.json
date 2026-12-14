@@ -1,0 +1,48 @@
+{
+  "id": "cablu-ultrasonic-bifilar-tpc-lz",
+  "order": 420,
+  "featured": false,
+  "name": {
+    "ro": "Cablu ultrasonic dublu TPC-LZ",
+    "hu": "TPC-LZ kettős ultrahangos kábel",
+    "en": "TPC-LZ dual ultrasonic cable"
+  },
+  "slug": {
+    "ro": "cablu-ultrasonic-dublu-tpc-lz",
+    "hu": "tpc-lz-kettos-ultrahangos-kabel",
+    "en": "tpc-lz-dual-ultrasonic-cable"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cablu-ultrasonic-bifilar-tpc-lz-1.jpg"
+  ],
+  "short": {
+    "ro": "Cablu ultrasonic bifilar tip TPC-LZ Mufe : Lemo 1 - Lemo 00 Lungimea : 2 m Echivalent SEKL 2",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Cablu ultrasonic bifilar tip TPC-LZ<br>Mufe : Lemo 1 - Lemo 00<br> Lungimea : 2 m<br> Echivalent SEKL 2</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "traductoare-sirius-lmm4-24",
+    "traductoare-sirius-sma4-45",
+    "cuplant-ultrasonic-sonatest-5w-recipient-metalic",
+    "cablu-ultrasonic-monofilar-pc-lz"
+  ],
+  "source": "https://www.grimascontrol.ro/cablu-ultrasonic-bifilar-tpc-lz.html"
+}

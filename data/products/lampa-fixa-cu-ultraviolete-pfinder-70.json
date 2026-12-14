@@ -1,0 +1,54 @@
+{
+  "id": "lampa-fixa-cu-ultraviolete-pfinder-70",
+  "order": 1270,
+  "featured": false,
+  "name": {
+    "ro": "Lampă fixă cu ultraviolete Pfinder 70",
+    "hu": "Pfinder 70 helyhez kötött UV-lámpa",
+    "en": "Pfinder 70 stationary UV lamp"
+  },
+  "slug": {
+    "ro": "lampa-fixa-cu-ultraviolete-pfinder-70",
+    "hu": "pfinder-70-helyhez-kotott-uv-lampa",
+    "en": "pfinder-70-stationary-uv-lamp"
+  },
+  "category": "mt-uv",
+  "brand": "pfinder",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "oil-gas-power",
+    "forensics",
+    "education",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "weld-inspection",
+    "maintenance",
+    "heat-treatment",
+    "foundry",
+    "universal"
+  ],
+  "images": [
+    "products/lampa-fixa-cu-ultraviolete-pfinder-70-1.jpg"
+  ],
+  "short": {
+    "ro": "PFINDER 70 este o lampă UV staționara, bazata pe tehnologia LED și este utilizată pentru inspecția și interpretarea rezultatelor , în testarea cu particule magnetice sau lichide penetrante .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>PFINDER 70</strong> este o lampă UV staționara, bazata pe tehnologia LED și este utilizată pentru inspecția și interpretarea rezultatelor , în testarea cu particule magnetice sau lichide penetrante .</p><p>LED-urile puternice UV oferă o iluminare uniformă .</p><p>PFINDER 70 utilizează LED-uri cu putere mare în spectru UV-A ( Peak= 365nm ) .</p><p><strong>Avantajele produsului:</strong></p><p>- Design puternic și compact .</p><p>- Zonă de testare iluminata puternic și uniform.</p><p>- Tehnologia durabila LED - UV .</p><p>- Clasa de risc 2 ( conform DGZfP EM6 ) .</p><p><strong>Avize / Conformități</strong></p><p>Utilizare în conformitate cu <strong>CE</strong> , <strong>DIN EN ISO 9934 , DIN EN ISO 3452</strong> și <strong>DIN EN ISO 3059</strong> .</p><p><strong>Date tehnice</strong></p><ul><li>UVA ( distanța = 40cm ), &gt; 40 W/m2</li><li>Clasa de risc ( DGZfP EM6 ) 2</li><li>Lumina vizibila &lt; 20 Lux</li><li>Zona de iluminare ( distanța = 40cm ), aprox . 400 x 300 mm</li><li>Greutate aprox . 10 kg</li><li>Pentru manipularea luminii UV , vă recomandăm , în general, utilizarea de materiale de protecție potrivite , ca de exemplu, Ochelari de protecție PFINDER cu 100% filtru UV ( Art. nr. 811 0600 ) .</li></ul><p><strong>Conținutul la livrare</strong></p><ul><li>Lampa UV - LED staționara</li><li>Cablu de conectare</li><li>Accesorii suspendare</li><li>Manual de utilizare</li></ul>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "lampa-portabila-cu-ultraviolete-pfinder-73-prolight"
+  ],
+  "source": "https://www.grimascontrol.ro/lampa-fixa-cu-ultraviolete-pfinder-70.html"
+}

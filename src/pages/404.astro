@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { UI } from '../lib/i18n';
+import { home, LANGS } from '../lib/routes';
+---
+<Base lang="ro" title="404" description={UI.ro.notFound.text} alternates={{}}>
+  <section class="container-page max-w-3xl py-20">
+    <p class="font-display text-7xl font-bold text-brand-600">404</p>
+    <h1 class="mt-4 text-3xl font-bold">{UI.ro.notFound.title}</h1>
+    <ul class="mt-6 space-y-4">
+      {LANGS.map((l) => (
+        <li lang={l}>
+          <p class="text-zinc-700">{UI[l].notFound.text}</p>
+          <a href={home(l)} class="link">{UI[l].notFound.back}</a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

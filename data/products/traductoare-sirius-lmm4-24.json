@@ -1,0 +1,53 @@
+{
+  "id": "traductoare-sirius-lmm4-24",
+  "order": 2500,
+  "featured": false,
+  "name": {
+    "ro": "Traductoare Sirius LMM4-24",
+    "hu": "Sirius LMM4-24 ultrahangos vizsgálófej",
+    "en": "Sirius LMM4-24 ultrasonic transducer"
+  },
+  "slug": {
+    "ro": "traductoare-sirius-lmm4-24",
+    "hu": "sirius-lmm4-24-ultrahangos-vizsgalofej",
+    "en": "sirius-lmm4-24-ultrasonic-transducer"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/traductoare-sirius-lmm4-24-1.jpg"
+  ],
+  "short": {
+    "ro": "Traductoare tip SIRIUS LMM4-24 (Single Compression Transducers) Frecvență : 4.0 MHz Diametru : 24 mm Conectare : LEMO 1 Echivalent : B4S",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Traductoare tip SIRIUS LMM4-24 (Single Compression Transducers)<br>Frecvență : 4.0 MHz<br> Diametru : 24 mm<br> Conectare : LEMO 1<br> Echivalent : B4S</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Traductoare Sirius LMM4-24 1",
+      "url": "https://www.grimascontrol.ro/fisiere/traductoare-sirius-lmm4-24-.pdf"
+    }
+  ],
+  "related": [
+    "cuplant-ultrasonic-sonatest-5w-recipient-metalic",
+    "cablu-ultrasonic-monofilar-pc-bl",
+    "cuplant-sonagel-w",
+    "cablu-ultrasonic-monofilar-pc-ll"
+  ],
+  "source": "https://www.grimascontrol.ro/traductoare-sirius-lmm4-24-.html"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350",
+  "order": 1740,
+  "featured": false,
+  "name": {
+    "ro": "Măsurarea conductivității materialelor neferoase Fischer SIGMASCOPE SMP350",
+    "hu": "Fischer SIGMASCOPE SMP350 – színesfémek vezetőképesség-mérése",
+    "en": "Fischer SIGMASCOPE SMP350 – conductivity of non-ferrous metals"
+  },
+  "slug": {
+    "ro": "masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350",
+    "hu": "fischer-sigmascope-smp350-szinesfemek-vezetokepesseg-merese",
+    "en": "fischer-sigmascope-smp350-conductivity-of-non-ferrous-metals"
+  },
+  "category": "coating-tactile",
+  "brand": "fischer",
+  "industries": [
+    "materials-analysis",
+    "automation",
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "maintenance",
+    "metrology",
+    "universal"
+  ],
+  "images": [
+    "products/masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350-1.jpg"
+  ],
+  "short": {
+    "ro": "Sigmascope SMP350 Instrument portabil compact pentru măsurarea conductivității electrice a metalelor neferoase.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Sigmascope SMP350</strong></p><p>Instrument portabil compact pentru măsurarea conductivității electrice a metalelor neferoase.</p><p>Cu sondă potrivită - Conform cu specificațiile <strong>Boeing BAC 5651</strong></p><p>Soluția cea mai bună pentru măsurarea conductivității electrice.<br> Cu SIGMASCOPE® SMP350, puteți măsura rapid, ușor și precis conductivitatea electrică a aluminiului sau a cuprului. De asemenea, puteți trage concluzii despre duritatea și rezistența materialelor tratate termic. Acest lucru vă permite să verificați stabilitatea materialelor componentelor care sunt expuse la fluctuații puternice de temperatură. De asemenea, deteriorarea termică și oboseala materialelor pot fi determinate cu ușurință.</p><p><strong>Se potrivește perfect.</strong><br> Diferite frecvențe de măsurare pentru diferite adâncimi de penetrare și operațiuni de măsurare</p><p><strong>Întotdeauna la vedere.</strong><br> Gestionare clară a operațiunilor de măsurare prin intermediul unei structuri de fișiere și fișiere definite de utilizator</p><p><strong>Ușor de utilizat.</strong><br> Operare prin intermediul ecranului tactil cu contrast ridicat și interfață intuitivă pentru utilizator.</p><p><strong>Predestinat pentru industria aerospațială.</strong><br> Respectă specificația Boeing BAC 5651 cu sonda potrivită.</p><p><strong>Caracteristici :</strong></p><ul><li>Metoda de măsurare: Metoda curenților turbionari sensibili la fază</li><li>Măsurarea conductivității în conformitate cu DIN 50994</li><li>Considerarea individuală a coeficientului de temperatură valabil pentru fiecare material (senzor de temperatură extern disponibil opțional)</li><li>Repetabilitate foarte bună</li><li>Clasa întâi de compensare termică</li><li>Memorie a valorilor măsurate: Pentru un număr mare de măsurători</li><li>Funcții extinse de evaluare și statistică</li><li>Domeniu de măsurare: 0,3 - 63 MS/m sau 0,5 - 108 % IACS</li><li>Transfer simplu de date prin intermediul interfeței USB</li><li>Monitorizarea valorilor limită prin intermediul sunetului</li><li>Sonde disponibile pentru o gamă largă de aplicații, cu și fără senzor de temperatură integrat</li></ul><p><strong>Domenii de utilizare:</strong></p><ul><li>Testarea conductivității materiilor prime pentru sortare și asigurarea calității</li><li>Testarea aliajelor de monede, cum ar fi conductivitatea monedelor euro</li><li>Evaluarea durității și a rezistenței materialelor tratate termic</li><li>Verificarea deteriorării termice, a oboselii materialelor și a fisurilor</li><li>Estimarea conținutului de fosfor în aliajele de cupru sau în materialele care conțin cupru</li><li>Urmărirea proceselor de precipitare, cum ar fi în cazul aliajelor Cu-Cr</li><li>Verificarea omogenității aliajelor</li><li>Sortarea deșeurilor</li></ul><p><strong>Aveți și alte aplicații ? Contactați-ne !</strong></p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masurarea conductivitatii materialelor neferoase Fischer SIGMASCOPE SMP350 1",
+      "url": "https://www.grimascontrol.ro/fisiere/TDS_SIGMASCOPE-SMP350_pentru%20masurarea%20conductivitatii%20-%20RO-1716207082.pdf"
+    }
+  ],
+  "related": [
+    "masurarea-conductivitatii-metalelor-pretioase-cu-sigmascope-gold",
+    "masurarea-grosimii-de-strat-de-cupru-pe-pcb-uri-cu-fischer-sr-scope-dmp-30",
+    "masurarea-de-acoperiri-foarte-subtiri-organice-betascope",
+    "tactile-suite-noul-soft-pentru-seria-de-noi-instrumente-fischer-dmp"
+  ],
+  "source": "https://www.grimascontrol.ro/masurarea-conductivitatii-materialelor-neferoase-fischer-sigmascope-smp350.html"
+}

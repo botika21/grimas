@@ -1,0 +1,46 @@
+{
+  "id": "masina-de-testare-universala-inspekt-solo",
+  "order": 1700,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de testare universală INSPEKT SOLO",
+    "hu": "INSPEKT SOLO univerzális anyagvizsgáló gép",
+    "en": "INSPEKT SOLO universal testing machine"
+  },
+  "slug": {
+    "ro": "masina-de-testare-universala-inspekt-solo",
+    "hu": "inspekt-solo-univerzalis-anyagvizsgalo-gep",
+    "en": "inspekt-solo-universal-testing-machine"
+  },
+  "category": "mechanical-universal",
+  "brand": "hegewald-peschke",
+  "industries": [],
+  "images": [
+    "products/masina-de-testare-universala-inspekt-solo-1.jpg"
+  ],
+  "short": {
+    "ro": "Mașina de testare a materialelor de până la 2,5 kN Mașina universală de testare INSPEKT SOLO este o mașină de testare ușoară, care a fost proiectată pentru teste standard simple, specific clientului sau teste…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Mașina de testare a materialelor de până la 2,5 kN</p><p>Mașina universală de testare INSPEKT SOLO este o mașină de testare ușoară, care a fost proiectată pentru teste standard simple, specific clientului sau teste mai dificile. Ea iese în evidenta datorita raportului convingător cost / performanță și modul de operare ușor de utilizat. În legătură cu software-ul de testare Labmaster, mașinile de testare universale INSPEKT SOLO pot determina caracteristicile materiale ale firelor, material plastice, spumă, elastomeri, hârtie, carton, textile, produse alimentare și alte component într-un mod rapid și ușor.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Masina de testare universala INSPEKT SOLO 1",
+      "url": "https://www.grimascontrol.ro/fisiere/masina-de-testare-universala-inspekt-mini-3-kn.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-testare-universala-inspekt-table-duo",
+    "masina-de-testare-universala-inspekt-table-250-kn",
+    "masina-de-testare-universala-inspekt-100-kn-la-1500-kn"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-testare-universala-inspekt-solo.html"
+}

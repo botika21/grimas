@@ -1,0 +1,471 @@
+[
+ {
+  "id": "catalog-grimas-control-cnd",
+  "group": "company",
+  "title": {
+   "ro": "Catalog Grimas Control – CND",
+   "hu": "Grimas Control katalógus – NDT",
+   "en": "Grimas Control catalogue – NDT"
+  },
+  "brand": null,
+  "image": "products/catalog-grimas-control-cnd-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/Catalog_grimas_nedistructiv-1783931661.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-grimas-control---cnd.html"
+ },
+ {
+  "id": "control-distructiv-catalog-grimas-control",
+  "group": "company",
+  "title": {
+   "ro": "Catalog Grimas Control – control distructiv",
+   "hu": "Grimas Control katalógus – roncsolásos vizsgálat",
+   "en": "Grimas Control catalogue – destructive testing"
+  },
+  "brand": null,
+  "image": "products/control-distructiv-catalog-grimas-control-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "TODO"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/control-distructiv-catalog-grimas-control.html"
+ },
+ {
+  "id": "certificat-iso-9001-14001",
+  "group": "company",
+  "title": {
+   "ro": "Certificat ISO 9001 / ISO 14001",
+   "hu": "ISO 9001 / ISO 14001 tanúsítvány",
+   "en": "ISO 9001 / ISO 14001 certificate"
+  },
+  "brand": null,
+  "image": "brand/iso-9001-14001.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "TODO"
+   }
+  ],
+  "gated": true,
+  "source": null
+ },
+ {
+  "id": "carcasa-subacvatica-umx",
+  "group": "ndt",
+  "title": {
+   "ro": "Carcasă subacvatică UMX",
+   "hu": "UMX víz alatti ház",
+   "en": "UMX underwater housing"
+  },
+  "brand": null,
+  "image": "products/carcasa-subacvatica-umx-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/carcasa-subacvatica-umx-.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/carcasa-subacvatica-umx-.html"
+ },
+ {
+  "id": "catalog-echipamente-colenta-pentru-prelucrarea-filmelor-radiografice-industriale",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog Colenta – echipamente pentru prelucrarea filmelor radiografice industriale",
+   "hu": "Colenta katalógus – ipari röntgenfilm-feldolgozó berendezések",
+   "en": "Colenta catalogue – industrial X-ray film processing equipment"
+  },
+  "brand": "colenta",
+  "image": "products/catalog-echipamente-colenta-pentru-prelucrarea-filmelor-radiografice-industriale-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-echipamente-colenta-pentru-prelucrarea-filmelor-radiografice-industriale.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-echipamente-colenta-pentru-prelucrarea-filmelor-radiografice-industriale.html"
+ },
+ {
+  "id": "catalog-fischer-aparate-de-masurat-grosimea-de-strat-si-analiza-materialelor",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog Fischer – măsurarea grosimii de strat și analiza materialelor",
+   "hu": "Fischer katalógus – rétegvastagság-mérés és anyagelemzés",
+   "en": "Fischer catalogue – coating thickness measurement and material analysis"
+  },
+  "brand": "fischer",
+  "image": "products/catalog-fischer-aparate-de-masurat-grosimea-de-strat-si-analiza-materialelor-1.jpg",
+  "files": [
+   {
+    "label": "PDF 1",
+    "url": "https://www.grimascontrol.ro/fisiere/1a.Catalog%20Product%20Overview-Tactile_en_webl-1705404695.pdf"
+   },
+   {
+    "label": "PDF 2",
+    "url": "https://www.grimascontrol.ro/fisiere/1b.%20Catalog%20BROC_X-RAY-Overview-en_WEB-952-008-compressed%205Mb-1705404715.pdf"
+   },
+   {
+    "label": "PDF 3",
+    "url": "https://www.grimascontrol.ro/fisiere/Catalog%20BROC_ProbeCatalog_902-112_en%202022.1.5Mb-1705495818.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-fischer-aparate-de-masurat-grosimea-de-strat-si-analiza-materialelor.html"
+ },
+ {
+  "id": "catalog-sonatest-traductori-ultrasonici",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog Sonatest – traductoare ultrasonice",
+   "hu": "Sonatest katalógus – ultrahangos vizsgálófejek",
+   "en": "Sonatest catalogue – ultrasonic transducers"
+  },
+  "brand": "sonatest",
+  "image": "products/catalog-sonatest-traductori-ultrasonici-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/2024%20Sonatest-Transducer-Catalogue-1707735023.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-sonatest-traductori-ultrasonici.html"
+ },
+ {
+  "id": "catalog-wohler-videoscoape-analizoare-de-gaze",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog Wöhler – videoscoape și analizoare de gaze",
+   "hu": "Wöhler katalógus – videoszkópok és gázelemzők",
+   "en": "Wöhler catalogue – videoscopes and gas analysers"
+  },
+  "brand": "wohler",
+  "image": "products/catalog-wohler-videoscoape-analizoare-de-gaze-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-wohler-videoscoape-analizoare-de-gaze.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-wohler-videoscoape-analizoare-de-gaze.html"
+ },
+ {
+  "id": "catalog-control-vizual",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog control vizual",
+   "hu": "Katalógus – vizuális vizsgálat",
+   "en": "Catalogue – visual testing"
+  },
+  "brand": null,
+  "image": "products/catalog-control-vizual-1.jpg",
+  "files": [
+   {
+    "label": "PDF 1",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-control-vizual.pdf"
+   },
+   {
+    "label": "PDF 2",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-control-vizual1.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-control-vizual.html"
+ },
+ {
+  "id": "catalog-de-accesorii-pentru-cnd",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog de accesorii pentru CND (Kowotest)",
+   "hu": "Kowotest NDT-tartozék katalógus",
+   "en": "Kowotest NDT accessories catalogue"
+  },
+  "brand": "kowotest",
+  "image": "products/catalog-de-accesorii-pentru-cnd-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-de-accesorii-pentru-cnd.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-de-accesorii-pentru-cnd.html"
+ },
+ {
+  "id": "catalog-aparate-de-masurat-grosimi-sonatest",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog – aparate de măsurat grosimi Sonatest",
+   "hu": "Katalógus – Sonatest falvastagságmérők",
+   "en": "Catalogue – Sonatest thickness gauges"
+  },
+  "brand": "sonatest",
+  "image": "products/catalog-aparate-de-masurat-grosimi-sonatest-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog---aparate-de-masurat-grosimi-sonatest.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog---aparate-de-masurat-grosimi-sonatest.html"
+ },
+ {
+  "id": "catalog-aparate-ultrasonice-pentru-masurat-grosimi-dakota",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog – aparate ultrasonice de măsurat grosimi Dakota",
+   "hu": "Katalógus – Dakota ultrahangos falvastagságmérők",
+   "en": "Catalogue – Dakota ultrasonic thickness gauges"
+  },
+  "brand": "dakota",
+  "image": "products/catalog-aparate-ultrasonice-pentru-masurat-grosimi-dakota-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog---aparate-ultrasonice-pentru-masurat-grosimi-dakota.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog---aparate-ultrasonice-pentru-masurat-grosimi-dakota.html"
+ },
+ {
+  "id": "catalog-produse-pentru-examinari-nedistructive",
+  "group": "ndt",
+  "title": {
+   "ro": "Catalog – produse pentru examinări nedistructive",
+   "hu": "Katalógus – roncsolásmentes vizsgálati termékek",
+   "en": "Catalogue – non-destructive testing products"
+  },
+  "brand": null,
+  "image": "products/catalog-produse-pentru-examinari-nedistructive-1.jpg",
+  "files": [
+   {
+    "label": "PDF 1",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog---produse-pentru-examinari-nedistructive.pdf"
+   },
+   {
+    "label": "PDF 2",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog---produse-pentru-examinari-nedistructive1.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog---produse-pentru-examinari-nedistructive.html"
+ },
+ {
+  "id": "echipament-pentru-instalatii-de-gamagrafiere",
+  "group": "ndt",
+  "title": {
+   "ro": "Echipamente pentru instalații de gamagrafie",
+   "hu": "Gammaradiográfiai berendezések",
+   "en": "Gamma radiography equipment"
+  },
+  "brand": null,
+  "image": "products/echipament-pentru-instalatii-de-gamagrafiere-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/echipament-pentru-instalatii-de-gamagrafiere.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/echipament-pentru-instalatii-de-gamagrafiere.html"
+ },
+ {
+  "id": "produse-ndt-magnaflux",
+  "group": "ndt",
+  "title": {
+   "ro": "Produse NDT Magnaflux",
+   "hu": "Magnaflux NDT termékek",
+   "en": "Magnaflux NDT products"
+  },
+  "brand": "magnaflux",
+  "image": "products/produse-ndt-magnaflux-1.jpg",
+  "files": [
+   {
+    "label": "PDF 1",
+    "url": "https://www.grimascontrol.ro/fisiere/produse-ndt-magnaflux.pdf"
+   },
+   {
+    "label": "PDF 2",
+    "url": "https://www.grimascontrol.ro/fisiere/Catalog%20Produse%20NDT%20MAGNAFLUX-1764659417.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/produse-ndt-magnaflux.html"
+ },
+ {
+  "id": "scanerul-digital-vidar-ndt-pro-industrial-digitizer",
+  "group": "ndt",
+  "title": {
+   "ro": "Scanner digital Vidar NDT PRO Industrial Digitizer",
+   "hu": "Vidar NDT PRO ipari filmdigitalizáló",
+   "en": "Vidar NDT PRO Industrial Digitizer"
+  },
+  "brand": null,
+  "image": "products/scanerul-digital-vidar-ndt-pro-industrial-digitizer-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/scaner-vidar.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/scanerul-digital-vidar-ndt-pro-industrial-digitizer.html"
+ },
+ {
+  "id": "sonatest-transducer-catalogue",
+  "group": "ndt",
+  "title": {
+   "ro": "Sonatest – Transducer Catalogue (EN)",
+   "hu": "Sonatest – vizsgálófej-katalógus (angol)",
+   "en": "Sonatest – Transducer Catalogue (EN)"
+  },
+  "brand": "sonatest",
+  "image": "products/sonatest-transducer-catalogue-1.jpg",
+  "files": [
+   {
+    "label": "PDF 1",
+    "url": "https://www.grimascontrol.ro/fisiere/2024%20Sonatest-Transducer-Catalogue-1707735023-1727771159.pdf"
+   },
+   {
+    "label": "PDF 2",
+    "url": "https://www.grimascontrol.ro/fisiere/2024%20Sonatest-Transducer-Catalogue-1707735023-1727771308.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/sonatest---transducer-catalogue.html"
+ },
+ {
+  "id": "catalog-ash-microscoape-si-lupe-digitale",
+  "group": "dt",
+  "title": {
+   "ro": "Catalog ASH – microscoape și lupe digitale",
+   "hu": "ASH katalógus – digitális mikroszkópok és nagyítók",
+   "en": "ASH catalogue – digital microscopes and magnifiers"
+  },
+  "brand": "ash",
+  "image": "products/catalog-ash-microscoape-si-lupe-digitale-1.jpg",
+  "files": [
+   {
+    "label": "PDF 1",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-ash-microscoape-si-lupe-digitale.pdf"
+   },
+   {
+    "label": "PDF 2",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-ash-microscoape-si-lupe-digitale1.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-ash-microscoape-si-lupe-digitale.html"
+ },
+ {
+  "id": "catalog-consumabile-metalografie-akasel",
+  "group": "dt",
+  "title": {
+   "ro": "Catalog Akasel – consumabile pentru metalografie",
+   "hu": "Akasel katalógus – metallográfiai fogyóanyagok",
+   "en": "Akasel catalogue – metallography consumables"
+  },
+  "brand": "akasel",
+  "image": "products/catalog-consumabile-metalografie-akasel-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/Catalog%20Akasel%202023-1695282684.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-consumabile-metalografie-akasel.html"
+ },
+ {
+  "id": "catalog-extech-instrumente-de-testare-si-masura",
+  "group": "metrology",
+  "title": {
+   "ro": "Catalog Extech – instrumente de testare și măsură",
+   "hu": "Extech katalógus – vizsgáló- és mérőműszerek",
+   "en": "Extech catalogue – test and measurement instruments"
+  },
+  "brand": "extech",
+  "image": "products/catalog-extech-instrumente-de-testare-si-masura-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "TODO"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-extech---instrumente-de-testare-si-masura.html"
+ },
+ {
+  "id": "catalog-micrometre",
+  "group": "metrology",
+  "title": {
+   "ro": "Catalog micrometre",
+   "hu": "Mikrométer-katalógus",
+   "en": "Micrometer catalogue"
+  },
+  "brand": null,
+  "image": "products/catalog-micrometre-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-micrometre.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-micrometre.html"
+ },
+ {
+  "id": "catalog-sublere",
+  "group": "metrology",
+  "title": {
+   "ro": "Catalog șublere",
+   "hu": "Tolómérő-katalógus",
+   "en": "Caliper catalogue"
+  },
+  "brand": null,
+  "image": "products/catalog-sublere-1.jpg",
+  "files": [
+   {
+    "label": "PDF",
+    "url": "https://www.grimascontrol.ro/fisiere/catalog-sublere.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-sublere.html"
+ },
+ {
+  "id": "catalog-jutec-masini-de-indoit-tevi",
+  "group": "pipe-bending",
+  "title": {
+   "ro": "Catalog JUTEC – mașini de îndoit țevi",
+   "hu": "JUTEC katalógus – csőhajlító gépek",
+   "en": "JUTEC catalogue – pipe bending machines"
+  },
+  "brand": "jutec",
+  "image": "products/catalog-jutec-masini-de-indoit-tevi-1.jpg",
+  "files": [
+   {
+    "label": "PDF 1",
+    "url": "https://www.grimascontrol.ro/fisiere/accesorii.pdf"
+   },
+   {
+    "label": "PDF 2",
+    "url": "https://www.grimascontrol.ro/fisiere/accesorii-1.pdf"
+   }
+  ],
+  "gated": false,
+  "source": "https://www.grimascontrol.ro/catalog-jutec--masini-de-indoit-tevi.html"
+ }
+]

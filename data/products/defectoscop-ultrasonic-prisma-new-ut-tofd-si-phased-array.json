@@ -1,0 +1,56 @@
+{
+  "id": "defectoscop-ultrasonic-prisma-new-ut-tofd-si-phased-array",
+  "order": 730,
+  "featured": false,
+  "name": {
+    "ro": "Defectoscop ultrasonic PRISMA – UT, TOFD și phased array",
+    "hu": "PRISMA ultrahangos hibakereső – UT, TOFD és phased array",
+    "en": "PRISMA ultrasonic flaw detector – UT, TOFD & phased array"
+  },
+  "slug": {
+    "ro": "defectoscop-ultrasonic-prisma-ut-tofd-si-phased-array",
+    "hu": "prisma-ultrahangos-hibakereso-ut-tofd-es-phased-array",
+    "en": "prisma-ultrasonic-flaw-detector-ut-tofd-and-phased-array"
+  },
+  "category": "ut-flaw-detectors",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/defectoscop-ultrasonic-prisma-new-ut-tofd-si-phased-array-1.jpg",
+    "products/defectoscop-ultrasonic-prisma-new-ut-tofd-si-phased-array-2.jpg",
+    "products/defectoscop-ultrasonic-prisma-new-ut-tofd-si-phased-array-3.jpg",
+    "products/defectoscop-ultrasonic-prisma-new-ut-tofd-si-phased-array-4.jpg"
+  ],
+  "short": {
+    "ro": "Bazându-se pe succesul din gama lor de detectoare portabile digitale, defectoscoape cu ultrasunete, seria D, Sitescan și instrumente Masterscan, Sonatest lanseaza noul defectoscop Prisma care vine în 2…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Bazându-se pe succesul din gama lor de detectoare portabile digitale, defectoscoape cu ultrasunete, seria D, Sitescan și instrumente Masterscan, Sonatest lanseaza noul defectoscop Prisma care vine în 2 versiuni majore: UT, UT convențional, plus Phased Array și ambele pot fi oferite cu TOFD! UT Prisma este un defectoscop portabil avansat cu ultrasunete care reuneste multe dintre performanțele extrem de popularului Sonatest seria Masterscan. În plus față de Masterscan are 2 canale independente de ultrasunete, cu înregistrare totală a datelor de undă și codare în 2 axe. Unitatea are, de asemenea, capacitatea de interfață cu declanșarea unui PRF rapid pentru a permite utilizarea în imersiune de mare viteză, C-Scan. UT Prisma oferă, de asemenea o imagistica superioară care să permită scanarea A, B, și C, pentru a fi vizualizate simultan cu o alegere multiplă de machete grafice cu rezoluția de afișare 8192.</p><p><em>Castigatorul premiilor : \"AWARD Design INDUSTRIAL 2013\" și \"Red Dot Design Award 2013\".</em></p><p><strong>Avantaje :</strong></p><p>- Cel mai ușor aparat din categoria lui de produse.</p><p>- Aparat modular care se poate upgrada oricand și oriunde (nu trebuie trimis inapoi la producător pentru adaugarea softurilor Phased Array și TEOFD).</p><p>- Configurare foarte rapidă: 30 de secunde.</p><p>- Nu necesită resetare (repornire) pentru trecerea de la modul UT clasic la modul Phased Array și invers.</p><p>- Două canale ultrasonice separate.</p><p>- Nu necesită scolarizare specială în vederea utilizarii – are o interfata ușor utilizabil.</p><p>- Cel mai mare ecran din gama sa: 8,4 inch TFT LCD - cu cea mai buna imagistica full VGA (600X800 pi)(reflectivitate 2%).</p><p>- Este foarte rezistent, se poate utiliza cu încredere în cele mai dificile condiții de munca.</p><p>- Include imagini de înaltă calitate în timp real și scanare 3D.</p><p>- Inregistreaza automat datele și genereaza rapoarte în format PDF.</p><p>- Are conectivitate Wireless și Ethernet pentru transmiterea datelor.</p><p>- Reduce timpul de lucru al operatorului.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Defectoscop ultrasonic Prisma NEW - UT, TOFD si Phased Array 1",
+      "url": "https://www.grimascontrol.ro/fisiere/defectoscop-cu-ultrasunete-new-prisma-ut-tofd-si-phased-array.pdf"
+    }
+  ],
+  "related": [
+    "defectoscop-ultrasonic-rapidscan",
+    "defectoscop-ultrasonic-portabil-sonatest-d-70",
+    "defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m",
+    "defectoscop-ultrasonic-wave"
+  ],
+  "source": "https://www.grimascontrol.ro/defectoscop-ultrasonic-prisma-new---ut-tofd-si-phased-array.html"
+}

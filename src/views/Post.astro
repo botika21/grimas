@@ -1,0 +1,89 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ProductCard from '../components/ProductCard.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { getProduct, getCategory, categoryUrl, tx, fmtDate, type Product } from '../lib/data';
+import { asset } from '../lib/images';
+import { home, page, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import { posts, postUrl, type Route } from '../lib/pages';
+import { articleLd, abs } from '../lib/seo';
+import { BLOG_CATEGORIES } from '../lib/blog';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const base = Astro.site ?? Astro.url;
+const post = (await posts()).find((p) => p.data.translationKey === route.id && p.data.lang === lang)!;
+const { Content } = await render(post);
+const d = post.data;
+const url = postUrl(post);
+const cover = asset(d.cover);
+const coverAbs = cover ? abs(base, (await getImage({ src: cover, width: 1200, format: 'jpg' })).src) : undefined;
+const related = d.relatedProducts.map(getProduct).filter(Boolean) as Product[];
+const relCats = d.relatedCategories.map(getCategory).filter(Boolean);
+const crumbs = [{ name: ui.breadcrumbHome, href: home(lang) }, { name: ui.nav.blog, href: page(lang, 'blog') }, { name: d.title, href: url }];
+const iso = d.date.toISOString().slice(0, 10);
+const others = (await posts()).filter((p) => p.data.lang === lang && p.id !== post.id).slice(0, 2);
+---
+<Base
+  lang={lang}
+  title={d.title}
+  description={d.description}
+  alternates={route.alternates}
+  breadcrumbs={crumbs}
+  ogImage={cover}
+  ogType="article"
+  jsonLd={[articleLd(base, lang, { title: d.title, description: d.description, date: d.date, url, image: coverAbs })]}
+>
+  <article>
+    <header class="border-b border-zinc-200 bg-zinc-50">
+      <div class="container-page grid grid-cols-1 gap-8 py-8 sm:py-12 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+        <div>
+          <Breadcrumbs items={crumbs} />
+          <p class="eyebrow mt-6">{BLOG_CATEGORIES[d.category][lang]}</p>
+          <h1 class="mt-2 text-3xl leading-tight font-bold sm:text-4xl lg:text-5xl">{d.title}</h1>
+          <p class="mt-4 text-lg text-zinc-700">{d.description}</p>
+          <p class="mt-4 text-sm text-zinc-600">{ui.blog.published}: <time datetime={iso}>{fmtDate(iso, lang)}</time> · {d.readingMinutes} {ui.blog.minutes}</p>
+        </div>
+        {cover && <div class="rounded-2xl bg-white p-6 ring-1 ring-zinc-200"><Image src={cover} alt="" widths={[400, 640]} sizes="(min-width: 1024px) 420px, 92vw" class="mx-auto max-h-72 w-auto object-contain" loading="eager" /></div>}
+      </div>
+    </header>
+
+    <div class="container-page grid grid-cols-1 gap-12 py-12 lg:grid-cols-[1fr_20rem]">
+      <div class="min-w-0">
+        {d.reviewRequired && <p class="mb-8 rounded-lg bg-amber-50 px-4 py-3 text-sm text-amber-900 ring-1 ring-amber-200"><span class="badge-todo mr-2">TODO</span>{ui.blog.review}</p>}
+        <div class="prose prose-zinc prose-lg max-w-none prose-headings:font-display prose-a:decoration-brand-500 prose-blockquote:border-brand-500 prose-blockquote:bg-zinc-50 prose-blockquote:py-1 prose-blockquote:not-italic prose-table:text-base">
+          <Content />
+        </div>
+        <p class="mt-10"><a href={page(lang, 'blog')} class="link">← {ui.blog.back}</a></p>
+      </div>
+      <aside class="space-y-6">
+        {relCats.length > 0 && (
+          <section class="card p-5">
+            <h2 class="text-lg font-bold">{ui.nav.products}</h2>
+            <ul class="mt-3 space-y-2 text-sm">{relCats.map((c) => <li><a class="link" href={categoryUrl(lang, c)}>{tx(c.name, lang)}</a></li>)}</ul>
+          </section>
+        )}
+        {others.length > 0 && (
+          <section class="card p-5">
+            <h2 class="text-lg font-bold">{ui.nav.blog}</h2>
+            <ul class="mt-3 space-y-3 text-sm">{others.map((o) => <li><a class="link" href={postUrl(o)}>{o.data.title}</a></li>)}</ul>
+          </section>
+        )}
+      </aside>
+    </div>
+  </article>
+
+  {related.length > 0 && (
+    <section class="container-page border-t border-zinc-200 py-12" aria-labelledby="rel-title">
+      <h2 id="rel-title" class="text-2xl font-bold">{ui.blog.related}</h2>
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">{related.map((p) => <ProductCard p={p} lang={lang} />)}</div>
+    </section>
+  )}
+  <CtaBand lang={lang} />
+</Base>

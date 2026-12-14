@@ -1,0 +1,47 @@
+{
+  "id": "set-de-masura-cu-6-piese",
+  "order": 2200,
+  "featured": false,
+  "name": {
+    "ro": "Set de măsură cu 6 piese",
+    "hu": "6 részes mérőeszköz-készlet",
+    "en": "6-piece measuring tool set"
+  },
+  "slug": {
+    "ro": "set-de-masura-cu-6-piese",
+    "hu": "6-reszes-meroeszkoz-keszlet",
+    "en": "6-piece-measuring-tool-set"
+  },
+  "category": "measuring-sets",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/set-de-masura-cu-6-piese-1.jpg"
+  ],
+  "short": {
+    "ro": "Set de măsura cu 6 piese în cutie de lemn.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Set de măsura cu 6 piese în cutie de lemn.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Set de masura cu 6 piese 1",
+      "url": "https://www.grimascontrol.ro/fisiere/set-de-masura-cu-6-piese.pdf"
+    }
+  ],
+  "related": [
+    "set-de-masura-cu-9-piese-in-geanta-de-aluminiu",
+    "set-de-masura-cu-28-piese-in-cutie-de-aluminiu",
+    "set-de-masura-cu-9-piese-in-cutie-de-aluminiu",
+    "set-de-masura-cu-4-piese"
+  ],
+  "source": "https://www.grimascontrol.ro/set-de-masura-cu-6-piese.html"
+}

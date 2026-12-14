@@ -1,0 +1,7 @@
+# DEMO site – keep crawlers out until go-live.
+# At go-live replace with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://www.grimascontrol.ro/sitemap.xml
+User-agent: *
+Disallow: /

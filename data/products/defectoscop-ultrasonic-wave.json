@@ -1,0 +1,61 @@
+{
+  "id": "defectoscop-ultrasonic-wave",
+  "order": 750,
+  "featured": false,
+  "name": {
+    "ro": "Defectoscop ultrasonic WAVE",
+    "hu": "WAVE ultrahangos hibakereső",
+    "en": "WAVE ultrasonic flaw detector"
+  },
+  "slug": {
+    "ro": "defectoscop-ultrasonic-wave",
+    "hu": "wave-ultrahangos-hibakereso",
+    "en": "wave-ultrasonic-flaw-detector"
+  },
+  "category": "ut-flaw-detectors",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/defectoscop-ultrasonic-wave-1.jpg"
+  ],
+  "short": {
+    "ro": "Sonatest a integrat cele mai noi tehnologii disponibile, ravoluționând piața echipamentelor de testare nedistructivă cu ultrasunete.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Sonatest a integrat cele mai noi tehnologii disponibile, ravoluționând piața echipamentelor de testare nedistructivă cu ultrasunete.</p><p>Este un produs inovativ, iar interfața personalizabilă optimizează fluxul de lucru zilnic. Planul de scanare interactivă, unic și încorporat, cu trasabilitatea razei de scanare, consolidează rezultatele.</p><p>Conexiunea Wifi permite accesarea oriunde, transferul de date, instalarea de aplicații,, și gestionează data de calibrare și versiunea de software.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Defectoscop Ultrasonic Wave 1",
+      "url": "https://www.grimascontrol.ro/fisiere/defectoscop-ultrasonic-wave.pdf"
+    },
+    {
+      "title": "Defectoscop Ultrasonic Wave 2",
+      "url": "https://www.grimascontrol.ro/fisiere/defectoscop-ultrasonic-wave1.pdf"
+    },
+    {
+      "title": "Defectoscop Ultrasonic Wave 3",
+      "url": "https://www.grimascontrol.ro/fisiere/Wave_newsletter_1%203-1599807460.pdf"
+    }
+  ],
+  "related": [
+    "defectoscop-ultrasonic-portabil-sonatest-d-70",
+    "defectoscop-ultrasonic-rapidscan",
+    "defectoscop-ultrasonic-phased-array-sonatest-veo",
+    "defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m"
+  ],
+  "source": "https://www.grimascontrol.ro/defectoscop-ultrasonic-wave.html"
+}

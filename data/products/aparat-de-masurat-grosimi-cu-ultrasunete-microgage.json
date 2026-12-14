@@ -1,0 +1,45 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-microgage",
+  "order": 150,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete Microgage",
+    "hu": "Microgage ultrahangos falvastagságmérő",
+    "en": "Microgage ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-microgage",
+    "hu": "microgage-ultrahangos-falvastagsagmero",
+    "en": "microgage-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-sonatest",
+  "brand": "sonatest",
+  "industries": [],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-microgage-1.jpg"
+  ],
+  "short": {
+    "ro": "Toate instrumentele din gama Microgage III pot fi actualizate pe teren, permițând operatorului să opteze pentru funcții suplimentare mai târziu, fără a returna instrumentul la fabrică.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Toate instrumentele din gama Microgage III pot fi actualizate pe teren, permițând operatorului să opteze pentru funcții suplimentare mai târziu, fără a returna instrumentul la fabrică.</p><p>Varietatea de caracteristici oferite de seria Microgage III permite utilizatorului să selecteze un instrument de calitate care va depăși nevoile aplicației sale. Capacitatea Echo-to-Echo permite măsurarea grosimii materialelor fără îndepărtarea vopselei sau a acoperirilor.</p><p>Proiectat cu gândul la utilizator, Microgage III utilizează tehnologia digitală de ultimă generație pentru a produce citiri rapide și precise. Disponibil în 7 modele, inclusiv modelul de bază (B, Datalogging (DL), cu și fără formă de undă (W).</p><p>Aplicațiile includ:</p><p>Grosimea fibrei de sticlă (bărci)<br> Oțel în bobină<br> Titan (capete de crose de golf)<br> Anvelope din cauciuc<br> Componente cu pereți subțiri<br> Aplicații aerospațiale<br> Fabricarea materialelor plastice</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete Microgage 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Sonatest_Microgage_lll_Brochure-1733213978.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-alphagage",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-microgage.html"
+}

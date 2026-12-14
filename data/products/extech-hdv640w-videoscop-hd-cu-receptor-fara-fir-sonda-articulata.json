@@ -1,0 +1,50 @@
+{
+  "id": "extech-hdv640w-videoscop-hd-cu-receptor-fara-fir-sonda-articulata",
+  "order": 1090,
+  "featured": false,
+  "name": {
+    "ro": "Videoscop HD Extech HDV640W cu receptor fără fir și sondă articulată",
+    "hu": "Extech HDV640W HD videoszkóp vezeték nélküli vevővel és csuklós szondával",
+    "en": "Extech HDV640W HD videoscope with wireless receiver and articulating probe"
+  },
+  "slug": {
+    "ro": "videoscop-hd-extech-hdv640w-cu-receptor-fara-fir-si-sonda-articulata",
+    "hu": "extech-hdv640w-hd-videoszkop-vezetek-nelkuli-vevovel-es-csuklos-szondaval",
+    "en": "extech-hdv640w-hd-videoscope-with-wireless-receiver-and-articulating-probe"
+  },
+  "category": "vt-endoscopes",
+  "brand": "extech",
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/extech-hdv640w-videoscop-hd-cu-receptor-fara-fir-sonda-articulata-1.jpg"
+  ],
+  "short": {
+    "ro": "Camera de inspecție cu receptor fără fir 6mm & semi-rigid, articulat (240 °) Sonda (1m) Caracteristici: - Include receptorul fără fir, cu sonda (1m) cu obiectiv macro 6mm nondetasabil semi-rigid, …",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Camera de inspecție cu receptor fără fir 6mm &amp; semi-rigid, articulat (240 °) Sonda (1m)</p><p>Caracteristici:</p><p>- Include receptorul fără fir, cu sonda (1m) cu obiectiv macro 6mm nondetasabil semi-rigid,</p><p>- Transmițătorul wireless permite transmiterea video de până la 30m de la punctul de măsurare,</p><p>- Articulație sondei ajustează varful până la 240 ° unghi de vizualizare,</p><p>- 5.7 \"LCD color TFT de înaltă definiție cu 640 x 480 pixeli rezoluție VGA,</p><p>- Camera sonda compactă, de înaltă rezoluție,</p><p>- Camera cu patru LED-uri luminoase, cu variator pentru a ilumina obiectul vizat,</p><p>- Card de memorie SD inclus pentru a stoca mai mult de 15.000 fotografii</p><p>- Înregistrare video (până la 4 ore) cu adnotare vocală</p><p>- Ieșire AV pentru vizualizarea imaginilor și video direct pe monitor</p><p>- Video și imaginile pot fi transferate la un PC prin intermediul cardului SD sau prin ieșire USB</p><p>- Include receptorul radio cu sonda articulata, card SD, acumulator 3.7V reincarcabil Li-Polymer, Cablu patch, AC 100/240V adaptor, cabluri AV și USB, și servieta transport.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Extech HDV640W: VideoScop HD cu receptor fara fir / Sonda articulata 1",
+      "url": "https://www.grimascontrol.ro/fisiere/extech-1.pdf"
+    }
+  ],
+  "related": [
+    "boroscop-hirox-mx-stz",
+    "videoscop-wohler-vis-350",
+    "heine-sfm8-1000-sau-2000-8mm-endoscop-flex-stay",
+    "sonda-boroscop-br-17cam-5-metri"
+  ],
+  "source": "https://www.grimascontrol.ro/extech-hdv640w-videoscop-hd-cu-receptor-fara-fir-sonda-articulata.html"
+}

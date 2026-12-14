@@ -1,0 +1,57 @@
+{
+  "id": "instalatie-automata-pentru-developare-filme-radiografice-indx-900",
+  "order": 1210,
+  "featured": false,
+  "name": {
+    "ro": "Instalație automată pentru developare filme radiografice INDX 900",
+    "hu": "INDX 900 automata röntgenfilm-előhívó",
+    "en": "INDX 900 automatic X-ray film processor"
+  },
+  "slug": {
+    "ro": "instalatie-automata-pentru-developare-filme-radiografice-indx-900",
+    "hu": "indx-900-automata-rontgenfilm-elohivo",
+    "en": "indx-900-automatic-x-ray-film-processor"
+  },
+  "category": "rt-processors",
+  "brand": "colenta",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/instalatie-automata-pentru-developare-filme-radiografice-indx-900-1.jpg",
+    "products/instalatie-automata-pentru-developare-filme-radiografice-indx-900-2.jpg"
+  ],
+  "short": {
+    "ro": "Specificații : Formate film : toate formatele până la lățimea de 35 cm și filme rolă Cicluri de developare : ajustabil de la 3 până la 13 minute, timpul de developare 100 sec.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Specificații :<br>Formate film : toate formatele până la lățimea de 35 cm și filme rolă<br> Cicluri de developare : ajustabil de la 3 până la 13 minute, timpul de developare 100 sec. – 9 minute<br> Procesarea filmelor la un ciclu de 8 minute : 16 filme / oră în format 35 X 43 cm<br> Procesarea filmelor la un ciclu de 5 minute : 25 filme / oră în format 35 X 43 cm<br> Temperatura de developare : ajustabil de la 18 C<strong>°</strong></p><p>Uscarea filmelor : uscător cu aer cald cu temperatura de uscare max . 60 C<strong>°</strong><br> Sitemul de regenerare chimicale : regenerare automată în funcție de aria filmelor developate măsurat cu 6 senzori infraroșii<br> Tancurile de regenerare : 2 X 30 litru (revelator, fixator)<br> Volumul tancurilor : 2,6 litrii revelator, 2,5 litrii fixator, 3 litrii apă<br> Consum de apă : consum redus 1,5 litrii / min în timpul developării<br> Alimentarea cu apă : racord ”, 3 – 10 bari presiune<br> Alimentare curent electric : 220 – 240 V, 16 A, 50/60 Hz<br> Consumul de energie : 1,7 kW în timpul developării și 0,35 kW în stand-by mod<br> Greutatea instalației : 58 kg gol și 66 kg plin<br>Instalație de încredere, compact, ușor de utilizat și întreținut.<br>Dotat cu programe de antioxidare și de anticristalizare care și în funcționare stand-by asigură chimicale proaspete în processor și care elimină depunerile pe role respective pe roțile dințate. Este un sistem bine conceput care are consum redus de chimicale, apă și energie. Sitemul cu role pentru avansarea filmelor este unul foarte simplu, ușor de curățat care asigură o bună calitate a filmelor developate.<br>Cu ajutorul panoului de comandă (telecomandă) se poate seta de la o distanță de 1,5 m viteza de developare, rata de regenerare, temperatura de developare,<br> Instalația poate fi utilzat cu soliții de developare și filme radiografice industriale de la orice fabricant.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Instalatie automata pentru developare filme radiografice INDX 900 1",
+      "url": "https://www.grimascontrol.ro/fisiere/instalatie-automata-pentru-developare-filme-radiografice.pdf"
+    }
+  ],
+  "related": [
+    "instalatie-automata-pentru-developare-filme-radiografice-indx-43-20b",
+    "sistem-digital-radiografic-fuji-dynamix-hr2-dynamix-vu",
+    "unitate-pentru-developare-manuala-filme-radiografice"
+  ],
+  "source": "https://www.grimascontrol.ro/instalatie-automata-pentru-developare-filme-radiografice-indx-900.html"
+}

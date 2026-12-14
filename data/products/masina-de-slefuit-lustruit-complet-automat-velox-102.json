@@ -1,0 +1,47 @@
+{
+  "id": "masina-de-slefuit-lustruit-complet-automat-velox-102",
+  "order": 1660,
+  "featured": false,
+  "name": {
+    "ro": "Mașină de șlefuit-lustruit complet automat VELOX 102",
+    "hu": "VELOX 102 teljesen automata csiszoló-polírozó gép",
+    "en": "VELOX 102 fully automatic grinding & polishing machine"
+  },
+  "slug": {
+    "ro": "masina-de-slefuit-lustruit-complet-automat-velox-102",
+    "hu": "velox-102-teljesen-automata-csiszolo-polirozo-gep",
+    "en": "velox-102-fully-automatic-grinding-and-polishing-machine"
+  },
+  "category": "sample-prep-high-capacity",
+  "brand": "metkon",
+  "industries": [],
+  "images": [
+    "products/masina-de-slefuit-lustruit-complet-automat-velox-102-1.jpg"
+  ],
+  "short": {
+    "ro": "Velox 102 mașină de șlefuit și lustruit complet automat Acesta a fost dezvoltat pentru întregul proces de pregătire a probelor metalografice, de la rectificarea suprafeței la rectificarea fină / lustruirea /…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Velox 102 mașină de șlefuit și lustruit complet automat</p><p>Acesta a fost dezvoltat pentru întregul proces de pregătire a probelor metalografice, de la rectificarea suprafeței la rectificarea fină / lustruirea / lustruirea fină / curățarea și uscarea.</p><p>Sistemul automat programabil de șlefuire și lustruire VELOX 102 are un design compact care include:</p><p>-stație de șlefuire plană,<br> -stație de șlefuire fină / polizare,<br> -stație complet automată de curățare și uscare a probelor,</p><p>-un sistem automat rapid de schimbare a discurilor de șlefuire/polizare,<br> -un sistem automat de schimbare și alimentare a suportului de probă,<br> -unitate automată de distribuire a suspensiei peristaltice.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Mașină de șlefuit-lustruit complet automat VELOX 102 1",
+      "url": "https://www.grimascontrol.ro/fisiere/VELOX_102-1719562806.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-slefuit-lustruit-semiautomat-forcipol-352",
+    "sistem-complet-automat-de-slefuire-lustruire-velox-102-jr",
+    "masina-de-slefuit-lustruit-automat-forciplan-352",
+    "masina-de-debitat-automat-servocut-602"
+  ],
+  "source": "https://www.grimascontrol.ro/masina-de-slefuit-lustruit-complet-automat-velox-102.html"
+}

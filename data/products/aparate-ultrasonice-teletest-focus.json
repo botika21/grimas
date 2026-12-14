@@ -1,0 +1,50 @@
+{
+  "id": "aparate-ultrasonice-teletest-focus",
+  "order": 310,
+  "featured": false,
+  "name": {
+    "ro": "Sistem ultrasonic Teletest Focus",
+    "hu": "Teletest Focus ultrahangos rendszer",
+    "en": "Teletest Focus ultrasonic system"
+  },
+  "slug": {
+    "ro": "sistem-ultrasonic-teletest-focus",
+    "hu": "teletest-focus-ultrahangos-rendszer",
+    "en": "teletest-focus-ultrasonic-system"
+  },
+  "category": "ut-thickness",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/aparate-ultrasonice-teletest-focus-1.jpg",
+    "products/aparate-ultrasonice-teletest-focus-2.jpg",
+    "products/aparate-ultrasonice-teletest-focus-3.jpg",
+    "products/aparate-ultrasonice-teletest-focus-4.jpg"
+  ],
+  "short": {
+    "ro": "Teletest Focus Teletest a fost primul sistem disponibil comercial cu rază lungă de undă ghidata , pentru testare cu ultrasunete, detectarea coroziunii în conducte .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Teletest Focus</p><p>Teletest a fost primul sistem disponibil comercial cu rază lungă de undă ghidata , pentru testare cu ultrasunete, detectarea coroziunii în conducte . TWI a dezvoltat tehnologia ca răspuns la solicitările membrilor din petrol, gaze și petrochimie . Aceste companii aveau nevoie de o metoda NDT capabilă să detecteze coroziunea țevilor în zone inaccesibile pentru inspecții prin metode nedistructive convenționale , adică conducte izolate sau conducte care trec pe sub drumuri sau pe suporti de țevi etc. Inițial echipamentul Teletest a fost înlocuit cu un sistem cu capacitate mult îmbunătățită iar detectorii de defectiuni sunt comercializati sub marca Teletest Focus .</p><p>Sistemul de bază este format din:</p><p>- Un detector de defectiuni de joasa frecvența , unitatea Teletest Focus ®.</p><p>- Inel Traductor sau un accesoriu care se plaseaza în jurul conductei.</p><p>- Un computer-laptop, care conține software-ul pentru a controlul sistemului.</p><p>- Cablu de conectare între Teletest Focus unitate ® și inelul cu traductori.</p><p>- Legătura între Teletest Focus unitate ® și laptop.</p><p>Pentru mai multe informații găsiți mai jos o prezentare de 40 minute pe pagina TWI de pe YouTube, aceasta include informații cu privire la evoluțiile viitoare, alte produse și studii de caz:</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparate Ultrasonice Teletest Focus 1",
+      "url": "https://www.grimascontrol.ro/fisiere/aparate-ultrasonice-teletest-focus.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-sonagage-iv",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-v",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-t-gage-iv-mm",
+    "aparat-de-masurat-tensiunea-in-bolturi-cu-ultrasunete-mini-max"
+  ],
+  "source": "https://www.grimascontrol.ro/aparate-ultrasonice-teletest-focus.html"
+}

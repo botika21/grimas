@@ -1,0 +1,48 @@
+{
+  "id": "densitometru-kowotest-densorapid-a",
+  "order": 760,
+  "featured": false,
+  "name": {
+    "ro": "Densitometru Kowotest Densorapid A",
+    "hu": "Kowotest Densorapid A denzitométer",
+    "en": "Kowotest Densorapid A densitometer"
+  },
+  "slug": {
+    "ro": "densitometru-kowotest-densorapid-a",
+    "hu": "kowotest-densorapid-a-denzitometer",
+    "en": "kowotest-densorapid-a-densitometer"
+  },
+  "category": "rt-densitometers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/densitometru-kowotest-densorapid-a-1.jpg",
+    "products/densitometru-kowotest-densorapid-a-2.jpg",
+    "products/densitometru-kowotest-densorapid-a-3.jpg"
+  ],
+  "short": {
+    "ro": "DENSORAPID A Măsoara densitățile filmelor direct pe negatoscoape cu intensitatea luminoasă între 15.000-80.000 cd / m². Instrument ușor de mana cu sonda separată care măsoara densitatea pina la D5.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>DENSORAPID A<br> Măsoara densitățile filmelor direct pe negatoscoape cu intensitatea luminoasă între 15.000-80.000 cd / m².<br> Instrument ușor de mana cu sonda separată care măsoara densitatea pina la D5.<br> Aparatul este format din instrument de măsura cu cablu și sondă, alimentator sau unitate de încărcare, cutie de transport și etalon calibrat de densitate în cinci trepte.</p><p>Dimensiune sondă: 60 mm lungime, 16 mm Ø</p><p>Dimensiune instrument de: 150 x 80 x 40 mm<br> Dimensiune cutie de transport: 220 x 100 x 85 mm<br> Complet Greutate: 1.1 kg</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [],
+  "source": "https://www.grimascontrol.ro/densitometru-kowotest-densorapid-a.html"
+}

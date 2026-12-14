@@ -1,0 +1,47 @@
+{
+  "id": "micrometru-alezometru-in-trei-puncte",
+  "order": 1890,
+  "featured": false,
+  "name": {
+    "ro": "Micrometru de interior (alezometru) în trei puncte",
+    "hu": "Hárompontos furatmérő mikrométer",
+    "en": "Three-point internal micrometer (bore gauge)"
+  },
+  "slug": {
+    "ro": "micrometru-de-interior-alezometru-in-trei-puncte",
+    "hu": "harompontos-furatmero-mikrometer",
+    "en": "three-point-internal-micrometer-bore-gauge"
+  },
+  "category": "micrometers-special",
+  "brand": null,
+  "industries": [],
+  "images": [
+    "products/micrometru-alezometru-in-trei-puncte-1.jpg",
+    "products/micrometru-alezometru-in-trei-puncte-2.jpg",
+    "products/micrometru-alezometru-in-trei-puncte-3.jpg",
+    "products/micrometru-alezometru-in-trei-puncte-4.jpg"
+  ],
+  "short": {
+    "ro": "Micrometru în trei puncte, pot fi comandate și în seturi, analogice sau digitale !",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Micrometru în trei puncte, pot fi comandate și în seturi, analogice sau digitale !</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Micrometru (alezometru) in trei puncte 1",
+      "url": "https://www.grimascontrol.ro/fisiere/micrometru-alezometru-in-trei-puncte.pdf"
+    }
+  ],
+  "related": [
+    "micrometre-de-dimensiuni-mari"
+  ],
+  "source": "https://www.grimascontrol.ro/micrometru-alezometru-in-trei-puncte.html"
+}

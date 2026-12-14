@@ -1,0 +1,56 @@
+{
+  "id": "negatoscop-kowolux-x3-eco-power-led",
+  "order": 2090,
+  "featured": false,
+  "name": {
+    "ro": "Negatoscop Kowolux X3 eco Power LED",
+    "hu": "Kowolux X3 eco Power LED negatoszkóp",
+    "en": "Kowolux X3 eco Power LED film viewer"
+  },
+  "slug": {
+    "ro": "negatoscop-kowolux-x3-eco-power-led",
+    "hu": "kowolux-x3-eco-power-led-negatoszkop",
+    "en": "kowolux-x3-eco-power-led-film-viewer"
+  },
+  "category": "rt-viewers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-kowolux-x3-eco-power-led-1.jpg"
+  ],
+  "short": {
+    "ro": "Negatoscop Kowolux X3 eco - POWER-LED (lumină rece) pentru observarea filmelor radiografice industriale până la dimensiunea de 10 x 48 cm Date tehnice: - Iluminare, max: 160,000 Cd/m² …",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Negatoscop Kowolux X3 eco - POWER-LED (lumină rece) pentru observarea filmelor radiografice industriale până la dimensiunea de 10 x 48 cm<br>Date tehnice:<br>- Iluminare, max: 160,000 Cd/m²<br> - Densitate film, max: 4,2 EN 25580 / ISO 5580<br> ASTM E 1390<br> - Gama de control: 0 ... 100%<br> - Vizualizare ecran: 450x80 mm pt. filme de 10x48 cm<br> - Alimentare: 100 ... 240 V AC / 47 ... 63 Hz<br> - Putere nominală: 250 W<br> - Dimensiuni: 530 x 220 x 205 mm (LxAxÎ)<br> - Greutate: 10.7 kg<br> - POWER-LED<br> - Temperatura de culoare: 5000 K - alb<br> - Durata de viață: 40.000 h</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Negatoscop Kowolux X3 eco - Power LED 1",
+      "url": "https://www.grimascontrol.ro/fisiere/negatoscop-kowolux-x3-eco---power-led.pdf"
+    }
+  ],
+  "related": [
+    "negatoscop-kowolux-x3-power-led",
+    "negatoscop-kowolux-x4-power-led",
+    "negatoscop-kowolux-4",
+    "negatoscop-kowolux-4-s"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-kowolux-x3-eco---power-led.html"
+}

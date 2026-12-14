@@ -1,0 +1,56 @@
+{
+  "id": "aparat-de-masurat-grosimi-cu-ultrasunete-pr-9",
+  "order": 170,
+  "featured": false,
+  "name": {
+    "ro": "Aparat de măsurat grosimi cu ultrasunete PR-9",
+    "hu": "PR-9 ultrahangos falvastagságmérő",
+    "en": "PR-9 ultrasonic thickness gauge"
+  },
+  "slug": {
+    "ro": "aparat-de-masurat-grosimi-cu-ultrasunete-pr-9",
+    "hu": "pr-9-ultrahangos-falvastagsagmero",
+    "en": "pr-9-ultrasonic-thickness-gauge"
+  },
+  "category": "ut-thickness-dakota",
+  "brand": "dakota",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "building-diagnostics",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/aparat-de-masurat-grosimi-cu-ultrasunete-pr-9-1.jpg"
+  ],
+  "short": {
+    "ro": "Aparatul de măsurat grosimi cu ultrasunete DAKOTA PR-9 este un aparat din gama „RACING” dedicat aplicațiilor industriale și este utilizat în mod obișnuit pentru a măsura grosimea pereților cilindrilor, a…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Aparatul de măsurat grosimi cu ultrasunete DAKOTA PR-9 este un aparat din gama „RACING” dedicat aplicațiilor industriale și este utilizat în mod obișnuit pentru a măsura grosimea pereților cilindrilor, a punților, a tuburilor , a caroseriei și a parbrizelor. Funcția de scanare rapidă (100 de măsurători pe secundă) este un beneficiu pentru a economisi timp. PR-9 are trei opțiuni de calibrare (calibrare într-un punct, în două puncte și viteza materialului ) pentru o precizie sporită.</p><p>Instrumentul vine complet, gata de utilizare, și are o garanție acordata de Dakota Ultrasonics de 5 ani.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Aparat de masurat grosimi cu ultrasunete PR-9 1",
+      "url": "https://www.grimascontrol.ro/fisiere/PR9web-1610703159.pdf"
+    }
+  ],
+  "related": [
+    "aparat-de-masurat-grosimi-cu-ultrasunete-gama-cmx",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-px-7",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pr-8v",
+    "aparat-de-masurat-grosimi-cu-ultrasunete-pvx"
+  ],
+  "source": "https://www.grimascontrol.ro/aparat-de-masurat-grosimi-cu-ultrasunete-pr-9.html"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sistem-complet-automat-de-slefuire-lustruire-velox-102-jr",
+  "order": 2230,
+  "featured": false,
+  "name": {
+    "ro": "Sistem complet automat de șlefuire-lustruire VELOX 102-JR",
+    "hu": "VELOX 102-JR teljesen automata csiszoló-polírozó rendszer",
+    "en": "VELOX 102-JR fully automatic grinding & polishing system"
+  },
+  "slug": {
+    "ro": "sistem-complet-automat-de-slefuire-lustruire-velox-102-jr",
+    "hu": "velox-102-jr-teljesen-automata-csiszolo-polirozo-rendszer",
+    "en": "velox-102-jr-fully-automatic-grinding-and-polishing-system"
+  },
+  "category": "sample-prep-high-capacity",
+  "brand": "metkon",
+  "industries": [],
+  "images": [
+    "products/sistem-complet-automat-de-slefuire-lustruire-velox-102-jr-1.jpg"
+  ],
+  "short": {
+    "ro": "VELOX 102-JR este un sistem de șlefuire/polizare complet automat și programabil, conceput pentru pregătirea completă a probelor metalografice pentru volume mari de probe fără operator.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>VELOX 102-JR este un sistem de șlefuire/polizare complet automat și programabil, conceput pentru pregătirea completă a probelor metalografice pentru volume mari de probe fără operator.</p><p>De la rectificare grosieră la rectificare fină/polizare/finisare/ curățare și uscare, este un instrument ușor de utilizat pentru aproape orice proces.</p><p>Este rapid și ușor de utilizat: plasați suporturile pentru probe, selectați numărul programului necesar pentru aplicație și apăsați butonul \"Start\".</p><p>Sistemul automat programabil de șlefuire și lustruire VELOX 102-JR are un design compact; este compus din următoarele unități:</p><p>-stație de șlefuire/polizare</p><p>-stație de curățare și uscare a probelor</p><p>-sistem de schimbare a discurilor de șlefuire/polizare</p><p>-unitate de distribuire a suspensiei</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Sistem complet automat de șlefuire-lustruire VELOX 102-JR 1",
+      "url": "https://www.grimascontrol.ro/fisiere/velox-102-jr-1719563076.pdf"
+    }
+  ],
+  "related": [
+    "masina-de-debitat-automat-servocut-602",
+    "masina-de-slefuit-lustruit-semiautomat-forcipol-352",
+    "masina-de-slefuit-lustruit-complet-automat-velox-102",
+    "masina-de-slefuit-lustruit-automat-forciplan-352"
+  ],
+  "source": "https://www.grimascontrol.ro/sistem-complet-automat-de-slefuire-lustruire-velox-102-jr.html"
+}

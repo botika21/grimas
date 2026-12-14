@@ -1,0 +1,53 @@
+{
+  "id": "defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m",
+  "order": 720,
+  "featured": false,
+  "name": {
+    "ro": "Defectoscop ultrasonic portabil Sonatest MASTERSCAN 700 M",
+    "hu": "Sonatest MASTERSCAN 700 M hordozható ultrahangos hibakereső",
+    "en": "Sonatest MASTERSCAN 700 M portable ultrasonic flaw detector"
+  },
+  "slug": {
+    "ro": "defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m",
+    "hu": "sonatest-masterscan-700-m-hordozhato-ultrahangos-hibakereso",
+    "en": "sonatest-masterscan-700-m-portable-ultrasonic-flaw-detector"
+  },
+  "category": "ut-flaw-detectors",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m-1.jpg"
+  ],
+  "short": {
+    "ro": "Instrument ultrasonic digital Generație nouă: MASTERSCAN 700-M Numele Masterscan asigura întotdeauna tehnicianului o construcție robustă a instrumentelor combinată cu performanțe excepționale.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Instrument ultrasonic digital<br> Generație nouă: <strong>MASTERSCAN 700-M</strong><br>Numele Masterscan asigura întotdeauna tehnicianului o construcție robustă a instrumentelor combinată cu performanțe excepționale.<br>Funcțiile pot fi adăugate și actualizările efectuate în mediul de lucru, reducând timpii de nefuncționare și sporind flexibilitatea de lucru. Nivelurile ridicate de rezoluție aproape de suprafață, puterea de penetrare (450V pulsator - pătrat și vârf) și raportul excelent semnal / zgomot sunt funcții cheie din gama Masterscan.<br>Masterscan 700M oferă utilizatorului final un defectoscop de bandă îngustă \"high end\" cu un afișaj VGA complet, ieșiri sincronizate proporționale, intrare sincronizata și un Spike și Square Pulser.<br>Aplicațiile tipice sunt : Verificarea sudurilor, Detectarea coroziunii, Inspecție compozite, Testarea aderentei, piesele forjate și piesele turnate, Generarea de energie EMATS și inspecția generală UT.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Defectoscop ultrasonic portabil Sonatest MASTERSCAN 700 M 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Masterscan_700m__D-70-1599808629.pdf"
+    }
+  ],
+  "related": [
+    "defectoscop-ultrasonic-rapidscan",
+    "defectoscop-ultrasonic-phased-array-sonatest-veo",
+    "defectoscop-ultrasonic-portabil-sonatest-d-70",
+    "defectoscop-ultrasonic-prisma-new-ut-tofd-si-phased-array"
+  ],
+  "source": "https://www.grimascontrol.ro/defectoscop-ultrasonic-portabil-sonatest-masterscan-700-m.html"
+}

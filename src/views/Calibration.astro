@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import Todo from '../components/Todo.astro';
+import FormShell from '../components/forms/FormShell.astro';
+import ContactFields from '../components/forms/ContactFields.astro';
+import Field from '../components/forms/Field.astro';
+import { services, site, tx } from '../lib/data';
+import { home, page, subpage, type Lang } from '../lib/routes';
+import { t } from '../lib/i18n';
+import type { Route } from '../lib/pages';
+
+interface Props { route: Route }
+const { route } = Astro.props;
+const lang = route.lang as Lang;
+const ui = t(lang);
+const cal = services.items.find((s: any) => s.id === 'calibration');
+const L = {
+  ro: {
+    title: 'Calibrare și recalibrare echipamente', desc: 'Programați calibrarea sau recalibrarea echipamentelor de măsură și control prin GrimasControl – laboratoare acreditate ISO/IEC 17025, certificat de etalonare cu trasabilitate.',
+    form: 'Programare calibrare', device: 'Echipament (tip / model)', serial: 'Număr de serie', qty: 'Număr de aparate', date: 'Data preferată', last: 'Data ultimei calibrări', mode: 'Mod de predare',
+    modes: { courier: 'Expediere prin curier', dropoff: 'Predare la sediul GrimasControl', onsite: 'Calibrare la fața locului (dacă este posibil)' },
+    checklistTitle: 'Ce trebuie să ne transmiteți', submit: 'Trimite solicitarea', note: 'Data propusă este orientativă; vă confirmăm programarea în scris.',
+    stdTodo: 'Textul original menționează ISO 17025:2005 (înlocuit de ISO/IEC 17025:2017) – de confirmat laboratoarele partenere și acreditările actuale.',
+  },
+  hu: {
+    title: 'Műszerek kalibrálása és újrakalibrálása', desc: 'Foglaljon időpontot mérő- és vizsgálóeszközei kalibrálására vagy újrakalibrálására – ISO/IEC 17025 szerint akkreditált laboratóriumok, visszavezethető kalibrálási bizonyítvány.',
+    form: 'Kalibrálási időpont foglalása', device: 'Berendezés (típus / modell)', serial: 'Sorozatszám', qty: 'Készülékek száma', date: 'Kívánt időpont', last: 'Utolsó kalibrálás dátuma', mode: 'Átadás módja',
+    modes: { courier: 'Futárszolgálattal', dropoff: 'Személyesen a GrimasControl irodájában', onsite: 'Helyszíni kalibrálás (ha lehetséges)' },
+    checklistTitle: 'Amit kérünk Öntől', submit: 'Igénylés elküldése', note: 'A megadott időpont tájékoztató jellegű; a foglalást írásban visszaigazoljuk.',
+    stdTodo: 'Az eredeti szöveg az ISO 17025:2005-öt említi (helyette: ISO/IEC 17025:2017) – a partnerlaboratóriumok és akkreditációk megerősítendők.',
+  },
+  en: {
+    title: 'Instrument calibration and recalibration', desc: 'Book calibration or recalibration of your measuring and testing instruments with GrimasControl – ISO/IEC 17025 accredited laboratories, traceable calibration certificate.',
+    form: 'Book a calibration', device: 'Instrument (type / model)', serial: 'Serial number', qty: 'Number of instruments', date: 'Preferred date', last: 'Date of last calibration', mode: 'Hand-over',
+    modes: { courier: 'Ship by courier', dropoff: 'Drop off at GrimasControl office', onsite: 'On-site calibration (where possible)' },
+    checklistTitle: 'What we need from you', submit: 'Send request', note: 'The proposed date is indicative; we will confirm the appointment in writing.',
+    stdTodo: 'Original text mentions ISO 17025:2005 (superseded by ISO/IEC 17025:2017) – partner laboratories and current accreditations to be confirmed.',
+  },
+}[lang];
+const crumbs = [
+  { name: ui.breadcrumbHome, href: home(lang) },
+  { name: ui.nav.services, href: page(lang, 'services') },
+  { name: ui.nav.calibration, href: subpage(lang, 'services', 'calibration') },
+];
+---
+<Base lang={lang} title={L.title} description={L.desc} alternates={route.alternates} breadcrumbs={crumbs}>
+  <PageHero title={L.title} intro={tx(cal.summary, lang)} breadcrumbs={crumbs} />
+  <div class="container-page grid grid-cols-1 gap-10 py-12 lg:grid-cols-[1fr_1.3fr]">
+    <div class="space-y-6">
+      {(cal.body[lang] as string[]).map((p) => <p class="text-zinc-800">{p}</p>)}
+      <div class="card p-6">
+        <h2 class="text-lg font-bold">{L.checklistTitle}</h2>
+        <ul class="mt-3 space-y-2">{(cal.checklist[lang] as string[]).map((c) => <li class="flex gap-2 text-sm"><Icon name="check" class="mt-0.5 size-4 shrink-0 text-brand-700" />{c}</li>)}</ul>
+      </div>
+      <Todo text={L.stdTodo} />
+      <p class="text-sm text-zinc-700"><Icon name="phone" class="mr-1 inline size-4" />{ui.contact.mobile}: <a class="link" href={`tel:${site.company.mobileHref}`}>{site.company.mobile}</a> · <a class="link" href={`mailto:${site.company.serviceEmail}`}>{site.company.serviceEmail}</a></p>
+    </div>
+
+    <section class="card p-6 sm:p-8" aria-labelledby="cal-form">
+      <h2 id="cal-form" class="text-2xl font-bold">{L.form}</h2>
+      <FormShell lang={lang} type="calibration" id="calibration-form" submit={L.submit} prefill class="mt-6">
+        <ContactFields lang={lang} prefix="cal" companyRequired />
+        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <Field id="cal-device" name="device" label={L.device} required class="sm:col-span-2" />
+          <Field id="cal-serial" name="serial" label={L.serial} />
+          <Field id="cal-qty" name="quantity" label={L.qty} type="number" min="1" value="1" />
+          <Field id="cal-last" name="last_calibration" label={L.last} type="date" />
+          <Field id="cal-date" name="preferred_date" label={L.date} type="date" required hint={L.note} />
+          <Field id="cal-mode" name="handover" label={L.mode} class="sm:col-span-2">
+            {Object.entries(L.modes).map(([v, l]) => <option value={v}>{l}</option>)}
+          </Field>
+          <Field id="cal-msg" name="message" label={ui.forms.notes} textarea class="sm:col-span-2" />
+        </div>
+      </FormShell>
+    </section>
+  </div>
+</Base>

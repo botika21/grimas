@@ -1,0 +1,50 @@
+{
+  "id": "sonda-boroscop-br-17cam-5-metri",
+  "order": 2270,
+  "featured": false,
+  "name": {
+    "ro": "Sondă boroscop BR-17CAM, 5 m",
+    "hu": "BR-17CAM boroszkópszonda, 5 m",
+    "en": "BR-17CAM borescope probe, 5 m"
+  },
+  "slug": {
+    "ro": "sonda-boroscop-br-17cam-5-m",
+    "hu": "br-17cam-boroszkopszonda-5-m",
+    "en": "br-17cam-borescope-probe-5-m"
+  },
+  "category": "vt-endoscopes",
+  "brand": null,
+  "industries": [
+    "oil-gas-power",
+    "maintenance"
+  ],
+  "images": [
+    "products/sonda-boroscop-br-17cam-5-metri-1.jpg"
+  ],
+  "short": {
+    "ro": "BR-17CAM-5M: Sonda boroscop înlocuire cu camera de 17mm Lungime 5m ,semi-rigidă, sonda cu conector 19mm Compatibila cu boroscopul Extech BR 250",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>BR-17CAM-5M:</p><p><strong>Sonda boroscop înlocuire cu camera de 17mm</strong></p><p><strong>Lungime 5m ,semi-rigidă, sonda cu conector 19mm</strong></p><p><strong>Compatibila cu boroscopul Extech BR 250</strong></p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Sonda boroscop BR-17CAM- 5 metri 1",
+      "url": "https://www.grimascontrol.ro/fisiere/br-17cam--5-metri.pdf"
+    }
+  ],
+  "related": [
+    "heine-rwd8-320-8mm",
+    "video-endoscop-wohler-vis-700",
+    "extech-br250-boroscop-fotovideo-fara-fir-pentru-inspectii",
+    "boroscop-hirox-mx-stz"
+  ],
+  "source": "https://www.grimascontrol.ro/sonda-boroscop-br-17cam--5-metri.html"
+}

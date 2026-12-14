@@ -1,0 +1,56 @@
+{
+  "id": "negatoscop-kowolux-x4-eco-power-led",
+  "order": 2110,
+  "featured": false,
+  "name": {
+    "ro": "Negatoscop Kowolux X4 eco Power LED",
+    "hu": "Kowolux X4 eco Power LED negatoszkóp",
+    "en": "Kowolux X4 eco Power LED film viewer"
+  },
+  "slug": {
+    "ro": "negatoscop-kowolux-x4-eco-power-led",
+    "hu": "kowolux-x4-eco-power-led-negatoszkop",
+    "en": "kowolux-x4-eco-power-led-film-viewer"
+  },
+  "category": "rt-viewers",
+  "brand": "kowotest",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "education",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "foundry"
+  ],
+  "images": [
+    "products/negatoscop-kowolux-x4-eco-power-led-1.jpg"
+  ],
+  "short": {
+    "ro": "Negatoscop Kowolux X4 eco Power Led (lumina rece) pentru observarea filmelor radiografice industriale până la dimensiunea de 10x24 cm Date tehnice: - Iluminare, max: 160,000 Cd/m² - Densitate…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Negatoscop Kowolux X4 eco Power Led (lumina rece) pentru observarea filmelor radiografice industriale până la dimensiunea de 10x24 cm<br>Date tehnice:<br>- Iluminare, max: 160,000 Cd/m² <br> - Densitate film, max: 4,2 D , EN 25580/ISO 5580<br> ASTM E 1390<br> - Gama de control: 0 ... 100%<br> - Vizualizare ecran: 225x80mm pentru filme de 10x24 cm<br> - Alimentare: 100 ... 240 V AC / 47 ... 63 Hz<br> - Putere nominală: 125 W<br> - Dimensiuni: 305 x 220 x 205 mm (LxAxÎ)<br> - Greutate: 6.8 kg<br> - POWER-LED<br> - Flux Iluminare, nom: 18 x 245 Im<br> - Putere, nom: 18 x 3,5 W.<br> - Temperatura de culoare: 5000 K - alb<br> - Durata de viață: 40.000 h<br>AVANTAJE față de negatoscoapele clasice :<br>- în condiții identice de iluminare al mediului înconjurător (155 cd/m2) au puterea de numai 250 de W față de negatoscoapele clasice cu becuri halogene care au puterea de 2000 de W, această diferență înseamnă :<br> - economisire de energie de 1.750 kWh / an sau cca. 350,00 EUR / an (bazat pe schimbul de 8 ore, 250 zile lucratoare/an, factor de operare 50%)<br>- economisire de energie de 70.000 kWh sau 14.000,00 EUR pe durata de viața totală a LED-urilor (calculat la prețul real de energie de cca 0,20 EUR / kWh.)<br> - în plus, dacă luăm în considerare costurile legate de schimbarea lămpilor halogene, diferența de preț poate fi amortizată în cca. 2 ani.<br>- contrast mai mare pe film, la interpretarea defectelor, cu ajutorul luminii mai albe<br> - degajare de căldura redusă cu 85 %<br> - nivel de zgomot mult mai redus din cauza ventilatorului de răcire<br> - nu necesită schimbarea lămpilor (durata de viața al LED-urilor este de 40.000 ore (la funcționare cu sarcină maximă de 8 ore / zi ceea ce înseamna o durata de viața de peste 20 de ani).</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Negatoscop Kowolux X4 eco - Power Led 1",
+      "url": "https://www.grimascontrol.ro/fisiere/negatoscop-kowolux-x4-eco---power-led-.pdf"
+    }
+  ],
+  "related": [
+    "negatoscop-kowolux-x3",
+    "negatoscop-kowolux-4",
+    "negatoscop-kowolux-x3-eco-power-led",
+    "negatoscop-kowolux-4-s"
+  ],
+  "source": "https://www.grimascontrol.ro/negatoscop-kowolux-x4-eco---power-led-.html"
+}

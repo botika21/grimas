@@ -1,0 +1,57 @@
+{
+  "id": "chimicalesolutii-pentru-developare-automata-fuji",
+  "order": 580,
+  "featured": false,
+  "name": {
+    "ro": "Chimicale pentru developare automată FUJI",
+    "hu": "FUJI vegyszerek automata előhíváshoz",
+    "en": "FUJI chemicals for automatic processing"
+  },
+  "slug": {
+    "ro": "chimicale-pentru-developare-automata-fuji",
+    "hu": "fuji-vegyszerek-automata-elohivashoz",
+    "en": "fuji-chemicals-for-automatic-processing"
+  },
+  "category": "rt-chemicals-fuji",
+  "brand": "fujifilm",
+  "industries": [
+    "materials-analysis",
+    "research-development",
+    "oil-gas-power",
+    "aerospace",
+    "automotive",
+    "weld-inspection",
+    "maintenance",
+    "foundry"
+  ],
+  "images": [
+    "products/chimicalesolutii-pentru-developare-automata-fuji-1.jpg"
+  ],
+  "short": {
+    "ro": "Chimicale/Soluții pentru developare automată FUJI : - Revelator FUJI - Audel 3-componente concentrate pentru 20 litri de soluție. - Fixator FUJI - AUFIX 2 -componente concentrate pentru 20 litri de soluție .",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p><strong>Chimicale/Soluții pentru developare automată FUJI :</strong></p><p>- <strong>Revelator FUJI - Audel</strong><br> 3-componente concentrate pentru 20 litri de soluție. <br> - <strong>Fixator FUJI - AUFIX</strong><br> 2 -componente concentrate pentru 20 litri de soluție .</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Chimicale/Solutii pentru developare automata FUJI 1",
+      "url": "https://www.grimascontrol.ro/fisiere/chimicalesolutii-pentru-developare-automata-fuji.pdf"
+    },
+    {
+      "title": "Chimicale/Solutii pentru developare automata FUJI 2",
+      "url": "https://www.grimascontrol.ro/fisiere/chimicalesolutii-pentru-developare-automata-fuji-1.pdf"
+    }
+  ],
+  "related": [
+    "chimicalesolutii-pentru-developare-manuala-fuji"
+  ],
+  "source": "https://www.grimascontrol.ro/chimicalesolutii-pentru-developare-automata-fuji.html"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "cuplant-ultrasonic-sonatest-5w-recipient-metalic",
+  "order": 650,
+  "featured": false,
+  "name": {
+    "ro": "Cuplant ultrasonic Sonatest 5W recipient metalic",
+    "hu": "Sonatest 5W ultrahangos csatolóközeg (fémkanna)",
+    "en": "Sonatest 5W ultrasonic couplant (metal can)"
+  },
+  "slug": {
+    "ro": "cuplant-ultrasonic-sonatest-5w-recipient-metalic",
+    "hu": "sonatest-5w-ultrahangos-csatolokozeg-femkanna",
+    "en": "sonatest-5w-ultrasonic-couplant-metal-can"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cuplant-ultrasonic-sonatest-5w-recipient-metalic-1.jpg"
+  ],
+  "short": {
+    "ro": "Gel cuplant ultrasonic tip : SONAGEL W (pe bază de apă - Water) Modul de ambalare: bidon de 5 KG Aparență : gel galben deschis Punctul de aprindere: nu este inflamabil Valoare PH: 7,5 - 8,5 Solubilitate…",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Gel cuplant ultrasonic tip : SONAGEL W<br> (pe bază de apă - Water)<br> Modul de ambalare: bidon de 5 KG<br> Aparență : gel galben deschis<br> Punctul de aprindere: nu este inflamabil<br> Valoare PH: 7,5 - 8,5<br> Solubilitate: solubil în apă<br> Sulfuri: &lt; 50 PPM<br> Halogeni: &lt; 50 PPM<br> Coroziune: necoroziv la cele mai multe metale<br> Temperatura de utilizare: de la - 10 ºC până la + 60 ºC<br> Îndepărtare: apă, alcool sau solvent similar</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cuplant ultrasonic Sonatest 5W recipient metalic 1",
+      "url": "https://www.grimascontrol.ro/fisiere/Cuplant%20Ultrasonic%20W-1619697048.pdf"
+    },
+    {
+      "title": "Cuplant ultrasonic Sonatest 5W recipient metalic 2",
+      "url": "https://www.grimascontrol.ro/fisiere/Fisa%20tehnica%20de%20securitate%20en-ro%20sonatest-1619697063.pdf"
+    }
+  ],
+  "related": [
+    "traductoare-sirius-lma4-45",
+    "cablu-ultrasonic-monofilar-pc-lz",
+    "traductoare-sirius-sma4-45",
+    "cuplant-sonagel-o"
+  ],
+  "source": "https://www.grimascontrol.ro/cuplant-ultrasonic-sonatest-5w-recipient-metalic.html"
+}

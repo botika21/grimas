@@ -1,0 +1,55 @@
+{
+  "id": "cabina-cu-raze-xe-xl",
+  "order": 410,
+  "featured": false,
+  "name": {
+    "ro": "Cabină cu raze XE-XL",
+    "hu": "XE-XL röntgenkabin",
+    "en": "XE-XL X-ray cabinet"
+  },
+  "slug": {
+    "ro": "cabina-cu-raze-xe-xl",
+    "hu": "xe-xl-rontgenkabin",
+    "en": "xe-xl-x-ray-cabinet"
+  },
+  "category": "rt-cabinets",
+  "brand": null,
+  "industries": [
+    "research-development",
+    "aerospace",
+    "automotive",
+    "electronics",
+    "plastics",
+    "metrology",
+    "foundry"
+  ],
+  "images": [
+    "products/cabina-cu-raze-xe-xl-1.jpg"
+  ],
+  "short": {
+    "ro": "XE-XL Este cel mai spațios sistem Gilardoni, menținând în același timp caracteristicile de versatilitate și modularitate care disting toate sistemele noastre cu raze X.",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>XE-XL</p><p>Este cel mai spațios sistem Gilardoni, menținând în același timp caracteristicile de versatilitate și modularitate care disting toate sistemele noastre cu raze X.</p><p>Zona mare de inspecție și un ecran de plumb pentru protecție de până la 225 kV îl fac potrivit pentru inspecții ale unei game largi de obiecte de dimensiuni mari.</p><p>În configurația sa de bază, este echipat cu o sursă de raze X MINIFOCUS de 160kV sau 225 kV, dar poate fi echipat în același timp cu o sursă de raze X MICROFOCUS pentru analize de înaltă rezoluție pe componente mici sau cu detalii de câțiva microni.</p><p>Utilizarea unui panou digital pentru achiziția de imagini, împreună cu un software de procesare de ultimă generație și filtre brevetate, permit obținerea de imagini de înaltă calitate.</p><p>Sistemul robust de manipulare pe 7 axe, cu encodere absolute multi-turn, permite utilizarea echipamentului fără resetare după oprire sau recuperarea sistemului.</p><p>Funcția suplimentară X-WIDE VIEW permite mărirea câmpului vizual până la 16'' chiar și cu senzori de 8''.</p><p>Acest model este potrivit pentru eventualele personalizări care permit mărirea zonei de inspecție pentru a satisface cele mai variate nevoi.</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [
+    {
+      "title": "Cabina cu raze XE-XL 1",
+      "url": "https://www.grimascontrol.ro/fisiere/XE-XL%20-%20Radioscopy%20%26%20Tomography%20System%20-%20ENG%20(Cod.64860517)-1720168197.pdf"
+    }
+  ],
+  "related": [
+    "cabina-cu-raze-x-ff20-ct",
+    "cabina-cu-raze-x-ux20",
+    "cabina-cu-raze-xe-s",
+    "cabina-cu-raze-x-cheetah"
+  ],
+  "source": "https://www.grimascontrol.ro/cabina-cu-raze-xe-xl.html"
+}

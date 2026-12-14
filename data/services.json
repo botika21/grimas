@@ -1,0 +1,247 @@
+{
+ "_note": "Service texts are based on grimascontrol.ro/servicii.html and its sub-pages. HU/EN are translations – please review.",
+ "intro": {
+  "ro": "Cerințele de calitate și reglementările tot mai stricte necesită instrumente de măsură precise și etalonate. Oferim o gamă completă de servicii pentru echipamentele de testare pe care le comercializăm – și nu numai – pentru ca echipamentele dumneavoastră să fie disponibile în orice moment. Pentru unele instrumente oferim aparate de înlocuire pe durata reparației, în condiții favorabile de închiriere.",
+  "hu": "A szigorodó minőségi követelmények és előírások pontos, kalibrált mérőeszközöket igényelnek. Teljes körű szolgáltatást nyújtunk az általunk forgalmazott – és más – vizsgálóeszközökhöz, hogy berendezései mindig rendelkezésre álljanak. Egyes műszerekhez a javítás idejére kedvező feltételekkel csereeszközt biztosítunk.",
+  "en": "Ever stricter quality requirements and regulations call for precise, calibrated measuring instruments. We offer a complete range of services for the testing equipment we sell – and beyond – so that your equipment is available whenever you need it. For some instruments we provide loan units on favourable rental terms during repairs."
+ },
+ "items": [
+  {
+   "id": "repair",
+   "icon": "wrench",
+   "image": "products/verificare-reparatii-si-piese-schimb-1.jpg",
+   "name": {
+    "ro": "Verificare, reparații și piese de schimb",
+    "hu": "Ellenőrzés, javítás és alkatrészek",
+    "en": "Inspection, repair & spare parts"
+   },
+   "summary": {
+    "ro": "Diagnoză la fața locului, reparații în atelierul propriu sau la producător și aprovizionare cu piese de schimb, inclusiv pentru echipamente mai vechi.",
+    "hu": "Helyszíni hibafeltárás, javítás saját szervizben vagy a gyártónál, valamint alkatrész-ellátás – régebbi berendezésekhez is.",
+    "en": "On-site diagnosis, repairs in our own workshop or at the manufacturer, and spare-part supply – even for older equipment."
+   },
+   "body": {
+    "ro": [
+     "În majoritatea cazurilor este necesară o deplasare la fața locului pentru a evalua exact defecțiunea și cauza acesteia. Pentru service-ul în garanție, piesele și manopera nu se facturează; costurile de deplasare sunt suportate de client.",
+     "În funcție de echipament, lucrările se efectuează în atelierul nostru de service sau – în unele cazuri – doar la compania producătoare. Oferim reducere la piesele de schimb, iar cu un contract de service garantăm prioritate și tarife reduse.",
+     "Stocăm cele mai uzuale piese de schimb; pentru celelalte, termenul de livrare poate fi de câteva săptămâni."
+    ],
+    "hu": [
+     "A legtöbb esetben helyszíni kiszállás szükséges a hiba és oka pontos megállapításához. Garanciális szerviz esetén az alkatrészeket és a munkadíjat nem számlázzuk, a kiszállási költség az ügyfelet terheli.",
+     "A berendezéstől függően a javítást saját szervizünkben vagy – bizonyos esetekben – csak a gyártónál végezhetjük el. Az alkatrészekre kedvezményt adunk, szerződéses ügyfeleinknek elsőbbséget és kedvezményes díjakat biztosítunk.",
+     "A leggyakoribb alkatrészeket raktáron tartjuk; a többi szállítási ideje néhány hét is lehet."
+    ],
+    "en": [
+     "In most cases an on-site visit is needed to assess the fault and its cause accurately. Under warranty, parts and labour are free of charge; travel costs are borne by the customer.",
+     "Depending on the equipment, work is carried out in our own service workshop or – in some cases – only by the manufacturer. We offer discounts on spare parts, and a service contract guarantees priority and reduced rates.",
+     "We stock the most common spare parts; delivery of other parts may take several weeks."
+    ]
+   }
+  },
+  {
+   "id": "maintenance",
+   "icon": "shield",
+   "image": "products/mentenanta-1.jpg",
+   "name": {
+    "ro": "Mentenanță preventivă",
+    "hu": "Megelőző karbantartás",
+    "en": "Preventive maintenance"
+   },
+   "summary": {
+    "ro": "Planificăm și executăm lucrări de întreținere pentru a evita opririle neplanificate și a prelungi durata de viață a echipamentelor.",
+    "hu": "Karbantartási munkák tervezése és elvégzése a nem tervezett leállások elkerülése és az élettartam növelése érdekében.",
+    "en": "We plan and carry out maintenance to avoid unplanned downtime and extend equipment life."
+   },
+   "body": {
+    "ro": [
+     "Prin serviciile preventive vă ajutăm să evitați perioadele de nefuncționare neprevăzute. Măsurile de întreținere efectuate la timp oferă afacerii dumneavoastră un avantaj competitiv de durată.",
+     "Astfel se elimină incidentele tehnice și defecțiunile majore, crește siguranța în funcționare și se prelungește durata de viață a echipamentelor."
+    ],
+    "hu": [
+     "Megelőző szolgáltatásainkkal segítünk elkerülni a váratlan állásidőt. Az időben elvégzett karbantartás tartós versenyelőnyt jelent vállalkozásának.",
+     "Így megszüntethetők a műszaki incidensek és súlyos meghibásodások, nő az üzembiztonság és hosszabb lesz a berendezések élettartama."
+    ],
+    "en": [
+     "Our preventive services help you avoid unexpected downtime. Timely maintenance gives your business a lasting competitive edge.",
+     "This eliminates technical incidents and major failures, improves operational safety and extends equipment life."
+    ]
+   }
+  },
+  {
+   "id": "calibration",
+   "icon": "gauge",
+   "image": "products/servicii-de-etalonare-1.jpg",
+   "page": "calibration",
+   "name": {
+    "ro": "Calibrare și etalonare",
+    "hu": "Kalibrálás és hitelesítés",
+    "en": "Calibration"
+   },
+   "summary": {
+    "ro": "Etalonare prin laboratoare acreditate ISO/IEC 17025, în laborator sau la fața locului, cu trasabilitate la Sistemul Internațional de Unități.",
+    "hu": "Kalibrálás ISO/IEC 17025 szerint akkreditált laboratóriumokkal, laborban vagy a helyszínen, az SI-mértékegységrendszerre visszavezethetően.",
+    "en": "Calibration through ISO/IEC 17025 accredited laboratories, in the lab or on site, with traceability to the International System of Units."
+   },
+   "body": {
+    "ro": [
+     "Oferim servicii de etalonare prin contract cu laboratoare acreditate ISO/IEC 17025. Etalonarea poate fi efectuată pentru numeroase domenii, atât în laborator, cât și la fața locului, conform standardelor internaționale. Unele instrumente (de ex. UV-metre, luxmetre) pot fi etalonate doar în laboratoare specializate din străinătate.",
+     "Certificatul de etalonare conferă instrumentului trasabilitate la Sistemul Internațional de Unități."
+    ],
+    "hu": [
+     "Kalibrálási szolgáltatásainkat ISO/IEC 17025 szerint akkreditált laboratóriumokkal kötött szerződés alapján nyújtjuk – számos mérési területen, laborban és helyszínen, nemzetközi szabványok szerint. Egyes műszerek (pl. UV-mérők, luxmérők) csak külföldi szaklaborban kalibrálhatók.",
+     "A kalibrálási bizonyítvány az SI-mértékegységrendszerre való visszavezethetőséget igazolja."
+    ],
+    "en": [
+     "We provide calibration under contract with ISO/IEC 17025 accredited laboratories, for many measurement fields, in the lab or on site, to international standards. Some instruments (e.g. UV meters, lux meters) can only be calibrated in specialised laboratories abroad.",
+     "The calibration certificate provides traceability to the International System of Units."
+    ]
+   },
+   "checklist": {
+    "ro": [
+     "ultimul certificat de etalonare (pentru a vedea domeniile de măsurare necesare)",
+     "starea echipamentului (dacă necesită intervenție service)",
+     "documentația tehnică (mai ales pentru cele care necesită și service)",
+     "accesoriile originale",
+     "o persoană de contact cu acces la instrumente și documentații"
+    ],
+    "hu": [
+     "az utolsó kalibrálási bizonyítvány (a szükséges mérési tartományok megállapításához)",
+     "a berendezés állapota (szükséges-e szervizbeavatkozás)",
+     "műszaki dokumentáció (főleg szervizigény esetén)",
+     "eredeti tartozékok",
+     "kapcsolattartó, aki hozzáfér a műszerekhez és a dokumentációhoz"
+    ],
+    "en": [
+     "the last calibration certificate (to see which measuring ranges are needed)",
+     "equipment condition (whether service is required)",
+     "technical documentation (especially if service is also needed)",
+     "original accessories",
+     "a contact person with access to the instruments and documents"
+    ]
+   },
+   "todo": "Original text mentions 'ISO 17025:2005' (superseded by ISO/IEC 17025:2017) – confirm the accreditation of partner labs."
+  },
+  {
+   "id": "measurement",
+   "icon": "layers",
+   "image": "products/masuratori-grosime-de-strat-si-analiza-materialelor-din-straturile-acoperitoare-1.jpg",
+   "name": {
+    "ro": "Măsurători de grosime de strat și analiza materialelor",
+    "hu": "Rétegvastagság-mérés és anyagelemzés szolgáltatásként",
+    "en": "Coating thickness measurement & material analysis"
+   },
+   "summary": {
+    "ro": "Măsurători de grosime a stratului acoperitor și analize de material cu instrumente FISCHER – metoda potrivită pentru fiecare aplicație.",
+    "hu": "Bevonatvastagság-mérés és anyagelemzés FISCHER műszerekkel – minden feladathoz a megfelelő módszerrel.",
+    "en": "Coating thickness measurement and material analysis with FISCHER instruments – the right method for every application."
+   },
+   "body": {
+    "ro": [
+     "Oferim servicii de măsurare a grosimii stratului acoperitor. Instrumentele noastre FISCHER acoperă o gamă completă de aplicații de măsurare și analiză relevante în diverse domenii industriale.",
+     "Fiecare aplicație folosește metoda potrivită pentru precizie maximă: inducție magnetică, curenți turbionari, beta-retrodifuzie, coulometrie, microduritate etc."
+    ],
+    "hu": [
+     "Bevonatvastagság-mérést vállalunk szolgáltatásként. FISCHER műszereink az ipar számos területén lefedik a releváns mérési és elemzési feladatokat.",
+     "Minden alkalmazáshoz a legpontosabb módszert választjuk: mágneses indukció, örvényáram, béta-visszaszórás, coulometria, mikrokeménység stb."
+    ],
+    "en": [
+     "We offer coating thickness measurement as a service. Our FISCHER instruments cover a complete range of measurement and analysis applications across many industries.",
+     "Each application uses the most accurate method: magnetic induction, eddy current, beta backscatter, coulometry, micro-hardness and more."
+    ]
+   }
+  }
+ ],
+ "process": {
+  "title": {
+   "ro": "Cum solicitați service",
+   "hu": "Hogyan kérhet szervizt?",
+   "en": "How to request service"
+  },
+  "steps": {
+   "ro": [
+    "Trimiteți tipul echipamentului, numărul de serie și locul de utilizare.",
+    "Descrieți cât mai detaliat eroarea (fotografie sau video, dacă este posibil).",
+    "Precizați condițiile de mediu relevante la momentul defecțiunii (ex. întreruperea curentului).",
+    "Activitatea de service începe după confirmarea scrisă a acceptării costurilor fixe."
+   ],
+   "hu": [
+    "Adja meg a berendezés típusát, sorozatszámát és a felhasználás helyét.",
+    "Írja le minél részletesebben a hibát (ha lehet, fotóval vagy videóval).",
+    "Jelezze a hiba idején fennálló környezeti feltételeket (pl. áramkimaradás).",
+    "A szervizmunka a fix költségek írásos elfogadása után kezdődik."
+   ],
+   "en": [
+    "Send the equipment type, serial number and place of use.",
+    "Describe the fault in as much detail as possible (photo or video if possible).",
+    "Mention the relevant environmental conditions at the time of failure (e.g. power cut).",
+    "Service work starts after written acceptance of the fixed costs."
+   ]
+  },
+  "response": {
+   "ro": "Clienții cu contract de service au prioritate: intervenția pe teren poate începe în 2–3 zile lucrătoare. Pentru partenerii fără contract, timpul de așteptare poate fi de 1–2 săptămâni, în funcție de programările existente.",
+   "hu": "A szerződéses ügyfelek elsőbbséget élveznek: a helyszíni beavatkozás 2–3 munkanapon belül megkezdődhet. Szerződés nélküli partnereknél a várakozási idő az előjegyzésektől függően 1–2 hét lehet.",
+   "en": "Customers with a service contract have priority: on-site work can start within 2–3 working days. For partners without a contract, waiting time may be 1–2 weeks depending on existing bookings."
+  }
+ },
+ "custom": {
+  "intro": {
+   "ro": "Pe lângă produsele standard, împreună cu producătorii pe care îi reprezentăm realizăm soluții adaptate sarcinii dumneavoastră de măsurare sau testare.",
+   "hu": "A szabványos termékek mellett az általunk képviselt gyártókkal együtt az Ön mérési vagy vizsgálati feladatához igazított megoldásokat is kidolgozunk.",
+   "en": "Beyond standard products, together with the manufacturers we represent we deliver solutions tailored to your measurement or testing task."
+  },
+  "items": [
+   {
+    "name": {
+     "ro": "Echipamente de măsurare a lungimilor la comandă",
+     "hu": "Egyedi hosszmérő berendezések",
+     "en": "Custom length measuring equipment"
+    },
+    "text": {
+     "ro": "Hegewald & Peschke proiectează și produce dispozitive de măsurare a lungimii special pentru comenzile clienților. Soluțiile personalizate sunt economice, deoarece operarea și funcționalitatea se concentrează pe elementele esențiale.",
+     "hu": "A Hegewald & Peschke kifejezetten ügyfélmegrendelésre tervez és gyárt hosszmérő berendezéseket. Az egyedi megoldások gazdaságosak, mert a kezelés és a funkciók a lényegre fókuszálnak.",
+     "en": "Hegewald & Peschke designs and builds length measuring devices specifically to customer orders. Custom solutions are economical because operation and functionality focus on the essentials."
+    },
+    "category": "length-measurement"
+   },
+   {
+    "name": {
+     "ro": "Standuri de testare pentru mobilier și scaune",
+     "hu": "Bútor- és ülésvizsgáló berendezések",
+     "en": "Furniture and seat test rigs"
+    },
+    "text": {
+     "ro": "Instalații PLC de testare la încovoiere pentru șezut și spătar, dispozitive pentru scaune auto și standuri pivotante.",
+     "hu": "PLC-vezérlésű hajlítóvizsgáló berendezések üléshez és háttámlához, autóülés-vizsgálók és forgó vizsgálópadok.",
+     "en": "PLC bending test rigs for seats and backrests, car seat testers and swivel test stands."
+    },
+    "category": "mechanical-furniture"
+   },
+   {
+    "name": {
+     "ro": "Măsurare automatizată în linie",
+     "hu": "Automatizált in-line mérés",
+     "en": "Automated in-line measurement"
+    },
+    "text": {
+     "ro": "Integrarea măsurării grosimii de strat în procesul de producție – de la FISCHERSCOPE® MMS AUTOMATION la sistemul terahertz TERASCOPE® montat pe robot.",
+     "hu": "Rétegvastagság-mérés integrálása a gyártási folyamatba – a FISCHERSCOPE® MMS AUTOMATION rendszertől a robotra szerelt TERASCOPE® terahertz rendszerig.",
+     "en": "Integrating coating thickness measurement into production – from FISCHERSCOPE® MMS AUTOMATION to the robot-mounted TERASCOPE® terahertz system."
+    },
+    "category": "coating"
+   },
+   {
+    "name": {
+     "ro": "Mașini de îndoit țevi configurate",
+     "hu": "Testre szabott csőhajlító gépek",
+     "en": "Configured pipe benders"
+    },
+    "text": {
+     "ro": "Mașini JUTEC cu scule plug-in, control PLC și bază de date de materiale, configurate pentru producția dumneavoastră de serie.",
+     "hu": "JUTEC gépek plug-in szerszámokkal, PLC-vezérléssel és anyagadatbázissal, a sorozatgyártáshoz konfigurálva.",
+     "en": "JUTEC machines with plug-in tooling, PLC control and material database, configured for your series production."
+    },
+    "category": "pipe-bending"
+   }
+  ]
+ }
+}

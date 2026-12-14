@@ -1,0 +1,48 @@
+{
+  "id": "cablu-ultrasonic-monofilar-pc-bl",
+  "order": 430,
+  "featured": false,
+  "name": {
+    "ro": "Cablu ultrasonic monofilar PC-BL",
+    "hu": "PC-BL egyes ultrahangos kábel",
+    "en": "PC-BL single ultrasonic cable"
+  },
+  "slug": {
+    "ro": "cablu-ultrasonic-monofilar-pc-bl",
+    "hu": "pc-bl-egyes-ultrahangos-kabel",
+    "en": "pc-bl-single-ultrasonic-cable"
+  },
+  "category": "ut-accessories",
+  "brand": "sonatest",
+  "industries": [
+    "materials-analysis",
+    "oil-gas-power",
+    "automotive",
+    "weld-inspection",
+    "metrology"
+  ],
+  "images": [
+    "products/cablu-ultrasonic-monofilar-pc-bl-1.jpg"
+  ],
+  "short": {
+    "ro": "Cablu ultrasonic monofilar tip PC-BL Mufe : Lemo 1 - BNC Lungimea : 2 m",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "description": {
+    "ro": "<p>Cablu ultrasonic monofilar tip PC-BL</p><p>Mufe : Lemo 1 - BNC<br> Lungimea : 2 m</p>",
+    "hu": "TODO",
+    "en": "TODO"
+  },
+  "features": null,
+  "applications": null,
+  "specs": [],
+  "datasheets": [],
+  "related": [
+    "cuplant-sonagel-w",
+    "cablu-ultrasonic-bifilar-tpc-lz",
+    "traductoare-ultrasonice-pentru-temperaturi-ridicate",
+    "traductoare-sirius-thm4-10z"
+  ],
+  "source": "https://www.grimascontrol.ro/cablu-ultrasonic-monofilar-pc-bl.html"
+}
